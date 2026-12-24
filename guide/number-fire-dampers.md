@@ -1,4 +1,4 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.2/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.3/Guide.html)
 
 # ![](icons/ValveNumbering.png) Number Fire Dampers
 
@@ -6,7 +6,7 @@ Classify damper types and assign numbers to their instances.
 
 **GSI → Mode → HVAC   /   Parameters → Number Fire Dampers**
 
-[Download the 0:19 video example](https://github.com/GSI-BIM/GSI-Revit/raw/v0.2.0-preview.2/guide/video/number-fire-dampers.mp4) · English on-screen instructions, no audio.
+Hold **Shift** and click the command to read these steps in Revit without starting it.
 
 ## Before you start
 

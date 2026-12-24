@@ -1,22 +1,22 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.2/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.3/Guide.html)
 
 # ![](icons/Update.png) User Guide
 
-Find instructions, examples and the shared parameter reference even when you are offline.
+Keep a tool’s instructions beside your model while you work.
 
 **GSI → User Guide**
 
-[Download the 0:21 video example](https://github.com/GSI-BIM/GSI-Revit/raw/v0.2.0-preview.2/guide/video/user-guide.mp4) · English on-screen instructions, no audio.
+Choose **GSI → User Guide** to read this topic in Revit.
 
 ## Before you start
 
-Install the bundled Guide.html with the add-in. A browser is needed to open the file.
+Open the **GSI** tab in any mode. You can read the guide offline.
 
 ## Steps
 
-1. Choose **User Guide** on the **GSI** tab. It is beside the mode selector in every working mode. The guide opens in your default browser.
-2. Search for a button or field, such as **GSI_Floor**. Choose an entry to jump to the steps. Use your browser’s Find command to search the full text.
-3. Check the ribbon path and try the example on a copy. The written guide works offline. Follow a video link while online or open a previously downloaded lesson.
+1. Click **User Guide** beside the mode selector. To open a specific guide, hold **Shift** while you click a command. This opens its instructions without running it.
+2. Search for **GSI_Floor** and choose **Write Floor**. Use **Ctrl+F** to return to the search box. Filter by mode to narrow the list.
+3. Read the three steps and compare your result with the example. Expand **Detailed instructions** for the full procedure or **Troubleshooting and tips** for help with common issues.
 
 ## Example
 
@@ -26,11 +26,11 @@ Install the bundled Guide.html with the add-in. A browser is needed to open the 
 
 ## Check your result
 
-The **Write Floor** entry explains how to verify a floor label.
+The **Write Floor** example shows how a low point determines the value in **GSI_Floor**.
 
 ## What to watch for
 
-If the guide is missing, close Revit and run **Install / Update** again. The downloadable HTML file also works on its own.
+Hover over a button for a quick example. Press **F1** there to open the matching browser page. Choose **Full reference** in the guide to browse all 25 shared parameters.
 
 ---
 

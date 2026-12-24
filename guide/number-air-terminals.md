@@ -1,4 +1,4 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.2/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.3/Guide.html)
 
 # ![](icons/AirTerminalNumbering.png) Number Air Terminals
 
@@ -6,7 +6,7 @@ Assign terminal identifiers in a continuous or system-based series.
 
 **GSI → Mode → HVAC   /   Parameters → Number Air Terminals**
 
-[Download the 0:19 video example](https://github.com/GSI-BIM/GSI-Revit/raw/v0.2.0-preview.2/guide/video/number-air-terminals.mp4) · English on-screen instructions, no audio.
+Hold **Shift** and click the command to read these steps in Revit without starting it.
 
 ## Before you start
 

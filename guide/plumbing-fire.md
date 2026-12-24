@@ -1,4 +1,4 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.2/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.3/Guide.html)
 
 # ![](icons/LineLength.png) Mode → Plumbing / Fire
 
@@ -6,7 +6,7 @@ Work with water, waste and fire protection systems across the host model.
 
 **GSI → Mode → Plumbing / Fire**
 
-[Download the 0:21 video example](https://github.com/GSI-BIM/GSI-Revit/raw/v0.2.0-preview.2/guide/video/plumbing-fire.mp4) · English on-screen instructions, no audio.
+Choose **GSI → User Guide** to read this topic in Revit.
 
 ## Before you start
 

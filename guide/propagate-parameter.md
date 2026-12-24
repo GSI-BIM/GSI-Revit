@@ -1,4 +1,4 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.2/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.3/Guide.html)
 
 # ![](icons/PipeRoute.png) Propagate Parameter
 
@@ -6,7 +6,7 @@ Copy a value from equipment or a fitting along selected connected pipe branches.
 
 **GSI → Mode → HVAC   /   Parameters → Propagate Parameter**
 
-[Download the 0:21 video example](https://github.com/GSI-BIM/GSI-Revit/raw/v0.2.0-preview.2/guide/video/propagate-parameter.mp4) · English on-screen instructions, no audio.
+Hold **Shift** and click the command to read these steps in Revit without starting it.
 
 ## Before you start
 
