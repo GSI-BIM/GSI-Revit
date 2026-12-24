@@ -2,7 +2,7 @@
 
 For help in Revit, hover over a button for the short version or hold **Shift** while clicking a command to open its instructions. Choose **GSI → User Guide** to search all 39 entries. Menu headings, mode choices and tools each have a page.
 
-[Download the offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.3/Guide.html) · [25 shared parameters and file formats](reference.md)
+[Download the offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html) · [25 shared parameters and file formats](reference.md)
 
 ## First exercise
 
@@ -34,7 +34,7 @@ Choose [HVAC](hvac.md). Run [System Name](system-name.md), [Sort Order](sort-ord
 | [Write Element IDs](write-element-ids.md) | Store the current Revit element ID as searchable text in GSI_ElementId. |
 | [Write Floor](write-floor.md) | Label an element’s floor from the lowest point of its geometry. |
 | [Write Room](write-room.md) | Write room information from an architectural link to point-based host elements. |
-| [Line Length](line-length.md) | Measure several detail or model curves and copy their total in metres. |
+| [Line Length](line-length.md) | Add up the lengths of selected detail or model curves. GSI copies the total in metres. |
 | [Fill Parameters](fill-parameters.md) | Use rules to write up to six existing instance or type parameters. |
 | [Clash Manager](clash-manager.md) | Locate reported clashes in 3D and track review decisions. |
 

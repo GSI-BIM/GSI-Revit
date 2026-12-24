@@ -1,8 +1,8 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.3/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
 
 # ![](icons/LineLength.png) Line Length
 
-Measure several detail or model curves and copy their total in metres.
+Add up the lengths of selected detail or model curves. GSI copies the total in metres.
 
 **GSI → Mode → General   /   Parameters → Line Length**
 
@@ -10,7 +10,7 @@ Hold **Shift** and click the command to read these steps in Revit without starti
 
 ## Before you start
 
-Open a test view. For this exercise, draw one 2 m detail line and one 3 m detail line.
+Draw two detail lines in a test view. Make one 2 m long and the other 3 m long.
 
 ## Steps
 
@@ -26,7 +26,7 @@ Open a test view. For this exercise, draw one 2 m detail line and one 3 m detail
 
 ## Check your result
 
-The two lines total **5.0 m**. The clipboard contains the number.
+The total is **5.0 m**. Pasting gives you **5.0**.
 
 ## What to watch for
 
