@@ -1,0 +1,39 @@
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.2/Guide.html)
+
+# ![](icons/QuantityFillMissing.png) Quantity → Fill Blanks
+
+Complete missing quantities and units independently.
+
+**GSI → Mode → HVAC   /   Parameters → Quantity → Fill Blanks**
+
+**GSI → Mode → Plumbing / Fire   /   Parameters → Quantity → Fill Blanks**
+
+[Download the 0:20 video example](https://github.com/GSI-BIM/GSI-Revit/raw/v0.2.0-preview.2/guide/video/fill-blanks.mp4) · English on-screen instructions, no audio.
+
+## Before you start
+
+Check for intentional zeros first. GSI treats zero as a missing quantity in this calculation.
+
+## Steps
+
+1. Open **Quantity → Fill Blanks**. Find a sample pipe with a nonzero quantity and a blank unit. Note the existing value.
+2. Check the unit and allowance for each category. Use a 0% allowance where you want the measured value. Check the proposed units against existing entries.
+3. Click **Calculate** and review the two fields. A missing amount is calculated even when a unit exists. A missing unit can be filled while the existing amount remains in place.
+
+## Example
+
+| GSI_Quantity | GSI_Unit | Calculate | After |
+| --- | --- | --- | --- |
+| 6 | Empty | Fill Blanks | 6 m |
+
+## Check your result
+
+A pipe with quantity **6** and no unit should now show **6 m**.
+
+## What to watch for
+
+For stale nonzero quantities after geometry changes, review the affected categories and use Overwrite only if replacement is intended.
+
+---
+
+[← Lesson index](README.md) · [Create Schedule →](create-schedule.md)

@@ -1,0 +1,37 @@
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.2/Guide.html)
+
+# ![](icons/ValveNumbering.png) Number Fire Dampers
+
+Classify damper types and assign numbers to their instances.
+
+**GSI → Mode → HVAC   /   Parameters → Number Fire Dampers**
+
+[Download the 0:19 video example](https://github.com/GSI-BIM/GSI-Revit/raw/v0.2.0-preview.2/guide/video/number-fire-dampers.mp4) · English on-screen instructions, no audio.
+
+## Before you start
+
+Save the model under its permanent name. Assign one operator to the local project register and back it up.
+
+## Steps
+
+1. Select the damper families and click **Next**. Choose only the relevant duct accessory families. In **Set Damper Types**, assign **NO** for normally open, **NC** for normally closed or **SD** for smoke dampers.
+2. Choose **Sequential** or **By system** and set a prefix. Try **FD-** for a sequential series. Review **Suffix** and **Append Parameters…**. Use **Done** to return to the preview.
+3. Check **Keep formatting** and click **Apply**. Choose **Apply new format** only if existing numbers should change format. Verify all type assignments before writing.
+
+## Example
+
+| Family | Type code | Prefix | Verify |
+| --- | --- | --- | --- |
+| Fire damper | NC | FD- | Number + type |
+
+## Check your result
+
+Check **GSI_DamperType** and **GSI_DamperNumber** together.
+
+## What to watch for
+
+If Apply is disabled, assign a code to each listed type. **Clear Project Register…** erases local numbering history. Use it only for a deliberate reset.
+
+---
+
+[← Lesson index](README.md) · [Number Air Terminals →](number-air-terminals.md)

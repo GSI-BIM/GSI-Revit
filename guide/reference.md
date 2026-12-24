@@ -1,0 +1,77 @@
+[← Lesson index](README.md)
+
+# Shared parameters and settings
+
+GSI reads its bundled GSI_SharedParameters.txt file and restores the previous Revit shared parameter path. Keep the names and GUIDs together. Commands bind the fields they need. GSI_Room, GSI_Level and GSI_AirTerminalType are reserved for templates or future workflows.
+
+| Parameter | Type | Purpose |
+| --- | --- | --- |
+| GSI_AirTerminalNumber | Text | Assigned air terminal identifier. |
+| GSI_AirTerminalType | Text | Air terminal type code. |
+| GSI_DamperNumber | Text | Assigned fire or smoke damper identifier. |
+| GSI_DamperType | Text | Fire or smoke damper type code. |
+| GSI_Description | Text | Product description and technical information. |
+| GSI_DuctWallOverride | Length | Optional positive system override for duct wall thickness. |
+| GSI_DuctWallThickness | Length | Calculated sheet thickness for rigid ductwork and fittings. |
+| GSI_ElementId | Text | Revit element ID stored as text. |
+| GSI_Floor | Text | Floor label determined from the bottom elevation. |
+| GSI_ItemNumber | Text | Item position in a schedule. |
+| GSI_LeakageClass | Text | Air leakage class of a duct system. |
+| GSI_Level | Text | Level label. |
+| GSI_Manufacturer | Text | Manufacturer or supplier. |
+| GSI_Mark | Text | Type or catalogue reference. |
+| GSI_Mass | Text | Mass per unit with an optional unit label. |
+| GSI_Notes | Text | Additional schedule notes. |
+| GSI_ProductCode | Text | Manufacturer product code. |
+| GSI_Quantity | Number | Calculated amount including the selected allowance. |
+| GSI_Room | Text | Room label. |
+| GSI_RoomName | Text | Name of the room in the linked architectural model. |
+| GSI_RoomNumber | Text | Number of the room containing the element. |
+| GSI_RoomType | Text | Room use or classification. |
+| GSI_SortOrder | Number | Numeric sort key for schedule groups. |
+| GSI_SystemName | Text | Normalized system name. |
+| GSI_Unit | Text | Unit used for the scheduled quantity. |
+
+## Files and project settings
+
+### Before editing
+
+Start with a test copy and check write access. Review completed batches before saving or synchronising a cancelled operation. Calculations use metric units. Verify allowance factors and duct sizing rules against your project specification.
+
+### Local settings
+
+GSI stores preferences, numbering registers, rules, export lists and logs under %LOCALAPPDATA%\GSI. Logs may include user names, model names, paths, IDs and field values. Review them before sharing. Choose one numbering operator per shared project and back up the local registers.
+
+### Clash reports
+
+For Navisworks HTML, include the element ID and model path for both sides. For CSV or XLSX, use the following headers with current model names and numeric Revit IDs. The Floor column is optional.
+
+`Test Name,Clash,Status,id1,Category1,Model1,Elevation1,id2,Category2,Model2,Elevation2,Floor`
+
+### Shared clash review
+
+Journals are personal by default. For team access, set the Windows environment variable GSI_CLASH_JOURNALS to the same trusted, writable absolute folder on each workstation. Restart Revit.
+
+### Export workbooks
+
+In Export Models, choose Create Excel. Keep the worksheet name Models and the first three columns Export, Source RVT and Save to. Use Yes or No in Export. Save and close the workbook before reloading it in GSI.
+
+### Setup and repair
+
+Run Install / Update with Revit closed to restore a missing shared parameter file or guide. Use the same installer to remove the add-in for selected years. Settings and registration are kept unless you remove them separately.
+
+## Access and privacy
+
+### Online verification
+
+On first launch, enter your name and email and accept the notice to register for free. GSI checks access before starting each project tool. If verification fails, restore connectivity and choose Account → Retry. A running transaction can finish. Mode and User Guide remain available offline.
+
+### Private registration
+
+GSI-BIM stores your name, self-reported email, registration time, access status, random registration ID and key hash in a private database. GSI sends no project files, model names, project paths or hardware serial numbers to this service. Windows protects the key for the current Windows profile across supported Revit versions on this computer.
+
+### Removal
+
+While online, choose GSI → Account → Remove registration and confirm to delete your active registration and local key before uninstalling. Uninstalling by itself preserves the key and settings.
+
+[Registration and privacy details](https://gsi-revit-access.gushchinsi07.chatgpt.site/)
