@@ -1,22 +1,22 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/SpecificationTemplate.png) Create Schedule
 
 Create a nine-column GSI schedule grouped by system and ordered by the sort key.
 
-**GSI → Mode → Plumbing / Fire   /   Schedules → Create Schedule**
+**GSI MEP → Plumbing / Fire → Create Schedule**
 
-**GSI → Mode → Schedules + QA   /   Schedules → Create Schedule**
+**GSI Data → Schedules → Create Schedule**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
 ## Before you start
 
-Fill GSI_Description first. Run System Name, Sort Order and Quantity in the appropriate discipline. Empty descriptions are filtered out.
+Fill GSI_Description first. On the appropriate **GSI MEP** panel, run **System Name**, **Sort Order** and a **Quantity** calculation. Empty descriptions are filtered out.
 
 ## Steps
 
-1. Click **Create Schedule** and check the template fields. Use **Plumbing / Fire** for the plumbing workflow or **Schedules + QA** for the general preset. Use **Refresh Fields** if prompted.
+1. Click **Create Schedule** and check the template fields. Use **GSI MEP → Plumbing / Fire** for the plumbing workflow or **GSI Data → Schedules** for the general preset. Use **Refresh Fields** if prompted.
 2. Enter a unique schedule name, such as **MEP Takeoff**. Review the selected fields. The template uses GSI_SystemName and GSI_SortOrder for grouping and sorting. Check any missing parameter bindings before proceeding.
 3. Click **Create Schedule** in the window. Wait for the new schedule to open and inspect an example system group. In mixed models, add any further discipline filters in Revit.
 
@@ -36,4 +36,4 @@ If the schedule opens empty, inspect GSI_Description on a sample instance. For a
 
 ---
 
-[← Lesson index](README.md) · [Schedule Builder →](schedule-builder.md)
+[← Lesson index](README.md) · [Write Element IDs →](write-element-ids.md)

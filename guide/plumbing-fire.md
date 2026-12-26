@@ -1,12 +1,12 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
-# ![](icons/LineLength.png) Mode → Plumbing / Fire
+# ![](icons/LineLength.png) Plumbing / Fire on GSI MEP
 
-Work with water, waste and fire protection systems across the host model.
+Check water, waste and fire protection systems across the host model.
 
-**GSI → Mode → Plumbing / Fire**
+**GSI Model → Start → User Guide**
 
-Choose **GSI → User Guide** to read this topic in Revit.
+Choose **GSI Model → Start → User Guide** to read this topic in Revit.
 
 ## Before you start
 
@@ -14,23 +14,23 @@ Use a test copy with pipes assigned to classified Revit systems.
 
 ## Steps
 
-1. Choose **GSI → Mode → Plumbing / Fire**.
-2. Open **Sum Parameters** to inspect the model totals. The plumbing calculation identifies eligible systems from Revit classifications. A selection does not limit it.
-3. Check the categories before calculating quantities. Use **Quantity → Fill Blanks** to keep existing nonzero quantities and filled units.
+1. Open **GSI MEP** and find **Plumbing / Fire**. This panel has its own **System Name**, **Sum Parameters**, **Sort Order** and **Quantity** controls.
+2. Click **Sum Parameters** in this panel. GSI identifies eligible systems by their Revit classifications. The current selection does not limit this summary.
+3. Check the reported categories and pipe lengths. Compare them with a pipe schedule that includes the same systems. For a plumbing schedule, use **Create Schedule** in the same panel.
 
 ## Example
 
-| Mode | Scope | Review | Compare |
+| Tab | Panel | Scope | Compare |
 | --- | --- | --- | --- |
-| Plumbing / Fire | Host model | Pipe categories | Pipe schedule |
+| GSI MEP | Plumbing / Fire | Host model | Pipe schedule |
 
 ## Check your result
 
-Compare the pipe total with a schedule of the same scope.
+The report includes supported pipes outside the selection.
 
 ## What to watch for
 
-If a system is missing, check its classification and connections. For a selection-only total switch to HVAC and choose Entire selection.
+If a system is missing, check its classification and connections. For a selection-only total, use **Sum Parameters** on the **HVAC** panel and choose **Entire selection**.
 
 ---
 

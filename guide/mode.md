@@ -1,37 +1,37 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
-# ![](icons/WorkingMode.png) Mode
+# ![](icons/WorkingMode.png) The six GSI tabs
 
-Use the Mode menu to change which tools appear on the GSI tab.
+Find a tool by the task you want to complete.
 
-**GSI → Mode**
+**GSI Model → Start → User Guide**
 
-Choose **GSI → User Guide** to read this topic in Revit.
+Choose **GSI Model → Start → User Guide** to read this topic in Revit.
 
 ## Before you start
 
-Open Revit with GSI installed. Finish the current command first.
+Open a project and look for the six GSI tabs on the Revit ribbon. You can read the guide offline.
 
 ## Steps
 
-1. Open the **GSI** tab and find the **Mode** panel. The menu shows the current mode, so its second line can differ from the screenshots you see elsewhere.
-2. Expand **Mode** and choose the group you need. Use **General** for links, **HVAC** for ventilation and heating, **Plumbing / Fire** for water and fire systems, or **Schedules + QA** for checks.
-3. Switch to **Schedules + QA** and look for **Review**. Switch back the same way. The mode selector and the offline guide stay available if the registration service is unreachable.
+1. Start on **GSI Model** for links, selection and measurements. The **Start** panel contains **User Guide** and **Account**. On **GSI MEP**, the HVAC and Plumbing / Fire panels have separate commands for their respective systems.
+2. Use **GSI Data** for fields, text and schedules. For example, **Write Floor** is in **Parameters** and **Create Schedule** is in **Schedules**.
+3. Use **GSI Views** and **GSI Sheets** to prepare drawings. Open **GSI QA** to review clashes, warnings, model data and engineering checks. Look for **Find by ID** on the **Coordination** panel.
 
 ## Example
 
-| Ribbon | Starting mode | Choose | Visible panel |
+| Task | Tab | Panel | Tool |
 | --- | --- | --- | --- |
-| GSI | General | Schedules + QA | Review |
+| Locate an ID | GSI QA | Coordination | Find by ID |
 
 ## Check your result
 
-The visible panels change. The model stays untouched.
+You can reach **Find by ID** from **GSI QA → Coordination** without changing any project data.
 
 ## What to watch for
 
-If a tool is missing, check the mode and open a project. GSI saves the mode separately for each Revit year in your Windows profile.
+If you know the tool name but not its tab, open **GSI Model → Start → User Guide**. Search by name and look at the path above the instructions.
 
 ---
 
-[← Lesson index](README.md) · [Account →](account.md)
+[← Lesson index](README.md) · [GSI Model →](general.md)

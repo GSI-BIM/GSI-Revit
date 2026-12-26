@@ -1,22 +1,22 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/Quantity.png) Quantity
 
 Choose whether to recalculate quantities or preserve existing entries.
 
-**GSI → Mode → HVAC   /   Parameters → Quantity**
+**GSI MEP → HVAC → Quantity**
 
-**GSI → Mode → Plumbing / Fire   /   Parameters → Quantity**
+**GSI MEP → Plumbing / Fire → Quantity**
 
-Choose **GSI → User Guide** to read this topic in Revit.
+Choose **GSI Model → Start → User Guide** to read this topic in Revit.
 
 ## Before you start
 
-Open an editable copy and review GSI_Quantity and GSI_Unit. Both options work across the active discipline’s supported model elements.
+Open an editable copy and review GSI_Quantity and GSI_Unit. Both options affect supported model elements throughout the discipline covered by the panel.
 
 ## Steps
 
-1. Open **Quantity** in **HVAC** or **Plumbing / Fire**. Opening the menu just exposes the two calculation choices.
+1. Expand **Quantity** on **GSI MEP**. Use the menu under **HVAC** for ventilation and heating or the one under **Plumbing / Fire** for water, waste and fire systems. Opening the menu leaves the model unchanged.
 2. Use **Overwrite** to recalculate both fields. Choose this when lengths, counts, areas or your allowance percentages have changed and manual entries may be replaced.
 3. Use **Fill Blanks** to preserve populated fields. A zero quantity is treated as missing. Review category allowances in the calculation window before clicking **Calculate**.
 

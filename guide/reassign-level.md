@@ -1,16 +1,16 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/RebindLevel.png) Reassign Level
 
 Change the reference level of rigid ducts, pipes and cable trays using their bottom elevation.
 
-**GSI → Mode → Schedules + QA   /   Review → Reassign Level**
+**GSI QA → Engineering → Reassign Level**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
 ## Before you start
 
-Save a copy and select one run first. This changes the actual reference level. Use Write Floor if you only need a text label.
+Save a copy and select one run first. This changes the actual reference level. Use **GSI Data → Parameters → Write Floor** if you only need a text label.
 
 ## Steps
 

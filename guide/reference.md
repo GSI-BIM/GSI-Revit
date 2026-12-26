@@ -64,7 +64,7 @@ Run Install / Update with Revit closed to restore a missing shared parameter fil
 
 ### Online verification
 
-On first launch, enter your name and email and accept the notice to register for free. GSI checks access before starting each project tool. If verification fails, restore connectivity and choose Account → Retry. A running transaction can finish. Mode and User Guide remain available offline.
+On your first project command or when you open Account, enter your name and email and accept the notice to register for free. GSI checks access before starting each project tool. If verification fails, restore connectivity and choose Account → Retry. A running transaction can finish. The guide works offline.
 
 ### Private registration
 
@@ -72,6 +72,6 @@ GSI-BIM stores your name, self-reported email, registration time, access status,
 
 ### Removal
 
-While online, choose GSI → Account → Remove registration and confirm to delete your active registration and local key before uninstalling. Uninstalling by itself preserves the key and settings.
+While online, choose GSI Model → Start → Account → Remove registration and confirm to delete your active registration and local key before uninstalling. Uninstalling by itself preserves the key and settings.
 
 [Registration and privacy details](https://gsi-revit-access.gushchinsi07.chatgpt.site/)

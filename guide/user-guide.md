@@ -1,21 +1,21 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/Update.png) User Guide
 
 Keep a tool’s instructions beside your model while you work.
 
-**GSI → User Guide**
+**GSI Model → Start → User Guide**
 
-Choose **GSI → User Guide** to read this topic in Revit.
+Choose **GSI Model → Start → User Guide** to read this topic in Revit.
 
 ## Before you start
 
-Open the **GSI** tab in any mode. You can read the guide offline.
+Open **GSI Model** and find the **Start** panel. You can read the guide offline without registering.
 
 ## Steps
 
-1. Click **User Guide** beside the mode selector. To open a specific guide, hold **Shift** while you click a command. This opens its instructions without running it.
-2. Search for **GSI_Floor** and choose **Write Floor**. Use **Ctrl+F** to return to the search box. Filter by mode to narrow the list.
+1. Click **User Guide**. To open a specific lesson directly, hold **Shift** while clicking a command. The command does not run.
+2. Search for **GSI_Floor** and choose **Write Floor**. Choose **Search** or press **Ctrl+F** to return to the search field. Filter by tab to narrow the list.
 3. Read the three steps and compare your result with the example. Expand **Detailed instructions** for the full procedure or **Troubleshooting and tips** for help with common issues.
 
 ## Example

@@ -1,44 +1,48 @@
 # GSI for Revit
 
-**31 free tools for Revit 2021–2026 on Windows.** Coordinate linked models, prepare MEP schedules, check ductwork and review project data on a single GSI ribbon tab.
+**81 free tools for Revit 2021–2026 on Windows**. The 0.3 preview adds 50 commands and organises the ribbon into six tabs. You can move straight from a model check to a view or a sheet.
 
-[Download the Windows installer](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/GSI-Revit-Setup.exe) · [Release notes](https://github.com/GSI-BIM/GSI-Revit/releases/tag/v0.2.0-preview.4) · [SHA-256 checksums](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/SHA256SUMS.txt)
+[Download the Windows installer](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/GSI-Revit-Setup.exe) · [Release notes](https://github.com/GSI-BIM/GSI-Revit/releases/tag/v0.3.0-preview.1) · [SHA-256 checksums](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/SHA256SUMS.txt)
 
-## Help inside Revit
+## Where to find a tool
 
-**Hold Shift and click a command** to read its guide without running it. Leave the window beside your model while you work. Each page includes three steps, an example, a result to check and expandable tips.
-
-- Hover over a button for a quick example. Press **F1** while hovering for its full page in your browser.
-- Open **GSI → User Guide** or press **Ctrl+F** in the guide to search all 39 entries by tool or field. Try `GSI_Floor` to find **Write Floor**.
-- Choose **Full reference** for all 25 shared parameters, file formats and project settings.
-
-[Browse the guide by mode](guide/README.md) · [Try Line Length](guide/line-length.md) · [Download the offline reference](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
-
-## Get started
-
-1. Close Revit and run **GSI-Revit-Setup.exe**. Select your Revit versions and choose **Install / Update**. The installer includes the English guide and 25 shared parameters.
-2. Start Revit. Enter your name and email in the GSI window, read the data use notice and choose **Register**. You can reopen this window from **GSI → Account**.
-3. Open a test copy and choose **GSI → Mode → General**. Hold **Shift** and click **Line Length** to see the example.
-4. Draw two detail lines, one 2 m long and one 3 m long. Select both and click **Line Length** normally. Check for a total of **5.0 m**.
-
-This preview is unsigned. Check the download against the published checksum and follow your organisation’s software policy. To remove the add-in, close Revit and run setup again.
-
-## Tools
-
-| Mode | What you can do |
+| Ribbon tab | Tasks |
 | --- | --- |
-| General | Manage links and worksets, export models, find linked IDs, measure lines, fill parameters, write floors and rooms, and review clashes. |
-| HVAC | Propagate data along pipes, calculate quantities and duct thickness, describe ducts, place unions, fill schedule fields and number fire dampers and air terminals. |
-| Plumbing / Fire | Standardise system names, calculate totals, set sort order and create MEP schedules. |
-| Schedules + QA | Build schedules, import Excel ranges, renumber sheets, find elements, check open ends, audit GSI fields, reassign levels and measure insulation. |
+| GSI Model | Open the guide, manage your account, load links, export models, save a selection for the session, trace connections and find hosts. |
+| GSI MEP | Work with HVAC, ductwork, equipment and plumbing. Each panel sets the discipline for its own commands. |
+| GSI Data | Fill parameters, join or extract text, number by position, compare values, edit a text field with CSV and build schedules. |
+| GSI Views | Create plans by level, duplicate and rename views, apply templates, match filters or crops and focus on selected items in 3D. |
+| GSI Sheets | Create sheets from views, renumber them, align viewports, repeat legends or schedules, change title blocks and check the issue set. |
+| GSI QA | Review warnings and clashes, find repeated marks and dimension overrides, inspect rooms, check MEP systems and review pipe slopes. |
+
+The same operation in two discipline panels counts once. The guide, account controls and menu headings are separate from the 81 tools.
+
+## Try it on a copy
+
+1. Close Revit and run **GSI-Revit-Setup.exe**. Select your Revit years and choose **Install / Update**. The installer includes the English guide and 25 shared parameters.
+2. Open a test project. Go to **GSI Model → Measure**. Hold **Shift** and click **Line Length** for the instructions. Help works offline.
+3. Draw two detail lines, one 2 m long and one 3 m long. Select them and click **Line Length** normally. The first project command asks for a name, an email address and consent if this Windows profile has no registration. A registered profile is checked automatically. Look for a total of **5.0 m**.
+4. Try **GSI Views → Duplicate Views** and review the proposed names. Apply one row and check the result in the Project Browser.
+
+For help with another command, hold **Shift** and click it. Press **F1** over a ribbon button to open the matching browser page. Open **GSI Model → Start → User Guide** to search all 89 topics, including the new tools. Try **Ctrl+F** and enter `GSI_Floor`.
+
+[Browse by tab](guide/README.md) · [Line Length](guide/line-length.md) · [Download the offline reference](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
+
+This preview is unsigned. Verify the download against the published checksum. Automated checks cover the packaged files. Model operations still need testing inside Revit. Run setup again with Revit closed to update or remove selected years.
 
 ## Registration and privacy
 
 GSI checks access over HTTPS before each tool starts. An internet connection is required. One free registration covers the supported Revit versions in the same Windows profile. Windows protects the local key.
 
-GSI-BIM stores your name, self-reported email, registration date, access status, a random registration ID and a hash of the key in a private database. No Revit model contents, project paths or hardware serial numbers are sent to the registration service. Choose **GSI → Account → Remove registration** before uninstalling to erase your active registration and local key. Uninstalling alone keeps your registration.
+GSI-BIM stores your name, self-reported email, registration date, access status, a random registration ID and a hash of the key in a private database. No Revit model contents, project paths or hardware serial numbers are sent to the registration service. Choose **GSI Model → Start → Account → Remove registration** before uninstalling to erase your active registration and local key. Uninstalling alone keeps your registration.
 
-[Access and privacy details](https://gsi-revit-access.gushchinsi07.chatgpt.site/) · [English user guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html) · [GSI shared parameters](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/GSI_SharedParameters.txt)
+[Access and privacy details](https://gsi-revit-access.gushchinsi07.chatgpt.site/) · [English user guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html) · [GSI shared parameters](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/GSI_SharedParameters.txt)
+
+## Editing data
+
+Review the **Current** and **Proposed** values and select the rows to apply. For CSV exchange, export one editable instance text field. Keep the ID columns as text, edit **NewValue** only and use UTF-8. Import checks the project and skips stale rows. Copies can share identifiers, so confirm the project and rows before applying changes. Aligned group parameters are excluded from these text edits.
+
+GSI Draft Serif is a customised version of [Source Serif 4](https://github.com/adobe-fonts/source-serif). The embedded font is distributed under the SIL Open Font License, included in the offline reference.
 
 ## Before using a live project
 

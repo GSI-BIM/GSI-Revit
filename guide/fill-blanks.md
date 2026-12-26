@@ -1,12 +1,12 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/QuantityFillMissing.png) Quantity → Fill Blanks
 
 Complete missing quantities and units independently.
 
-**GSI → Mode → HVAC   /   Parameters → Quantity → Fill Blanks**
+**GSI MEP → HVAC → Quantity → Fill Blanks**
 
-**GSI → Mode → Plumbing / Fire   /   Parameters → Quantity → Fill Blanks**
+**GSI MEP → Plumbing / Fire → Quantity → Fill Blanks**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -16,7 +16,7 @@ Check for intentional zeros first. GSI treats zero as a missing quantity in this
 
 ## Steps
 
-1. Open **Quantity → Fill Blanks**. Find a sample pipe with a nonzero quantity and a blank unit. Note the existing value.
+1. On the correct **GSI MEP** panel, choose **Quantity → Fill Blanks**. Find a sample pipe with a nonzero quantity and a blank unit. Note the existing value.
 2. Check the unit and allowance for each category. Use a 0% allowance where you want the measured value. Check the proposed units against existing entries.
 3. Click **Calculate** and review the two fields. A missing amount is calculated even when a unit exists. A missing unit can be filled while the existing amount remains in place.
 

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/DuctWallThickness.png) Duct Wall Thickness
 
 Calculate GSI_DuctWallThickness for rigid ducts and fittings.
 
-**GSI → Mode → HVAC   /   Parameters → Duct Wall Thickness**
+**GSI MEP → Ductwork → Duct Wall Thickness**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 

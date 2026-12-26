@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/Specification.png) Schedule Builder
 
 Make a custom schedule with your own field selection and column order.
 
-**GSI → Mode → Schedules + QA   /   Schedules → Schedule Builder**
+**GSI Data → Schedules → Schedule Builder**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 

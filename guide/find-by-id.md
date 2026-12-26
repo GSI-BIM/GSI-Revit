@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/FindById.png) Find by ID
 
 Find one or more elements in the active project using their numeric Revit IDs.
 
-**GSI → Mode → Schedules + QA   /   Review → Find by ID**
+**GSI QA → Coordination → Find by ID**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 

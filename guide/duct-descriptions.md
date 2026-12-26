@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/DuctNaming.png) Duct Descriptions
 
 Build GSI_Description from duct type comments, leakage class, thickness and size.
 
-**GSI → Mode → HVAC   /   Parameters → Duct Descriptions**
+**GSI MEP → Ductwork → Duct Descriptions**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -15,8 +15,8 @@ Check the duct type’s Type Comments, fill GSI_LeakageClass on the duct system 
 ## Steps
 
 1. Open **Duct Descriptions** and click **Refresh Preview**. Check a round and a rectangular example. A system value of B should appear as **leakage class B**.
-2. Compare **Current** with **After recording**. Use **Skipped only** to diagnose incomplete data. Use **Reload Latest** if the shared project needs a refresh, then review the preview again.
-3. Check the ready count and use the write button. The button starts with **Write down everything ready**. Search and table filters only change the display. All ready changes are written.
+2. Compare **Current** with **Proposed**. Use **Skipped only** to diagnose incomplete data. Use **Reload Latest** if the shared project needs a refresh, then review the preview again.
+3. Check the ready count. Click **Write Changes**. Search and table filters only change the display. All ready changes are written.
 
 ## Example
 

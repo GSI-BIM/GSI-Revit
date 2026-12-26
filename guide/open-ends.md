@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/OpenEnds.png) Open Ends
 
 Find unconnected end connectors on rigid and flexible ducts and pipes.
 
-**GSI → Mode → Schedules + QA   /   Review → Open Ends**
+**GSI QA → Coordination → Open Ends**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 

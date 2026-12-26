@@ -1,18 +1,18 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/Sorting.png) Sort Order
 
 Write a numeric key that orders elements within schedule groups.
 
-**GSI → Mode → HVAC   /   Parameters → Sort Order**
+**GSI MEP → HVAC → Sort Order**
 
-**GSI → Mode → Plumbing / Fire   /   Parameters → Sort Order**
+**GSI MEP → Plumbing / Fire → Sort Order**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
 ## Before you start
 
-Use a writable project copy. Pick the mode for the systems you want to process.
+Use a writable project copy. On **GSI MEP**, choose the **HVAC** or **Plumbing / Fire** panel for the systems you want to process.
 
 ## Steps
 

@@ -1,22 +1,22 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/Quantity.png) Quantity → Overwrite
 
 Recalculate both GSI_Quantity and GSI_Unit with category allowances.
 
-**GSI → Mode → HVAC   /   Parameters → Quantity → Overwrite**
+**GSI MEP → HVAC → Quantity → Overwrite**
 
-**GSI → Mode → Plumbing / Fire   /   Parameters → Quantity → Overwrite**
+**GSI MEP → Plumbing / Fire → Quantity → Overwrite**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
 ## Before you start
 
-Save a copy of any manual entries. Overwrite can replace populated fields across the active discipline.
+Save a copy of any manual entries. Overwrite can replace populated fields throughout the discipline covered by the chosen panel.
 
 ## Steps
 
-1. Open **Quantity → Overwrite** and check the categories. Read the element count and unit in each row. Length is in metres, area in square metres and countable items use ea or set.
+1. On the correct **GSI MEP** panel, choose **Quantity → Overwrite**. Read the element count and unit in each row. Length is in metres, area in square metres and countable items use ea or set.
 2. Set **Allowance, %** for each category. For a 10 m pipe, enter 10 in the length category for a 10% allowance. Commit the cell edit. Use **Reset** to restore the suggested percentages.
 3. Click **Calculate** and review the report. Check GSI_Quantity and GSI_Unit together in a schedule.
 

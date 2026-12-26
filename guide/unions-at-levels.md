@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/DuctFloorUnion.png) Unions at Levels
 
 Split vertical rectangular ducts at levels and insert compatible unions.
 
-**GSI → Mode → HVAC   /   Parameters → Unions at Levels**
+**GSI MEP → Ductwork → Unions at Levels**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -30,7 +30,7 @@ A single valid crossing should have a union at the level.
 
 ## What to watch for
 
-If nothing is proposed, check verticality, shape and actual intersections. Rerun Write Element IDs and Quantity after accepting the changes.
+If nothing is proposed, check verticality, shape and actual intersections. Rerun **GSI Data → Parameters → Write Element IDs** and **GSI MEP → HVAC → Quantity** after accepting the changes.
 
 ---
 

@@ -1,36 +1,36 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
-# ![](icons/DuctNaming.png) Mode → HVAC
+# ![](icons/DuctNaming.png) GSI MEP for HVAC
 
-Show tools for ventilation, heating, ductwork and numbering.
+Check selected lengths, prepare duct descriptions and number mechanical equipment.
 
-**GSI → Mode → HVAC**
+**GSI Model → Start → User Guide**
 
-Choose **GSI → User Guide** to read this topic in Revit.
+Choose **GSI Model → Start → User Guide** to read this topic in Revit.
 
 ## Before you start
 
-Use a working copy with connected mechanical elements. Several tools update the entire model.
+Open a working copy containing two ducts of known length. Some neighbouring tools update the entire model.
 
 ## Steps
 
-1. Open **GSI**, expand **Mode** and choose **HVAC**.
-2. Find **Parameters** and select two duct segments. For a first check, use segments of the same category so both expose a length value.
-3. Open **Sum Parameters** and inspect the length total. Use **Entire selection** if you want a single total. Close the summary before changing modes.
+1. Open **GSI MEP** and find the **HVAC** panel. Use **Ductwork** for duct thickness, descriptions and unions. Use **Equipment** for schedule fields and device numbering.
+2. Select two duct segments in the model. Choose segments of the same category so both expose a length value.
+3. Click **Sum Parameters** in **HVAC** and choose **Entire selection**. Look for the length total. The separate button under **Plumbing / Fire** scans supported systems throughout the host project.
 
 ## Example
 
-| Mode | Select | Inspect | Group |
+| Tab | Panel | Select | Total |
 | --- | --- | --- | --- |
-| HVAC | 2 ducts | Sum Parameters | Entire selection |
+| GSI MEP | HVAC | 2 ducts | 5 m |
 
 ## Check your result
 
-Both selected segments contribute to the total.
+A 2 m duct and a 3 m duct should contribute **5 m** together.
 
 ## What to watch for
 
-To prepare a schedule later, run System Name, Sort Order and Quantity. Fill descriptions before switching to Schedules + QA.
+For a mechanical schedule, check system names and sort order first. Review the **Quantity** menu in **HVAC**, fill descriptions and use **GSI Data → Schedules → Create Schedule**.
 
 ---
 

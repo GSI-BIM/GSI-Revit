@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/ParameterFill.png) Fill Parameters
 
 Use rules to write up to six existing instance or type parameters.
 
-**GSI → Mode → General   /   Parameters → Fill Parameters**
+**GSI Data → Parameters → Fill Parameters**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -34,4 +34,4 @@ If a target is absent, narrow the scope and check that the parameter exists, is 
 
 ---
 
-[← Lesson index](README.md) · [Clash Manager →](clash-manager.md)
+[← Lesson index](README.md) · [Copy Field →](copy-field.md)

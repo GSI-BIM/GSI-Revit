@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/ThicknessIssues.png) Thickness Issues in 3D
 
 Locate elements skipped during the latest duct wall thickness calculation.
 
-**GSI → Mode → HVAC   /   Parameters → Thickness Issues in 3D**
+**GSI MEP → Ductwork → Thickness Issues in 3D**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 

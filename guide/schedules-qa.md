@@ -1,32 +1,32 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
-# ![](icons/TestMode.png) Mode → Schedules + QA
+# ![](icons/TestMode.png) Drawings and checks
 
-Show schedule, sheet and model review tools.
+Find schedules, check the drawing set and trace an issue back to its model element.
 
-**GSI → Mode → Schedules + QA**
+**GSI Model → Start → User Guide**
 
-Choose **GSI → User Guide** to read this topic in Revit.
+Choose **GSI Model → Start → User Guide** to read this topic in Revit.
 
 ## Before you start
 
-Open a project and note a valid element ID in that model.
+Open a project with a drawing sheet. Note a valid element ID in that project for the last step.
 
 ## Steps
 
-1. Choose **GSI → Mode → Schedules + QA**.
-2. Find the **Review** panel and click **Find by ID**. The **Schedules** panel also includes Create Schedule, Schedule Builder and Import Excel. Use **Sheets** for sheet numbering.
-3. Paste the ID, click **Find** and select the result. Choose **Show** to locate the element in Revit.
+1. Find **Schedules** on **GSI Data**. Use **Create Schedule** for a nine-column preset or **Schedule Builder** for a custom layout. On **GSI Views**, use **Coordination → Unplaced Views** to check which printable views have no viewport.
+2. Open **GSI Sheets → Issue → Sheet Contents**. Search for a sheet number and review the views and schedules placed on it. Use **Sheet Audit** to investigate empty layouts or missing title blocks.
+3. Open **GSI QA → Coordination → Find by ID**. Paste the element ID, click **Find**, select the result and choose **Show** to locate it.
 
 ## Example
 
-| Mode | Panel | Find by ID | Action |
+| Sheet | Check | Find by ID | Action |
 | --- | --- | --- | --- |
-| Schedules + QA | Review | 12840 | Show |
+| M-101 | Sheet Contents | 12840 | Show |
 
 ## Check your result
 
-Compare the highlighted object with the original selection.
+The highlighted object should match the ID and category in your issue notes.
 
 ## What to watch for
 

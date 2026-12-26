@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/ElementIds.png) Write Element IDs
 
 Store the current Revit element ID as searchable text in GSI_ElementId.
 
-**GSI → Mode → General   /   Parameters → Write Element IDs**
+**GSI Data → Parameters → Write Element IDs**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/SpecFill.png) Populate Schedule Fields
 
 Map ventilation and heating family data into the GSI schedule fields.
 
-**GSI → Mode → HVAC   /   Parameters → Populate Schedule Fields**
+**GSI MEP → Equipment → Populate Schedule Fields**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 

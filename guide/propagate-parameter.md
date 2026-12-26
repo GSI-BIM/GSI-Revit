@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/PipeRoute.png) Propagate Parameter
 
 Copy a value from equipment or a fitting along selected connected pipe branches.
 
-**GSI → Mode → HVAC   /   Parameters → Propagate Parameter**
+**GSI MEP → Plumbing / Fire → Propagate Parameter**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -14,7 +14,7 @@ Choose a source with pipe connectors and a populated parameter. The destination 
 
 ## Steps
 
-1. Select the source, then click **Propagate Parameter**. Alternatively, start the tool and finish picking the sources when prompted. Mark the outgoing pipe connections. Use **Select Matching Connections** only after checking the type and diameter.
+1. Select the source and choose **GSI MEP → Plumbing / Fire → Propagate Parameter**. Alternatively, start the tool and finish picking the sources when prompted. Mark the outgoing pipe connections. Use **Select Matching Connections** only after checking the type and diameter.
 2. Click **Choose Parameters** and pick the source and target. For example, copy the source Comments text into writable pipe Comments. Enable **Blanks only** to keep existing text.
 3. Click **Preview Route**, compare **Before** and **After**, then **Apply**. Check skipped branches and source IDs. Cancel if the preview includes a branch that should stay unchanged.
 
@@ -34,4 +34,4 @@ For an empty preview, check connected outlets, compatible fields and the source 
 
 ---
 
-[← Lesson index](README.md) · [Duct Wall Thickness →](duct-wall-thickness.md)
+[← Lesson index](README.md) · [Create Schedule →](create-schedule.md)

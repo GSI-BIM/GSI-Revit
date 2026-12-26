@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/ExcelImport.png) Import Excel
 
 Copy a worksheet or range into an editable Revit schedule header.
 
-**GSI → Mode → Schedules + QA   /   Schedules → Import Excel**
+**GSI Data → Schedules → Import Excel**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -34,4 +34,4 @@ If values are stale, recalculate and save the workbook before importing again. U
 
 ---
 
-[← Lesson index](README.md) · [Renumber Sheets →](renumber-sheets.md)
+[← Lesson index](README.md) · [Duplicate Views →](duplicate-views.md)

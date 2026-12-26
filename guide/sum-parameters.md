@@ -1,12 +1,12 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/LineLength.png) Sum Parameters
 
 Read numeric totals without writing values to elements.
 
-**GSI → Mode → HVAC   /   Parameters → Sum Parameters**
+**GSI MEP → HVAC → Sum Parameters**
 
-**GSI → Mode → Plumbing / Fire   /   Parameters → Sum Parameters**
+**GSI MEP → Plumbing / Fire → Sum Parameters**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -16,8 +16,8 @@ Decide whether you need a selection total or a full plumbing and fire model summ
 
 ## Steps
 
-1. For a selection total, choose **HVAC** and select two ducts. For model totals, switch to **Plumbing / Fire**. That mode scans supported systems across the host, regardless of your current selection.
-2. Click **Sum Parameters** and review the groups. In HVAC, choose **Entire selection** for one combined summary or choose a group to narrow the comparison. In Plumbing / Fire, review the detected categories.
+1. Find both **Sum Parameters** buttons on **GSI MEP**. For a selection total, select two ducts and use the **HVAC** panel. The **Plumbing / Fire** button scans supported systems across the host, regardless of your current selection.
+2. Click **Sum Parameters** on the intended panel. In HVAC, choose **Entire selection** for one combined summary or choose a group to narrow the comparison. In Plumbing / Fire, review the detected categories.
 3. Compare the length totals for like units. In HVAC, change the selection to update the summary. Use **Open in Window** when you want a larger view.
 
 ## Example

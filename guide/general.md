@@ -1,36 +1,36 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
-# ![](icons/WorkingMode.png) Mode → General
+# ![](icons/WorkingMode.png) GSI Model
 
-Show the model coordination, parameter and measurement tools.
+Manage links, select related elements and measure lines.
 
-**GSI → Mode → General**
+**GSI Model → Start → User Guide**
 
-Choose **GSI → User Guide** to read this topic in Revit.
+Choose **GSI Model → Start → User Guide** to read this topic in Revit.
 
 ## Before you start
 
-Open a test project with two straight detail lines for the first exercise.
+For a quick exercise, open a test view and draw two detail lines measuring 2 m and 3 m.
 
 ## Steps
 
-1. On the **GSI** tab, expand **Mode**.
-2. Choose **General**. Find the **Parameters** panel. The other panels include **Links** for RVT files and **Clashes** for report review.
-3. Select two detail lines and click **Line Length**. Use lines measuring 2 m and 3 m to make the total easy to check.
+1. Open **GSI Model** and locate **Measure**. The **Links** panel handles RVT files. Use **Selection** to find matching elements and **Relationships** to trace hosts, families and connected runs.
+2. Select the first line and hold **Ctrl** to add the second. Choose only the two test lines so you can check the total.
+3. Click **Line Length** and read the result. Click **OK** and paste the copied number into a note or spreadsheet.
 
 ## Example
 
-| Menu | Choose | Tool | 2 m + 3 m |
+| Tab | Panel | Tool | 2 m + 3 m |
 | --- | --- | --- | --- |
-| Mode | General | Line Length | 5.0 m |
+| GSI Model | Measure | Line Length | 5.0 m |
 
 ## Check your result
 
-The length dialog should show 5.0 m for that pair.
+The total should be **5.0 m**. The clipboard holds the number without the unit.
 
 ## What to watch for
 
-If you see duct tools, reopen Mode and select General. Complete registration through Account if a tool requests access.
+For a stored floor label or room number, see **GSI Data → Parameters**. To review a clash report, open **GSI QA → Coordination**.
 
 ---
 

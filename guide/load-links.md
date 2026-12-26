@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.2.0-preview.4/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
 
 # ![](icons/LinkManager.png) Load Links
 
 Place local or Revit Server models by shared coordinates and control their worksets.
 
-**GSI → Mode → General   /   Links → Load Links**
+**GSI Model → Links → Load Links**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
