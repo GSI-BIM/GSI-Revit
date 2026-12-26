@@ -1,8 +1,8 @@
 # GSI for Revit
 
-**81 free tools for Revit 2021–2026 on Windows**. The 0.3 preview adds 50 commands and organises the ribbon into six tabs. You can move straight from a model check to a view or a sheet.
+**181 free tools for Revit 2021–2026 on Windows**. The 0.4 preview adds 100 commands across four new tabs. The six existing tabs keep their layout.
 
-[Download the Windows installer](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/GSI-Revit-Setup.exe) · [Release notes](https://github.com/GSI-BIM/GSI-Revit/releases/tag/v0.3.0-preview.1) · [SHA-256 checksums](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/SHA256SUMS.txt)
+[Download the Windows installer](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/GSI-Revit-Setup.exe) · [Release notes](https://github.com/GSI-BIM/GSI-Revit/releases/tag/v0.4.0-preview.1) · [SHA-256 checksums](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/SHA256SUMS.txt)
 
 ## Where to find a tool
 
@@ -14,8 +14,21 @@
 | GSI Views | Create plans by level, duplicate and rename views, apply templates, match filters or crops and focus on selected items in 3D. |
 | GSI Sheets | Create sheets from views, renumber them, align viewports, repeat legends or schedules, change title blocks and check the issue set. |
 | GSI QA | Review warnings and clashes, find repeated marks and dimension overrides, inspect rooms, check MEP systems and review pipe slopes. |
+| GSI Building | Summarise rooms, number doors by room, inspect wall layers, review grid spacing and total material quantities. |
+| GSI Systems | Follow connected runs, identify loops, inspect connector gaps, total lengths by system and place insulation. |
+| GSI Detail | Align text and tags, check dimensions, find overlapping detail lines and control per-view graphics. |
+| GSI Manage | Review family and workset usage, check required fields, compare linked levels and manage selection filters. |
 
-The same operation in two discipline panels counts once. The guide, account controls and menu headings are separate from the 81 tools.
+The same operation in two discipline panels counts once. The guide, account controls and menu headings are separate from the 181 tools.
+
+## Start with the four new tabs
+
+Each new tab contains five panels of five tools. The 100 additions include 68 inspection and reporting tools and 32 commands with a change preview. Use **Shift + click** for instructions before starting. If Revit reaches its custom tab limit, look for the remaining GSI panels on **Add-Ins**.
+
+- Select two connected duct runs and choose **GSI Systems → Routes → Route Between**. The result follows the fewest connections. It does not calculate hydraulic resistance.
+- In **GSI Building → Openings → Door Marks by Room**, choose a phase and a room side. Check the proposed marks before approving any changes.
+- In a drafting view choose **GSI Detail → Linework → Endpoint Gaps** to inspect small breaks between line ends.
+- In **GSI Manage → Revit links → Compare Link Levels**, choose a loaded link. Review same-name levels and the difference between the transformed link elevation and the host elevation.
 
 ## Try it on a copy
 
@@ -24,9 +37,9 @@ The same operation in two discipline panels counts once. The guide, account cont
 3. Draw two detail lines, one 2 m long and one 3 m long. Select them and click **Line Length** normally. The first project command asks for a name, an email address and consent if this Windows profile has no registration. A registered profile is checked automatically. Look for a total of **5.0 m**.
 4. Try **GSI Views → Duplicate Views** and review the proposed names. Apply one row and check the result in the Project Browser.
 
-For help with another command, hold **Shift** and click it. Press **F1** over a ribbon button to open the matching browser page. Open **GSI Model → Start → User Guide** to search all 89 topics, including the new tools. Try **Ctrl+F** and enter `GSI_Floor`.
+For help with another command, hold **Shift** and click it. Press **F1** over a ribbon button to open the matching browser page. Open **GSI Model → Start → User Guide** to search all 189 topics, including the new tools. Try **Ctrl+F** and enter `GSI_Floor`.
 
-[Browse by tab](guide/README.md) · [Line Length](guide/line-length.md) · [Download the offline reference](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
+[Browse by tab](guide/README.md) · [Line Length](guide/line-length.md) · [Download the offline reference](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
 
 This preview is unsigned. Verify the download against the published checksum. Automated checks cover the packaged files. Model operations still need testing inside Revit. Run setup again with Revit closed to update or remove selected years.
 
@@ -36,7 +49,7 @@ GSI checks access over HTTPS before each tool starts. An internet connection is 
 
 GSI-BIM stores your name, self-reported email, registration date, access status, a random registration ID and a hash of the key in a private database. No Revit model contents, project paths or hardware serial numbers are sent to the registration service. Choose **GSI Model → Start → Account → Remove registration** before uninstalling to erase your active registration and local key. Uninstalling alone keeps your registration.
 
-[Access and privacy details](https://gsi-revit-access.gushchinsi07.chatgpt.site/) · [English user guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html) · [GSI shared parameters](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/GSI_SharedParameters.txt)
+[Access and privacy details](https://gsi-revit-access.gushchinsi07.chatgpt.site/) · [English user guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html) · [GSI shared parameters](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/GSI_SharedParameters.txt)
 
 ## Editing data
 

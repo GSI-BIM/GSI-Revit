@@ -1,0 +1,37 @@
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+
+# ![](icons/DimensionAffix.png) Dimension Affix
+
+Set or remove a prefix or suffix on selected linear dimension values.
+
+**GSI Detail → Dimensions → Dimension Affix**
+
+Hold **Shift** and click the command to read these steps in Revit without starting it.
+
+## Before you start
+
+Select editable linear dimensions in the active view. Check existing annotations before replacing them.
+
+## Steps
+
+1. Choose Prefix or Suffix.
+2. Enter text with spaces, or leave it blank to clear.
+3. Review each segment and apply selected rows.
+
+## Example
+
+| Prefix | Action | Label | Group |
+| --- | --- | --- | --- |
+| MIN. | Dimension Affix | MIN. 800 | Drawing |
+
+## Check your result
+
+A selected segment can show MIN. before its measured length.
+
+## What to watch for
+
+The command replaces the entire prefix or suffix. A blank input clears that field. It does not replace the measurement.
+
+---
+
+[← Lesson index](README.md) · [Dimension Locks →](dimension-locks.md)

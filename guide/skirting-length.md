@@ -1,0 +1,37 @@
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+
+# ![](icons/SkirtingLength.png) Skirting Length
+
+Estimate skirting from the room perimeter less door widths.
+
+**GSI Building → Rooms → Skirting Length**
+
+Hold **Shift** and click the command to read these steps in Revit without starting it.
+
+## Before you start
+
+Select enclosed rooms or clear the selection to review the project.
+
+## Steps
+
+1. Choose a phase if prompted.
+2. Check each perimeter and the door width deduction.
+3. Review missing widths and export the results.
+
+## Example
+
+| Perimeter | Action | Less 0.9 m | Group |
+| --- | --- | --- | --- |
+| 18 m | Skirting Length | 17.1 m | Building |
+
+## Check your result
+
+Each room has a non-negative estimated length.
+
+## What to watch for
+
+Only host doors with matching room assignments contribute. Check open edges, links and special finishes separately.
+
+---
+
+[← Lesson index](README.md) · [Copy Room Finishes →](room-finish-kit.md)

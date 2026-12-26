@@ -1,4 +1,4 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.3.0-preview.1/Guide.html)
+[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
 
 # ![](icons/DuctInsulationArea.png) Insulation Area
 
@@ -34,4 +34,4 @@ If no target is available, check the category and instance binding. Ambiguous fi
 
 ---
 
-[← Lesson index](README.md) · [Files and settings →](reference.md)
+[← Lesson index](README.md) · [Room Areas →](room-area-book.md)
