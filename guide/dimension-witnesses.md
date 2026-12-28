@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/DimensionWitnesses.png) Witness References
 
 Identify the elements behind the witness lines of selected dimensions.
 
-**GSI Detail → Dimensions → Witness References**
+**GSI → Detail → Dimensions → Witness References**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select dimensions with available references.
 
 ## Example
 
-| References | Action | Elements | Group |
+| References | Action | Elements | Section |
 | --- | --- | --- | --- |
-| 4 | Witness References | 3 | Drawing |
+| 4 | Witness References | 3 | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ A linked reference identifies the link instance in the current project. Referenc
 
 ---
 
-[← Lesson index](README.md) · [Short Dimension Spans →](crowded-dimensions.md)
+[← All tools](README.md) · [Short Dimension Spans →](crowded-dimensions.md)

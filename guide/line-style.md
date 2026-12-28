@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/LineStyle.png) Detail Line Style
 
 Apply one existing line style to selected detail curves.
 
-**GSI Detail → Linework → Detail Line Style**
+**GSI → Detail → Linework → Detail Line Style**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select unpinned, ungrouped detail curves owned by this view.
 
 ## Example
 
-| Old style | Action | New style | Group |
+| Old style | Action | New style | Section |
 | --- | --- | --- | --- |
-| Thin Lines | Detail Line Style | Hidden Lines | Drawing |
+| Thin Lines | Detail Line Style | Hidden Lines | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Model lines, incompatible curves and curves already using the target style are s
 
 ---
 
-[← Lesson index](README.md) · [Lengths by Style →](detail-lengths.md)
+[← All tools](README.md) · [Lengths by Style →](detail-lengths.md)

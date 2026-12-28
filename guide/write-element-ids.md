@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Data](README.md#data) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
-# ![](icons/ElementIds.png) Write Element IDs
+# ![](icons/ElementId.png) Write Element IDs
 
 Store the current Revit element ID as searchable text in GSI_ElementId.
 
-**GSI Data → Parameters → Write Element IDs**
+**GSI → Data → Parameters → Write Element IDs**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -34,4 +34,4 @@ Check worksharing ownership for skipped elements. Cancellation can leave complet
 
 ---
 
-[← Lesson index](README.md) · [Write Floor →](write-floor.md)
+[← All tools](README.md) · [Write Floor →](write-floor.md)

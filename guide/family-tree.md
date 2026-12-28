@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Model](README.md#model) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/FamilyTree.png) Family Hierarchy
 
 Find a parent family, its shared nested components and their nesting depth.
 
-**GSI Model → Relationships → Family Hierarchy**
+**GSI → Model → Relationships → Family Hierarchy**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select a family instance or one of its shared subcomponents.
 
 ## Example
 
-| Top level | Action | Depth 1 | Group |
+| Top level | Action | Depth 1 | Section |
 | --- | --- | --- | --- |
-| Door | Family Hierarchy | Handle | Select |
+| Door | Family Hierarchy | Handle | Model |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Revit does not expose unshared nested geometry as independent project instances.
 
 ---
 
-[← Lesson index](README.md) · [Find Hosts →](find-hosts.md)
+[← All tools](README.md) · [Find Hosts →](find-hosts.md)

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/RoomAreaBook.png) Room Areas
 
 Check net room areas by level and department.
 
-**GSI Building → Rooms → Room Areas**
+**GSI → Building → Rooms → Room Areas**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select rooms or clear the selection to review all enclosed rooms in the host pro
 
 ## Example
 
-| Department | Action | Area | Group |
+| Department | Action | Area | Section |
 | --- | --- | --- | --- |
 | Design | Room Areas | 185 m² | Building |
 
@@ -34,4 +34,4 @@ Rooms with no department form a separate group. Only rooms with positive area ar
 
 ---
 
-[← Lesson index](README.md) · [Room Boundaries →](room-edges.md)
+[← All tools](README.md) · [Room Boundaries →](room-edges.md)

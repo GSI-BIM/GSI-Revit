@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/RoomFinishKit.png) Copy Room Finishes
 
 Copy floor, wall, ceiling and base finish descriptions from a sample room.
 
-**GSI Building → Rooms → Copy Room Finishes**
+**GSI → Building → Rooms → Copy Room Finishes**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Choose a room with the required finish descriptions. The tool searches the host 
 
 ## Example
 
-| Sample floor | Action | Target floor | Group |
+| Sample floor | Action | Target floor | Section |
 | --- | --- | --- | --- |
 | Oak | Copy Room Finishes | Oak | Building |
 
@@ -34,4 +34,4 @@ Empty source fields never clear target text. Fill blanks only preserves existing
 
 ---
 
-[← Lesson index](README.md) · [Assign Department →](room-department.md)
+[← All tools](README.md) · [Assign Department →](room-department.md)

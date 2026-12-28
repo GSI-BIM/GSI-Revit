@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Manage](README.md#manage) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/SwapSymbols.png) Change Family Type
 
 Switch selected family instances to another type in the same family.
 
-**GSI Manage → Families → Change Family Type**
+**GSI → Manage → Families → Change Family Type**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select unpinned instances outside groups.
 
 ## Example
 
-| Current | Action | New | Group |
+| Current | Action | New | Section |
 | --- | --- | --- | --- |
 | Single 800 | Change Family Type | Single 900 | Manage |
 
@@ -34,4 +34,4 @@ Check dimensions, hosts and MEP connections. Nested instances are skipped.
 
 ---
 
-[← Lesson index](README.md) · [Workset Loads →](workset-loads.md)
+[← All tools](README.md) · [Workset Loads →](workset-loads.md)

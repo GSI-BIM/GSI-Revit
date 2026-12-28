@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Views](README.md#views) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/FocusIn3D.png) Focus in 3D
 
 Create a new isometric view with a section box around selected model elements.
 
-**GSI Views → Coordination → Focus in 3D**
+**GSI → Views → Coordination → Focus in 3D**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select model elements before running the command. The original view will stay in
 
 ## Example
 
-| Clearance | Action | Extra width | Group |
+| Clearance | Action | Extra width | Section |
 | --- | --- | --- | --- |
 | 500 mm | Focus in 3D | 1000 mm | Views |
 
@@ -34,4 +34,4 @@ Section boxes also show nearby geometry. A link instance includes the extents of
 
 ---
 
-[← Lesson index](README.md) · [Unplaced Views →](unplaced-views.md)
+[← All tools](README.md) · [Unplaced Views →](unplaced-views.md)

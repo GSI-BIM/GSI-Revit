@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/NoteDuplicates.png) Stacked Notes
 
 Find notes with matching text at nearly identical anchor positions.
 
-**GSI Detail → Text notes → Stacked Notes**
+**GSI → Detail → Text notes → Stacked Notes**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Open the view to inspect for accidentally pasted notes.
 
 ## Example
 
-| Anchor gap | Action | Result | Group |
+| Anchor gap | Action | Result | Section |
 | --- | --- | --- | --- |
-| 0.4 mm | Stacked Notes | Review pair | Drawing |
+| 0.4 mm | Stacked Notes | Review pair | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Line breaks are treated as spaces. Text case matters. Notes can differ in style 
 
 ---
 
-[← Lesson index](README.md) · [Align Tags →](align-tags.md)
+[← All tools](README.md) · [Replace Notes →](replace-notes.md)

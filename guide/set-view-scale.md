@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Views](README.md#views) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/SetViewScale.png) Set View Scale
 
 Rescale several independent drawing views together.
 
-**GSI Views → Standards → Set View Scale**
+**GSI → Views → Standards → Set View Scale**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Check how much space each view has on its sheet. Changing scale changes its prin
 
 ## Example
 
-| Original scale | Action | New scale | Group |
+| Original scale | Action | New scale | Section |
 | --- | --- | --- | --- |
 | 1:100 | Set View Scale | 1:50 | Views |
 
@@ -34,4 +34,4 @@ Perspective views, dependent views and views already at the requested scale are 
 
 ---
 
-[← Lesson index](README.md) · [Match Plan Crop →](match-crop.md)
+[← All tools](README.md) · [Match Plan Crop →](match-crop.md)

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Model](README.md#model) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/TraceNetwork.png) Trace Connections
 
 Follow a physical MEP route across fittings and branches to its equipment boundaries.
 
-**GSI Model → Relationships → Trace Connections**
+**GSI → Model → Relationships → Trace Connections**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select one duct, pipe, conduit or cable tray. The trace starts from that run.
 
 ## Example
 
-| Start | Action | Hop 1 | Group |
+| Start | Action | Hop 1 | Section |
 | --- | --- | --- | --- |
-| Pipe | Trace Connections | Elbow | Select |
+| Pipe | Trace Connections | Elbow | Model |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Hops count connections, regardless of flow direction. Equipment ends a branch. A
 
 ---
 
-[← Lesson index](README.md) · [Family Hierarchy →](family-tree.md)
+[← All tools](README.md) · [Family Hierarchy →](family-tree.md)

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [QA](README.md#qa) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/DuctInsulationArea.png) Insulation Area
 
 Calculate external insulation area for rigid ducts and fittings and write it to a chosen field.
 
-**GSI QA → Engineering → Insulation Area**
+**GSI → QA → Engineering → Insulation Area**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -34,4 +34,4 @@ If no target is available, check the category and instance binding. Ambiguous fi
 
 ---
 
-[← Lesson index](README.md) · [Room Areas →](room-area-book.md)
+[← All tools](README.md) · [MEP Preflight →](mep-readiness.md)

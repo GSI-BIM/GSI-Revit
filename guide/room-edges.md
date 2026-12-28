@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/RoomEdges.png) Room Boundaries
 
 Trace the elements enclosing selected rooms at the finish face.
 
-**GSI Building → Rooms → Room Boundaries**
+**GSI → Building → Rooms → Room Boundaries**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select one or more placed rooms with a calculated area.
 
 ## Example
 
-| Room | Action | Boundary | Group |
+| Room | Action | Boundary | Section |
 | --- | --- | --- | --- |
 | 101 | Room Boundaries | Wall 245 | Building |
 
@@ -34,4 +34,4 @@ An edge shared by two selected rooms contributes once per room. Linked edges are
 
 ---
 
-[← Lesson index](README.md) · [Skirting Length →](skirting-length.md)
+[← All tools](README.md) · [Skirting Length →](skirting-length.md)

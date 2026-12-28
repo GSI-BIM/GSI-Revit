@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Data](README.md#data) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/WriteLevel.png) Write Floor
 
 Label an element’s floor from the lowest point of its geometry.
 
-**GSI Data → Parameters → Write Floor**
+**GSI → Data → Parameters → Write Floor**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -30,8 +30,8 @@ An element based in the first band should show **Floor 01**.
 
 ## What to watch for
 
-If a result looks one floor low, inspect the bottom of the geometry in section and review the level list. To change the actual reference level, use **GSI QA → Engineering → Reassign Level** on supported elements.
+If a result looks one floor low, inspect the bottom of the geometry in section and review the level list. To change the actual reference level, use **GSI → QA → Engineering → Reassign Level** on supported elements.
 
 ---
 
-[← Lesson index](README.md) · [Reassign Level →](reassign-level.md)
+[← All tools](README.md) · [Reassign Level →](reassign-level.md)

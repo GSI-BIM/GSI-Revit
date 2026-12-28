@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Model](README.md#model) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/RoomContents.png) Room Contents
 
 List family instances assigned to architectural rooms in the host project.
 
-**GSI Model → Selection → Room Contents**
+**GSI → Model → Selection → Room Contents**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Use placed, enclosed host rooms. Select rooms first or choose them in the list.
 
 ## Example
 
-| Room | Action | Assigned item | Group |
+| Room | Action | Assigned item | Section |
 | --- | --- | --- | --- |
-| 204 | Room Contents | Chair | Select |
+| 204 | Room Contents | Chair | Model |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ The tool uses Revit’s room assignment for the room phase. Linked rooms, spaces
 
 ---
 
-[← Lesson index](README.md) · [Trace Connections →](trace-network.md)
+[← All tools](README.md) · [Trace Connections →](trace-network.md)

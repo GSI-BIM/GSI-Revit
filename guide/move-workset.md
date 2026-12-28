@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Manage](README.md#manage) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/MoveWorkset.png) Move to Workset
 
 Reassign selected model instances to an open user workset.
 
-**GSI Manage → Worksharing → Move to Workset**
+**GSI → Manage → Worksharing → Move to Workset**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select model elements in a workshared project.
 
 ## Example
 
-| From | Action | To | Group |
+| From | Action | To | Section |
 | --- | --- | --- | --- |
 | Workset1 | Move to Workset | Structure | Manage |
 
@@ -34,4 +34,4 @@ Pinned, grouped, nested and read-only items are skipped. Review dependent elemen
 
 ---
 
-[← Lesson index](README.md) · [Create Worksets →](create-worksets.md)
+[← All tools](README.md) · [Create Worksets →](create-worksets.md)

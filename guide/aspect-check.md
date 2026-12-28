@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/AspectCheck.png) Duct Aspect Ratio
 
 Find rectangular ducts above a chosen side ratio.
 
-**GSI Systems → Geometry → Duct Aspect Ratio**
+**GSI → Systems → Geometry → Duct Aspect Ratio**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select rigid rectangular ducts and obtain the project ratio limit.
 
 ## Example
 
-| Size | Action | Ratio | Group |
+| Size | Action | Ratio | Section |
 | --- | --- | --- | --- |
-| 1000 × 200 | Duct Aspect Ratio | 5 to 1 | Networks |
+| 1000 × 200 | Duct Aspect Ratio | 5 to 1 | Systems |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Width and height can be interchanged. A duct exactly at the limit is excluded. R
 
 ---
 
-[← Lesson index](README.md) · [Bend Angles →](bend-angles.md)
+[← All tools](README.md) · [Bend Angles →](bend-angles.md)

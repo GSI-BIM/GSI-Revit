@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/RunElevations.png) Run Elevations
 
 Read both centreline end heights relative to one chosen level.
 
-**GSI Systems → Geometry → Run Elevations**
+**GSI → Systems → Geometry → Run Elevations**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select runs whose elevations you want to compare.
 
 ## Example
 
-| A and B | Action | Change | Group |
+| A and B | Action | Change | Section |
 | --- | --- | --- | --- |
-| 2400 mm | Run Elevations | 0 mm | Networks |
+| 2400 mm | Run Elevations | 0 mm | Systems |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ A and B follow the stored curve order and can be opposite to flow. These heights
 
 ---
 
-[← Lesson index](README.md) · [Duct Aspect Ratio →](aspect-check.md)
+[← All tools](README.md) · [Duct Aspect Ratio →](aspect-check.md)

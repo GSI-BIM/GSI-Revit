@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/WallConstraints.png) Wall Constraints
 
 Compare nominal base and top constraints for basic walls.
 
-**GSI Building → Walls → Wall Constraints**
+**GSI → Building → Walls → Wall Constraints**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select basic walls or clear the selection for the host project.
 
 ## Example
 
-| Base level | Action | Top level | Group |
+| Base level | Action | Top level | Section |
 | --- | --- | --- | --- |
 | Level 1 | Wall Constraints | Level 2 | Building |
 
@@ -34,4 +34,4 @@ Attached walls and edited profiles can differ from the nominal constraints. Chec
 
 ---
 
-[← Lesson index](README.md) · [Room Bounding →](wall-bounding.md)
+[← All tools](README.md) · [Room Bounding →](wall-bounding.md)

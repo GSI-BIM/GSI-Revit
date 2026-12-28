@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Manage](README.md#manage) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/FamilyUsage.png) Family Usage
 
 Count instances and types for each loadable family in the host.
 
-**GSI Manage → Families → Family Usage**
+**GSI → Manage → Families → Family Usage**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Open a project with loaded families.
 
 ## Example
 
-| Types | Action | In use | Group |
+| Types | Action | In use | Section |
 | --- | --- | --- | --- |
 | 6 loaded | Family Usage | 4 types | Manage |
 
@@ -34,4 +34,4 @@ In-place families and linked documents are excluded.
 
 ---
 
-[← Lesson index](README.md) · [Unplaced Types →](unused-symbols.md)
+[← All tools](README.md) · [Unplaced Types →](unused-symbols.md)

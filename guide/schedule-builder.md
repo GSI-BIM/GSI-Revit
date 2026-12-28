@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Data](README.md#data) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/Specification.png) Schedule Builder
 
 Make a custom schedule with your own field selection and column order.
 
-**GSI Data → Schedules → Schedule Builder**
+**GSI → Data → Schedules → Schedule Builder**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -34,4 +34,4 @@ If creation is unavailable, refresh the catalog, select at least one field and c
 
 ---
 
-[← Lesson index](README.md) · [Import Excel →](import-excel.md)
+[← All tools](README.md) · [Import Excel →](import-excel.md)

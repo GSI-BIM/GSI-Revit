@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Model](README.md#model) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/WorksetPicker.png) Select Workset
 
 Select the loaded model items assigned to a user workset.
 
-**GSI Model → Selection → Select Workset**
+**GSI → Model → Selection → Select Workset**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Open a workshared project with the required workset open.
 
 ## Example
 
-| Workset | Action | Scope | Group |
+| Workset | Action | Scope | Section |
 | --- | --- | --- | --- |
-| MEP East | Select Workset | Host model | Select |
+| MEP East | Select Workset | Host model | Model |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Closed worksets are omitted. Open the required workset in Revit first. Linked mo
 
 ---
 
-[← Lesson index](README.md) · [Hidden Elements →](view-hidden.md)
+[← All tools](README.md) · [Hidden Elements →](view-hidden.md)

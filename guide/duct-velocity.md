@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [QA](README.md#qa) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/DuctVelocity.png) Duct Velocity
 
 Check the air speeds already recorded by Revit against a project limit.
 
-**GSI QA → Systems → Duct Velocity**
+**GSI → QA → Systems → Duct Velocity**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Verify that Revit has current duct calculations. Get the intended velocity limit
 
 ## Example
 
-| Example limit | Action | Above limit | Group |
+| Example limit | Action | Above limit | Section |
 | --- | --- | --- | --- |
-| 5 m/s | Duct Velocity | 6 m/s | Audit |
+| 5 m/s | Duct Velocity | 6 m/s | QA |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Only stored rigid-duct velocities are read. A zero or missing result may indicat
 
 ---
 
-[← Lesson index](README.md) · [Pipe Slope →](pipe-slope.md)
+[← All tools](README.md) · [Pipe Slope →](pipe-slope.md)

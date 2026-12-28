@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Manage](README.md#manage) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/WorksetGraphics.png) Workset Visibility
 
 Change workset visibility on the active view.
 
-**GSI Manage → Worksharing → Workset Visibility**
+**GSI → Manage → Worksharing → Workset Visibility**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Use an independent view with no template or dependent views in a workshared proj
 
 ## Example
 
-| Workset | Action | Visibility | Group |
+| Workset | Action | Visibility | Section |
 | --- | --- | --- | --- |
 | Survey | Workset Visibility | Hidden | Manage |
 
@@ -34,4 +34,4 @@ Closed worksets stay closed. Other visibility controls still apply.
 
 ---
 
-[← Lesson index](README.md) · [Field Bindings →](field-bindings.md)
+[← All tools](README.md) · [Host to Item →](host-to-item.md)

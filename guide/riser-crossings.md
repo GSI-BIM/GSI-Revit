@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/RiserCrossings.png) Level Crossings
 
 List each level plane crossed by a straight selected run.
 
-**GSI Systems → Routes → Level Crossings**
+**GSI → Systems → Routes → Level Crossings**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select vertical or sloping pipes, ducts, conduits or cable trays.
 
 ## Example
 
-| Run range | Action | Crossings | Group |
+| Run range | Action | Crossings | Section |
 | --- | --- | --- | --- |
-| 1 to 7 m | Level Crossings | 3 and 6 m | Networks |
+| 1 to 7 m | Level Crossings | 3 and 6 m | Systems |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ These are centreline intersections with unbounded level planes. Endpoints on a l
 
 ---
 
-[← Lesson index](README.md) · [Port Schedule →](port-schedule.md)
+[← All tools](README.md) · [Equipment Ports →](missing-services.md)

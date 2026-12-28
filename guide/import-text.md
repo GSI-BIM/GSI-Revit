@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Data](README.md#data) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/ImportText.png) Import Text
 
 Review and apply edits from the matching Export Text table.
 
-**GSI Data → Exchange → Import Text**
+**GSI → Data → Exchange → Import Text**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Open the source project and close the UTF-8 CSV in your spreadsheet editor.
 
 ## Example
 
-| Current | Action | Proposed | Group |
+| Current | Action | Proposed | Section |
 | --- | --- | --- | --- |
 | Lobby | Import Text | Main lobby | Data |
 
@@ -34,4 +34,4 @@ The current Revit selection does not limit import. Missing or stale rows are ski
 
 ---
 
-[← Lesson index](README.md) · [Schedule Builder →](schedule-builder.md)
+[← All tools](README.md) · [Schedule Builder →](schedule-builder.md)

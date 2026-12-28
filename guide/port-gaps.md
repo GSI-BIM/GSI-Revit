@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/PortGaps.png) Port Gaps
 
 Find free ends near each other that may need a connection.
 
-**GSI Systems → Ports → Port Gaps**
+**GSI → Systems → Ports → Port Gaps**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select both sides of suspected gaps, including any fittings to check.
 
 ## Example
 
-| Search limit | Action | Found gap | Group |
+| Search limit | Action | Found gap | Section |
 | --- | --- | --- | --- |
-| 25 mm | Port Gaps | 12 mm | Networks |
+| 25 mm | Port Gaps | 12 mm | Systems |
 
 ## Check your result
 
@@ -30,8 +30,8 @@ With a 25 mm limit, two free ends 12 mm apart in the same domain appear together
 
 ## What to watch for
 
-Proximity alone cannot confirm orientation or compatibility. Only end ports on distinct selected owners are paired. Use at most 3,000 free ends and 10,000 pairs.
+Proximity alone cannot confirm orientation or compatibility. Only end ports on distinct selected owners are paired. If more than 10,000 pairs match, reduce the gap limit or narrow the selection.
 
 ---
 
-[← Lesson index](README.md) · [Port Mismatches →](port-mismatch.md)
+[← All tools](README.md) · [Port Mismatches →](port-mismatch.md)

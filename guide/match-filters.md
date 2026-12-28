@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Views](README.md#views) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/MatchFilters.png) Match View Filters
 
 Bring filters from the active view into other views with their graphics, visibility and enabled state.
 
-**GSI Views → Standards → Match View Filters**
+**GSI → Views → Standards → Match View Filters**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Open the graphical view that contains the desired filters.
 
 ## Example
 
-| Source filters | Action | Already present | Group |
+| Source filters | Action | Already present | Section |
 | --- | --- | --- | --- |
 | 3 | Match View Filters | 1, add 2 | Views |
 
@@ -34,4 +34,4 @@ If the graphics differ, review the filter order and category settings. The tool 
 
 ---
 
-[← Lesson index](README.md) · [Set View Scale →](set-view-scale.md)
+[← All tools](README.md) · [Set View Scale →](set-view-scale.md)

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/SpaceTags.png) Distribute Tags
 
 Space independent tag heads evenly between the outer two heads.
 
-**GSI Detail → Tags → Distribute Tags**
+**GSI → Detail → Tags → Distribute Tags**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select at least three editable tags owned by this view. Separate the two outer h
 
 ## Example
 
-| Span | Action | 4 heads | Group |
+| Span | Action | 4 heads | Section |
 | --- | --- | --- | --- |
-| 60 mm | Distribute Tags | 20 mm pitch | Drawing |
+| 60 mm | Distribute Tags | 20 mm pitch | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Spacing is calculated before review. Excluding a row leaves its slot unused. The
 
 ---
 
-[← Lesson index](README.md) · [Orphaned Tags →](orphan-tags.md)
+[← All tools](README.md) · [Orphaned Tags →](orphan-tags.md)

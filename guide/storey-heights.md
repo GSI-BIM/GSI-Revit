@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/StoreyHeights.png) Storey Heights
 
 Review vertical intervals between consecutive project levels.
 
-**GSI Building → Datums → Storey Heights**
+**GSI → Building → Datums → Storey Heights**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Check which levels represent storeys in this project. All host levels are includ
 
 ## Example
 
-| Elevation | Action | Next gap | Group |
+| Elevation | Action | Next gap | Section |
 | --- | --- | --- | --- |
 | 3.6 m | Storey Heights | 3600 mm | Building |
 
@@ -34,4 +34,4 @@ Auxiliary levels can split a storey into several intervals. This is not a clear 
 
 ---
 
-[← Lesson index](README.md) · [Grid Spacing →](grid-bays.md)
+[← All tools](README.md) · [Grid Spacing →](grid-bays.md)

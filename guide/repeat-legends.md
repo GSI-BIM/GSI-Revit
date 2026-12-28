@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Sheets](README.md#sheets) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/RepeatLegends.png) Repeat Legend
 
 Place the same legend on matching sheets using its position relative to the title block.
 
-**GSI Sheets → Placement → Repeat Legend**
+**GSI → Sheets → Placement → Repeat Legend**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Open a source sheet with a legend and exactly one title block. Deactivate any ac
 
 ## Example
 
-| Source sheet | Action | Legend on | Group |
+| Source sheet | Action | Legend on | Section |
 | --- | --- | --- | --- |
 | M-101 | Repeat Legend | M-102 and M-103 | Sheets |
 
@@ -34,4 +34,4 @@ The same title block type and orientation are required. Inspect label positions 
 
 ---
 
-[← Lesson index](README.md) · [Align Viewport Centres →](align-viewports.md)
+[← All tools](README.md) · [Align Viewport Centres →](align-viewports.md)

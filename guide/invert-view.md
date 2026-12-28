@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Model](README.md#model) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/InvertView.png) Invert Model Selection
 
 Replace the selection with the other model items in the active view.
 
-**GSI Model → Selection → Invert Model Selection**
+**GSI → Model → Selection → Invert Model Selection**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Open a plan, elevation, section or 3D view. Annotations are outside the scope.
 
 ## Example
 
-| Excluded | Action | Selected | Group |
+| Excluded | Action | Selected | Section |
 | --- | --- | --- | --- |
-| 2 of 8 | Invert Model Selection | 6 | Select |
+| 2 of 8 | Invert Model Selection | 6 | Model |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Revit’s view collector can include obscured items or elements outside the exac
 
 ---
 
-[← Lesson index](README.md) · [Find by Parameter →](parameter-search.md)
+[← All tools](README.md) · [Find by Parameter →](parameter-search.md)

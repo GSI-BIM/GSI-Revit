@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/JunctionMap.png) Junction Map
 
 Find branch points and read the IDs of attached elements.
 
-**GSI Systems → Ports → Junction Map**
+**GSI → Systems → Ports → Junction Map**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select runs and fittings in the network area you want to inspect.
 
 ## Example
 
-| Tee ports | Action | Neighbours | Group |
+| Tee ports | Action | Neighbours | Section |
 | --- | --- | --- | --- |
-| 3 | Junction Map | 2 | Networks |
+| 3 | Junction Map | 2 | Systems |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ A junction needs at least three physical ports or three distinct neighbours. Nei
 
 ---
 
-[← Lesson index](README.md) · [Equipment Services →](equipment-services.md)
+[← All tools](README.md) · [Equipment Services →](equipment-services.md)

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Model](README.md#model) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/ViewHidden.png) Hidden Elements
 
 List elements hidden individually in the active view.
 
-**GSI Model → Selection → Hidden Elements**
+**GSI → Model → Selection → Hidden Elements**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Open the view where an object is missing.
 
 ## Example
 
-| Hidden beam | Action | Listed in | Group |
+| Hidden beam | Action | Listed in | Section |
 | --- | --- | --- | --- |
-| ID 2048 | Hidden Elements | Active view | Select |
+| ID 2048 | Hidden Elements | Active view | Model |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Category settings, filters, temporary isolation and crop boundaries can hide ite
 
 ---
 
-[← Lesson index](README.md) · [Room Contents →](room-contents.md)
+[← All tools](README.md) · [Room Contents →](room-contents.md)

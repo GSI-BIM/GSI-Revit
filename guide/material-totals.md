@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/MaterialTotals.png) Material Takeoff
 
 Total the area and volume of one material within a selection.
 
-**GSI Building → Materials → Material Takeoff**
+**GSI → Building → Materials → Material Takeoff**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select model elements. Avoid selecting both parts and their original hosts.
 
 ## Example
 
-| Material | Action | Volume | Group |
+| Material | Action | Volume | Section |
 | --- | --- | --- | --- |
 | Concrete | Material Takeoff | 12.5 m³ | Building |
 
@@ -34,4 +34,4 @@ Paint is excluded. Revit may return zero for unsupported measurements. These are
 
 ---
 
-[← Lesson index](README.md) · [Paint Area →](painted-faces.md)
+[← All tools](README.md) · [Paint Area →](painted-faces.md)

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Model](README.md#model) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/SelectionShelf.png) Selection Shelf
 
 Save a named selection and recall it in another view of the same open project.
 
-**GSI Model → Selection → Selection Shelf**
+**GSI → Model → Selection → Selection Shelf**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select the elements you want to revisit. For example, select three supply fans.
 
 ## Example
 
-| Saved set | Action | Recalled | Group |
+| Saved set | Action | Recalled | Section |
 | --- | --- | --- | --- |
-| Supply fans | Selection Shelf | 3 fans | Select |
+| Supply fans | Selection Shelf | 3 fans | Model |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Sets stay in memory for this open document. Closing the project clears them. Del
 
 ---
 
-[← Lesson index](README.md) · [Match Types →](select-type.md)
+[← All tools](README.md) · [Match Types →](select-type.md)

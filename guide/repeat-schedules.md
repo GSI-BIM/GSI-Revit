@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Sheets](README.md#sheets) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/RepeatSchedules.png) Repeat Schedule
 
 Place a schedule on additional sheets at a matching insertion point.
 
-**GSI Sheets → Placement → Repeat Schedule**
+**GSI → Sheets → Placement → Repeat Schedule**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Open a sheet with one title block and an unsplit schedule. Check the destination
 
 ## Example
 
-| Source schedule | Action | Other sheets | Group |
+| Source schedule | Action | Other sheets | Section |
 | --- | --- | --- | --- |
 | Equipment | Repeat Schedule | M-201 and M-202 | Sheets |
 
@@ -34,4 +34,4 @@ Title block revision schedules are excluded. Content and size may vary if the sc
 
 ---
 
-[← Lesson index](README.md) · [Change Title Blocks →](swap-title-blocks.md)
+[← All tools](README.md) · [Where Placed →](where-placed.md)

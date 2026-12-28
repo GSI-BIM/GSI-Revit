@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/MatchJacket.png) Match Insulation
 
 Copy an existing external layer type and thickness to other insulated runs.
 
-**GSI Systems → Insulation → Match Insulation**
+**GSI → Systems → Insulation → Match Insulation**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select one sample and the target rigid runs of the same category. Each needs one
 
 ## Example
 
-| Sample | Action | Target | Group |
+| Sample | Action | Target | Section |
 | --- | --- | --- | --- |
-| 30 mm | Match Insulation | 20 to 30 mm | Networks |
+| 30 mm | Match Insulation | 20 to 30 mm | Systems |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Bare runs and matching values are skipped. Pinned, grouped and design option tar
 
 ---
 
-[← Lesson index](README.md) · [Duct Lining →](lining-check.md)
+[← All tools](README.md) · [Duct Lining →](lining-check.md)

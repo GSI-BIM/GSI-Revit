@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Views](README.md#views) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/PlansByLevel.png) Plans by Level
 
 Create floor, ceiling or structural plans for a set of levels.
 
-**GSI Views → Create → Plans by Level**
+**GSI → Views → Create → Plans by Level**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Load the plan type you need and confirm the corresponding discipline is enabled 
 
 ## Example
 
-| Selected levels | Action | New plans | Group |
+| Selected levels | Action | New plans | Section |
 | --- | --- | --- | --- |
 | 01, 02, 03 | Plans by Level | 3 | Views |
 
@@ -34,4 +34,4 @@ Existing plans stay in place. A number distinguishes a repeated name.
 
 ---
 
-[← Lesson index](README.md) · [Rename Views →](rename-views.md)
+[← All tools](README.md) · [Rename Views →](rename-views.md)

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/ResetDimText.png) Reset Dimension Text
 
 Return movable dimension labels to their default positions.
 
-**GSI Detail → Dimensions → Reset Dimension Text**
+**GSI → Detail → Dimensions → Reset Dimension Text**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select unpinned, ungrouped linear dimensions owned by this view.
 
 ## Example
 
-| Segment | Action | Position | Group |
+| Segment | Action | Position | Section |
 | --- | --- | --- | --- |
-| 2 | Reset Dimension Text | Default | Drawing |
+| 2 | Reset Dimension Text | Default | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ The command leaves measured values and text overrides intact. Positions already 
 
 ---
 
-[← Lesson index](README.md) · [Dimension Affix →](dimension-affix.md)
+[← All tools](README.md) · [Dimension Affix →](dimension-affix.md)

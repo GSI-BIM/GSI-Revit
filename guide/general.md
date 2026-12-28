@@ -1,12 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Getting started](README.md#getting-started) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
-# ![](icons/WorkingMode.png) GSI Model
+# ![](icons/RibbonModeWorking.png) The Model section
 
 Manage links, select related elements and measure lines.
 
-**GSI Model → Start → User Guide**
-
-Choose **GSI Model → Start → User Guide** to read this topic in Revit.
+Choose **GSI → Start → User Guide** to read this topic in Revit.
 
 ## Before you start
 
@@ -14,15 +12,15 @@ For a quick exercise, open a test view and draw two detail lines measuring 2 m a
 
 ## Steps
 
-1. Open **GSI Model** and locate **Measure**. The **Links** panel handles RVT files. Use **Selection** to find matching elements and **Relationships** to trace hosts, families and connected runs.
+1. On **GSI**, select **Model** and locate **Measure**. The **Links** panel handles RVT files. Use **Selection** to find matching elements and **Relationships** to trace hosts, families and connected runs.
 2. Select the first line and hold **Ctrl** to add the second. Choose only the two test lines so you can check the total.
 3. Click **Line Length** and read the result. Click **OK** and paste the copied number into a note or spreadsheet.
 
 ## Example
 
-| Tab | Panel | Tool | 2 m + 3 m |
+| Section | Panel | Tool | 2 m + 3 m |
 | --- | --- | --- | --- |
-| GSI Model | Measure | Line Length | 5.0 m |
+| Model | Measure | Line Length | 5.0 m |
 
 ## Check your result
 
@@ -30,8 +28,8 @@ The total should be **5.0 m**. The clipboard holds the number without the unit.
 
 ## What to watch for
 
-For a stored floor label or room number, see **GSI Data → Parameters**. To review a clash report, open **GSI QA → Coordination**.
+For a stored floor label or room number, see **GSI → Data → Parameters**. To review a clash report, open **GSI → QA → Coordination**.
 
 ---
 
-[← Lesson index](README.md) · [Line Length →](line-length.md)
+[← All tools](README.md) · [Line Length →](line-length.md)

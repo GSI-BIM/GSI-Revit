@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Data](README.md#data) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/CleanText.png) Clean Text
 
 Trim spaces or standardise the case of instance text.
 
-**GSI Data → Text → Clean Text**
+**GSI → Data → Text → Clean Text**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select the items to clean. Choose a field that can be edited.
 
 ## Example
 
-| Original | Action | Uppercase | Group |
+| Original | Action | Uppercase | Section |
 | --- | --- | --- | --- |
 | Lobby | Clean Text | LOBBY | Data |
 
@@ -34,4 +34,4 @@ Case changes use invariant rules. Check abbreviations and proper names.
 
 ---
 
-[← Lesson index](README.md) · [Number by Position →](spatial-number.md)
+[← All tools](README.md) · [Number by Field →](sort-number.md)

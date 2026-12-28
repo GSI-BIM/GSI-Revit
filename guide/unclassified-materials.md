@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/UnclassifiedMaterials.png) Missing Material Class
 
 Find materials whose Class field is empty.
 
-**GSI Building → Materials → Missing Material Class**
+**GSI → Building → Materials → Missing Material Class**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ The tool checks all project material definitions, including unused ones.
 
 ## Example
 
-| Class | Action | Action | Group |
+| Class | Action | Action | Section |
 | --- | --- | --- | --- |
 | Empty | Missing Material Class | Review | Building |
 
@@ -34,4 +34,4 @@ An existing generic class counts as filled. Review company naming rules separate
 
 ---
 
-[← Lesson index](README.md) · [Floor Quantities →](floor-quantities.md)
+[← All tools](README.md) · [Floor Quantities →](floor-quantities.md)

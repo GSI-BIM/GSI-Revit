@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Views](README.md#views) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/DuplicateViews.png) Duplicate Views
 
 Copy several views at once, with optional detailing or a link to the primary view.
 
-**GSI Views → Create → Duplicate Views**
+**GSI → Views → Create → Duplicate Views**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Check whether the copies should share settings with the source. Dependent views 
 
 ## Example
 
-| Source view | Action | New view | Group |
+| Source view | Action | New view | Section |
 | --- | --- | --- | --- |
 | Level 1 | Duplicate Views | Level 1 - HVAC | Views |
 
@@ -34,4 +34,4 @@ Revit only offers views that support the chosen copy mode. A number resolves an 
 
 ---
 
-[← Lesson index](README.md) · [Plans by Level →](plans-by-level.md)
+[← All tools](README.md) · [Plans by Level →](plans-by-level.md)

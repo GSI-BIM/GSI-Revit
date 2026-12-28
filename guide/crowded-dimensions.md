@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/CrowdedDimensions.png) Short Dimension Spans
 
 Flag linear dimensions with very little space on paper for the label.
 
-**GSI Detail → Dimensions → Short Dimension Spans**
+**GSI → Detail → Dimensions → Short Dimension Spans**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Open the view at its intended issue scale.
 
 ## Example
 
-| Model span | Action | At 1 to 100 | Group |
+| Model span | Action | At 1 to 100 | Section |
 | --- | --- | --- | --- |
-| 500 mm | Short Dimension Spans | 5 mm | Drawing |
+| 500 mm | Short Dimension Spans | 5 mm | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ The calculation uses measured length and view scale. It does not measure the tex
 
 ---
 
-[← Lesson index](README.md) · [Detail Line Style →](line-style.md)
+[← All tools](README.md) · [Detail Line Style →](line-style.md)

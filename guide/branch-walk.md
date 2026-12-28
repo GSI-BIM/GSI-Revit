@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/BranchWalk.png) Follow Branch
 
 Identify a branch without following every outlet at a junction.
 
-**GSI Systems → Routes → Follow Branch**
+**GSI → Systems → Routes → Follow Branch**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select one unbranched pipe, duct, conduit or cable tray between junctions.
 
 ## Example
 
-| Last fitting | Action | Walk stops | Group |
+| Last fitting | Action | Walk stops | Section |
 | --- | --- | --- | --- |
-| Tee | Follow Branch | At tee | Networks |
+| Tee | Follow Branch | At tee | Systems |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ The walk ends at equipment and includes the first run or fitting with over two p
 
 ---
 
-[← Lesson index](README.md) · [Route Islands →](route-islands.md)
+[← All tools](README.md) · [Route Islands →](route-islands.md)

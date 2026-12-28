@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/SystemLengths.png) Length by System
 
 Total selected run lengths by category and displayed system name.
 
-**GSI Systems → Quantities → Length by System**
+**GSI → Systems → Quantities → Length by System**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select the duct, pipe, conduit or cable tray runs to measure.
 
 ## Example
 
-| Ducts | Action | System total | Group |
+| Ducts | Action | System total | Section |
 | --- | --- | --- | --- |
-| 3 m + 2 m | Length by System | 5 m | Networks |
+| 3 m + 2 m | Length by System | 5 m | Systems |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Fittings are excluded. Missing names share a group within each category. A group
 
 ---
 
-[← Lesson index](README.md) · [Cut List →](cut-list.md)
+[← All tools](README.md) · [Cut List →](cut-list.md)

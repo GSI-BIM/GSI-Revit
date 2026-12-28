@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Manage](README.md#manage) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/TestFilter.png) Test Filter Rules
 
 Test selected elements against an existing parameter filter.
 
-**GSI Manage → Filters → Test Filter Rules**
+**GSI → Manage → Filters → Test Filter Rules**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select instances and use an existing rule-based filter.
 
 ## Example
 
-| Selected | Action | Match | Group |
+| Selected | Action | Match | Section |
 | --- | --- | --- | --- |
 | 12 | Test Filter Rules | 9 | Manage |
 
@@ -34,4 +34,4 @@ Other filters and view overrides are ignored.
 
 ---
 
-[← Lesson index](README.md) · [Filter Visibility →](filter-visibility.md)
+[← All tools](README.md) · [Filter Visibility →](filter-visibility.md)

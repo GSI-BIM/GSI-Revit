@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Data](README.md#data) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/CompareFields.png) Compare Fields
 
 Find conflicting values or missing fields on selected instances.
 
-**GSI Data → Number and compare → Compare Fields**
+**GSI → Data → Number and compare → Compare Fields**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select elements with two fields to compare.
 
 ## Example
 
-| Field A | Action | Field B | Group |
+| Field A | Action | Field B | Section |
 | --- | --- | --- | --- |
 | AHU-01 | Compare Fields | AHU-02 | Data |
 
@@ -34,4 +34,4 @@ Text case and displayed units matter. Compare like units before changing data.
 
 ---
 
-[← Lesson index](README.md) · [Count by Value →](value-counts.md)
+[← All tools](README.md) · [Count by Value →](value-counts.md)

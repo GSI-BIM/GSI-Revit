@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/TerminalFlows.png) Terminal Flows
 
 Sum recorded air terminal flows by displayed system name.
 
-**GSI Systems → Quantities → Terminal Flows**
+**GSI → Systems → Quantities → Terminal Flows**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select air terminals and verify their current Revit flow values.
 
 ## Example
 
-| Terminals | Action | Total | Group |
+| Terminals | Action | Total | Section |
 | --- | --- | --- | --- |
-| 40 + 60 L/s | Terminal Flows | 100 L/s | Networks |
+| 40 + 60 L/s | Terminal Flows | 100 L/s | Systems |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ This reads the built-in Flow parameter. Missing values are excluded. Zero values
 
 ---
 
-[← Lesson index](README.md) · [Run Elevations →](run-elevations.md)
+[← All tools](README.md) · [Run Elevations →](run-elevations.md)

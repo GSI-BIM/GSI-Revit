@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/DoorConnections.png) Door Connections
 
 See the rooms on both sides of doors in a chosen phase.
 
-**GSI Building → Openings → Door Connections**
+**GSI → Building → Openings → Door Connections**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select doors or clear the selection for all host doors.
 
 ## Example
 
-| From Room | Action | To Room | Group |
+| From Room | Action | To Room | Section |
 | --- | --- | --- | --- |
 | 101 Hall | Door Connections | 102 Lab | Building |
 
@@ -34,4 +34,4 @@ A blank side can face outside. Room assignments do not prove the actual directio
 
 ---
 
-[← Lesson index](README.md) · [Door Marks by Room →](door-by-room.md)
+[← All tools](README.md) · [Door Marks by Room →](door-by-room.md)

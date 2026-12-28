@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/MarkElements.png) Colour Outlines
 
 Override projection and cut line colours for selected items in one view.
 
-**GSI Detail → Graphics → Colour Outlines**
+**GSI → Detail → Graphics → Colour Outlines**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select elements in a graphical view without primary or dependent views.
 
 ## Example
 
-| Colour | Action | Scope | Group |
+| Colour | Action | Scope | Section |
 | --- | --- | --- | --- |
-| Blue | Colour Outlines | This view | Drawing |
+| Blue | Colour Outlines | This view | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Other per-element settings are retained. This is a saved view change. Use Undo t
 
 ---
 
-[← Lesson index](README.md) · [Reset Overrides →](reset-graphics.md)
+[← All tools](README.md) · [Reset Overrides →](reset-graphics.md)

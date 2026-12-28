@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [MEP](README.md#mep) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/AirTerminalNumbering.png) Number Air Terminals
 
 Assign terminal identifiers in a continuous or system-based series.
 
-**GSI MEP → Equipment → Number Air Terminals**
+**GSI → MEP → Equipment → Number Air Terminals**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -34,4 +34,4 @@ For unexpected numbering, check family selection, system assignment, project ide
 
 ---
 
-[← Lesson index](README.md) · [Propagate Parameter →](propagate-parameter.md)
+[← All tools](README.md) · [Asset Marks →](room-asset-marks.md)

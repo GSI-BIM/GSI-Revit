@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [QA](README.md#qa) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/WarningReview.png) Review Warnings
 
 Group existing Revit warnings and locate affected or related elements.
 
-**GSI QA → Model checks → Review Warnings**
+**GSI → QA → Model checks → Review Warnings**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Open the host project. This report reads the warnings already recorded by Revit.
 
 ## Example
 
-| Warnings | Action | Wall rows | Group |
+| Warnings | Action | Wall rows | Section |
 | --- | --- | --- | --- |
-| 3 on one wall | Review Warnings | 1 | Audit |
+| 3 on one wall | Review Warnings | 1 | QA |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Some warnings lack a current element. Read their full text under Manage, Review 
 
 ---
 
-[← Lesson index](README.md) · [CAD Inventory →](cad-inventory.md)
+[← All tools](README.md) · [CAD Inventory →](cad-inventory.md)

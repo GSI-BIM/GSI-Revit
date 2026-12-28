@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Manage](README.md#manage) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/ElementOwners.png) Element Owners
 
 See who owns, created and last changed selected items.
 
-**GSI Manage → Worksharing → Element Owners**
+**GSI → Manage → Worksharing → Element Owners**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select elements in a workshared project.
 
 ## Example
 
-| Owner | Action | Creator | Group |
+| Owner | Action | Creator | Section |
 | --- | --- | --- | --- |
 | Unassigned | Element Owners | User A | Manage |
 
@@ -34,4 +34,4 @@ The local cache may be stale. Exported rows include team names.
 
 ---
 
-[← Lesson index](README.md) · [Workset Visibility →](workset-graphics.md)
+[← All tools](README.md) · [Workset Visibility →](workset-graphics.md)

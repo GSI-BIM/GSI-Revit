@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Data](README.md#data) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/SpatialNumber.png) Number by Position
 
 Number a selection in model coordinate order or by element ID.
 
-**GSI Data → Number and compare → Number by Position**
+**GSI → Data → Number and compare → Number by Position**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Use a writable text field. Check existing labels outside the selection.
 
 ## Example
 
-| Start | Action | First label | Group |
+| Start | Action | First label | Section |
 | --- | --- | --- | --- |
 | M- and 001 | Number by Position | M-001 | Data |
 
@@ -34,4 +34,4 @@ Curves use their midpoint. Excluding a preview row leaves a gap. Coordinates are
 
 ---
 
-[← Lesson index](README.md) · [Compare Fields →](compare-fields.md)
+[← All tools](README.md) · [Compare Fields →](compare-fields.md)

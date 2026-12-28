@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/DetailInventory.png) Drawing Contents
 
 Inspect the view-specific items that make up the active drawing.
 
-**GSI Detail → Graphics → Drawing Contents**
+**GSI → Detail → Graphics → Drawing Contents**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Open the drawing or sheet to inspect.
 
 ## Example
 
-| Category | Action | Type IDs | Group |
+| Category | Action | Type IDs | Section |
 | --- | --- | --- | --- |
-| Text notes | Drawing Contents | 3 | Drawing |
+| Text notes | Drawing Contents | 3 | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ The view collection can include elements outside a crop. Items owned by another 
 
 ---
 
-[← Lesson index](README.md) · [Family Usage →](family-usage.md)
+[← All tools](README.md) · [Family Usage →](family-usage.md)

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/PinDatums.png) Pin Grids and Levels
 
 Protect chosen grids and levels against accidental movement.
 
-**GSI Building → Datums → Pin Grids and Levels**
+**GSI → Building → Datums → Pin Grids and Levels**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Check that the datums are correctly located before pinning. The preview covers t
 
 ## Example
 
-| Grid A | Action | After | Group |
+| Grid A | Action | After | Section |
 | --- | --- | --- | --- |
 | Unpinned | Pin Grids and Levels | Pinned | Building |
 
@@ -34,4 +34,4 @@ Already pinned or grouped datums are excluded. This command never unpins an item
 
 ---
 
-[← Lesson index](README.md) · [Grid Offsets →](grid-offsets.md)
+[← All tools](README.md) · [Grid Offsets →](grid-offsets.md)

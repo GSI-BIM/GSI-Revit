@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Manage](README.md#manage) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/LinkOverlaps.png) Stacked Links
 
 Find repeated placements of one Revit link type.
 
-**GSI Manage → Revit links → Stacked Links**
+**GSI → Manage → Revit links → Stacked Links**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Open the host project.
 
 ## Example
 
-| Type | Action | Placements | Group |
+| Type | Action | Placements | Section |
 | --- | --- | --- | --- |
 | Core | Stacked Links | 2 coincident | Manage |
 
@@ -34,4 +34,4 @@ The check uses a 1 mm origin tolerance and matching orientation. Nothing is dele
 
 ---
 
-[← Lesson index](README.md) · [Compare Link Levels →](link-levels.md)
+[← All tools](README.md) · [Compare Link Levels →](link-levels.md)

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Sheets](README.md#sheets) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/SheetIndex.png) Sheet Contents
 
 List each drawing sheet with its placed views, scales and schedules.
 
-**GSI Sheets → Issue → Sheet Contents**
+**GSI → Sheets → Issue → Sheet Contents**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Open the project whose drawing set you want to check. The report excludes placeh
 
 ## Example
 
-| Sheet | Action | Plan scale | Group |
+| Sheet | Action | Plan scale | Section |
 | --- | --- | --- | --- |
 | M-101 | Sheet Contents | 1:50 | Sheets |
 
@@ -34,4 +34,4 @@ Schedules appear only once per sheet. Title block revision schedules are exclude
 
 ---
 
-[← Lesson index](README.md) · [Clash Manager →](clash-manager.md)
+[← All tools](README.md) · [Clash Manager →](clash-manager.md)

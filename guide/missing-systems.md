@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [QA](README.md#qa) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/MissingSystems.png) Unassigned Runs
 
 Find rigid and flexible pipes or ducts without a Revit system object.
 
-**GSI QA → Systems → Unassigned Runs**
+**GSI → QA → Systems → Unassigned Runs**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Open the host project containing the MEP systems you want to inspect.
 
 ## Example
 
-| Element | Action | System object | Group |
+| Element | Action | System object | Section |
 | --- | --- | --- | --- |
-| Duct | Unassigned Runs | Missing | Audit |
+| Duct | Unassigned Runs | Missing | QA |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Connected geometry alone does not establish a system assignment. Check system cl
 
 ---
 
-[← Lesson index](README.md) · [Duct Velocity →](duct-velocity.md)
+[← All tools](README.md) · [Duct Velocity →](duct-velocity.md)

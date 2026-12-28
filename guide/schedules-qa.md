@@ -1,12 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Getting started](README.md#getting-started) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
-# ![](icons/TestMode.png) Drawings and checks
+# ![](icons/RibbonModeTest.png) Drawings and checks
 
 Find schedules, check the drawing set and trace an issue back to its model element.
 
-**GSI Model → Start → User Guide**
-
-Choose **GSI Model → Start → User Guide** to read this topic in Revit.
+Choose **GSI → Start → User Guide** to read this topic in Revit.
 
 ## Before you start
 
@@ -14,9 +12,9 @@ Open a project with a drawing sheet. Note a valid element ID in that project for
 
 ## Steps
 
-1. Find **Schedules** on **GSI Data**. Use **Create Schedule** for a nine-column preset or **Schedule Builder** for a custom layout. On **GSI Views**, use **Coordination → Unplaced Views** to check which printable views have no viewport.
-2. Open **GSI Sheets → Issue → Sheet Contents**. Search for a sheet number and review the views and schedules placed on it. Use **Sheet Audit** to investigate empty layouts or missing title blocks.
-3. Open **GSI QA → Coordination → Find by ID**. Paste the element ID, click **Find**, select the result and choose **Show** to locate it.
+1. Choose **GSI → Data → Schedules**. Use **Create Schedule** for a nine-column preset or **Schedule Builder** for a custom layout. On **GSI → Views**, use **Coordination → Unplaced Views** to check which printable views have no viewport.
+2. Open **GSI → Sheets → Issue → Sheet Contents**. Search for a sheet number and review the views and schedules placed on it. Use **Sheet Audit** to investigate empty layouts or missing title blocks.
+3. Open **GSI → QA → Coordination → Find by ID**. Paste the element ID, click **Find**, select the result and choose **Show** to locate it.
 
 ## Example
 
@@ -34,4 +32,4 @@ Use IDs from the open project. To locate an element inside a link by its ID, ope
 
 ---
 
-[← Lesson index](README.md) · [Find by ID →](find-by-id.md)
+[← All tools](README.md) · [Find by ID →](find-by-id.md)

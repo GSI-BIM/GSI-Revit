@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/ParallelSpacing.png) Axis Spacing
 
 Measure perpendicular axis spacing and longitudinal overlap for two runs.
 
-**GSI Systems → Geometry → Axis Spacing**
+**GSI → Systems → Geometry → Axis Spacing**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select exactly two straight parallel runs. Either direction is allowed.
 
 ## Example
 
-| Plan offset | Action | Axis gap | Group |
+| Plan offset | Action | Axis gap | Section |
 | --- | --- | --- | --- |
-| 500 mm | Axis Spacing | 500 mm | Networks |
+| 500 mm | Axis Spacing | 500 mm | Systems |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ The result describes infinite centrelines. Zero projected overlap indicates that
 
 ---
 
-[← Lesson index](README.md) · [Bare Runs →](bare-runs.md)
+[← All tools](README.md) · [Jacket Continuity →](insulation-steps.md)

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Model](README.md#model) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/LineLength.png) Line Length
 
 Add up the lengths of selected detail or model curves. GSI copies the total in metres.
 
-**GSI Model → Measure → Line Length**
+**GSI → Model → Measure → Line Length**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -15,7 +15,7 @@ Draw two detail lines in a test view. Make one 2 m long and the other 3 m long.
 ## Steps
 
 1. Hold **Ctrl** and select both lines. Select actual detail lines or model curves. Other selected objects are skipped.
-2. Choose **GSI Model → Measure → Line Length**. If you started with nothing selected, pick the curves when prompted and finish the selection.
+2. Choose **GSI → Model → Measure → Line Length**. If you started with nothing selected, pick the curves when prompted and finish the selection.
 3. Read the total, click **OK** and paste with **Ctrl+V**. GSI copies the numeric value automatically. Paste into an empty spreadsheet cell or a note.
 
 ## Example
@@ -34,4 +34,4 @@ If the total is too small, check which curves were selected. The result is round
 
 ---
 
-[← Lesson index](README.md) · [Sum Parameters →](sum-parameters.md)
+[← All tools](README.md) · [Sum Parameters →](sum-parameters.md)

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Manage](README.md#manage) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/FilterVisibility.png) Filter Visibility
 
 Show or hide matches of applied filters on the current view.
 
-**GSI Manage → Filters → Filter Visibility**
+**GSI → Manage → Filters → Filter Visibility**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Use an independent view with filters, no assigned template and no dependent view
 
 ## Example
 
-| Filter | Action | Setting | Group |
+| Filter | Action | Setting | Section |
 | --- | --- | --- | --- |
 | Existing | Filter Visibility | Hide | Manage |
 
@@ -34,4 +34,4 @@ Other filters, disabled rules and category settings can still affect the view.
 
 ---
 
-[← Lesson index](README.md) · [Files and settings →](reference.md)
+[← All tools](README.md) · [Circuit Rooms →](panel-trace.md)

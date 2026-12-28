@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/WaterCapacity.png) Pipe Capacity
 
 Estimate the internal volume of selected rigid pipes in litres.
 
-**GSI Systems → Quantities → Pipe Capacity**
+**GSI → Systems → Quantities → Pipe Capacity**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select pipes with known inner diameters in the host model.
 
 ## Example
 
-| Bore | Action | Per metre | Group |
+| Bore | Action | Per metre | Section |
 | --- | --- | --- | --- |
-| 100 mm | Pipe Capacity | 7.85 L | Networks |
+| 100 mm | Pipe Capacity | 7.85 L | Systems |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ The calculation assumes a cylinder at full capacity. Fittings, equipment and pip
 
 ---
 
-[← Lesson index](README.md) · [Fitting Takeoff →](fitting-takeoff.md)
+[← All tools](README.md) · [Fitting Takeoff →](fitting-takeoff.md)

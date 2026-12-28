@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Manage](README.md#manage) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/DuplicateSymbols.png) Duplicate Types
 
 Create variants of selected family types with a common suffix.
 
-**GSI Manage → Families → Duplicate Types**
+**GSI → Manage → Families → Duplicate Types**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Choose an editable loadable family in the project.
 
 ## Example
 
-| Source | Action | Suffix | Group |
+| Source | Action | Suffix | Section |
 | --- | --- | --- | --- |
 | 600 x 300 | Duplicate Types | Option B | Manage |
 
@@ -34,4 +34,4 @@ No instances are placed. Review type parameters before using the variants.
 
 ---
 
-[← Lesson index](README.md) · [Change Family Type →](swap-symbols.md)
+[← All tools](README.md) · [Change Family Type →](swap-symbols.md)

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/TagTargets.png) Tagged Elements
 
 Find the local elements referenced by selected independent tags.
 
-**GSI Detail → Tags → Tagged Elements**
+**GSI → Detail → Tags → Tagged Elements**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select one or more independent tags attached to host model elements.
 
 ## Example
 
-| Selected tags | Action | Local targets | Group |
+| Selected tags | Action | Local targets | Section |
 | --- | --- | --- | --- |
-| 2 | Tagged Elements | 1 | Drawing |
+| 2 | Tagged Elements | 1 | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Orphaned tags and linked targets are skipped. Room and space tags are separate R
 
 ---
 
-[← Lesson index](README.md) · [Missing Tags →](untagged-items.md)
+[← All tools](README.md) · [Missing Tags →](untagged-items.md)

@@ -1,14 +1,14 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [MEP](README.md#mep) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
-# ![](icons/Quantity.png) Quantity
+# ![](icons/QuantityMenu.png) Quantity
 
 Choose whether to recalculate quantities or preserve existing entries.
 
-**GSI MEP → HVAC → Quantity**
+**GSI → MEP → HVAC → Quantity**
 
-**GSI MEP → Plumbing / Fire → Quantity**
+**GSI → MEP → Plumbing / Fire → Quantity**
 
-Choose **GSI Model → Start → User Guide** to read this topic in Revit.
+Choose **GSI → Start → User Guide** to read this topic in Revit.
 
 ## Before you start
 
@@ -16,7 +16,7 @@ Open an editable copy and review GSI_Quantity and GSI_Unit. Both options affect 
 
 ## Steps
 
-1. Expand **Quantity** on **GSI MEP**. Use the menu under **HVAC** for ventilation and heating or the one under **Plumbing / Fire** for water, waste and fire systems. Opening the menu leaves the model unchanged.
+1. Expand **Quantity** on **GSI → MEP**. Use the menu under **HVAC** for ventilation and heating or the one under **Plumbing / Fire** for water, waste and fire systems. Opening the menu leaves the model unchanged.
 2. Use **Overwrite** to recalculate both fields. Choose this when lengths, counts, areas or your allowance percentages have changed and manual entries may be replaced.
 3. Use **Fill Blanks** to preserve populated fields. A zero quantity is treated as missing. Review category allowances in the calculation window before clicking **Calculate**.
 
@@ -36,4 +36,4 @@ If you need to retain intentional zeros, review those rows before running either
 
 ---
 
-[← Lesson index](README.md) · [Quantity → Overwrite →](overwrite.md)
+[← All tools](README.md) · [Quantity → Overwrite →](overwrite.md)

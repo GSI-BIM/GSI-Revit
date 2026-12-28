@@ -1,36 +1,38 @@
-[← Lesson index](README.md)
+[← All tools](README.md)
 
 # Shared parameters and settings
+
+[Download the 25 shared parameters](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/GSI_SharedParameters.txt) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 GSI reads its bundled GSI_SharedParameters.txt file and restores the previous Revit shared parameter path. Keep the names and GUIDs together. Commands bind the fields they need. GSI_Room, GSI_Level and GSI_AirTerminalType are reserved for templates or future workflows.
 
 | Parameter | Type | Purpose |
 | --- | --- | --- |
-| GSI_AirTerminalNumber | Text | Assigned air terminal identifier. |
-| GSI_AirTerminalType | Text | Air terminal type code. |
-| GSI_DamperNumber | Text | Assigned fire or smoke damper identifier. |
-| GSI_DamperType | Text | Fire or smoke damper type code. |
-| GSI_Description | Text | Product description and technical information. |
-| GSI_DuctWallOverride | Length | Optional positive system override for duct wall thickness. |
-| GSI_DuctWallThickness | Length | Calculated sheet thickness for rigid ductwork and fittings. |
-| GSI_ElementId | Text | Revit element ID stored as text. |
-| GSI_Floor | Text | Floor label determined from the bottom elevation. |
-| GSI_ItemNumber | Text | Item position in a schedule. |
-| GSI_LeakageClass | Text | Air leakage class of a duct system. |
-| GSI_Level | Text | Level label. |
-| GSI_Manufacturer | Text | Manufacturer or supplier. |
-| GSI_Mark | Text | Type or catalogue reference. |
-| GSI_Mass | Text | Mass per unit with an optional unit label. |
-| GSI_Notes | Text | Additional schedule notes. |
-| GSI_ProductCode | Text | Manufacturer product code. |
-| GSI_Quantity | Number | Calculated amount including the selected allowance. |
-| GSI_Room | Text | Room label. |
-| GSI_RoomName | Text | Name of the room in the linked architectural model. |
-| GSI_RoomNumber | Text | Number of the room containing the element. |
-| GSI_RoomType | Text | Room use or classification. |
-| GSI_SortOrder | Number | Numeric sort key for schedule groups. |
-| GSI_SystemName | Text | Normalized system name. |
-| GSI_Unit | Text | Unit used for the scheduled quantity. |
+| `GSI_AirTerminalNumber` | Text | Assigned air terminal identifier. |
+| `GSI_AirTerminalType` | Text | Air terminal type code. |
+| `GSI_DamperNumber` | Text | Assigned fire or smoke damper identifier. |
+| `GSI_DamperType` | Text | Fire or smoke damper type code. |
+| `GSI_Description` | Text | Product description and technical information. |
+| `GSI_DuctWallOverride` | Length | Optional positive system override for duct wall thickness. |
+| `GSI_DuctWallThickness` | Length | Calculated sheet thickness for rigid ductwork and fittings. |
+| `GSI_ElementId` | Text | Revit element ID stored as text. |
+| `GSI_Floor` | Text | Floor label determined from the bottom elevation. |
+| `GSI_ItemNumber` | Text | Item position in a schedule. |
+| `GSI_LeakageClass` | Text | Air leakage class of a duct system. |
+| `GSI_Level` | Text | Level label. |
+| `GSI_Manufacturer` | Text | Manufacturer or supplier. |
+| `GSI_Mark` | Text | Type or catalogue reference. |
+| `GSI_Mass` | Text | Mass per unit with an optional unit label. |
+| `GSI_Notes` | Text | Additional schedule notes. |
+| `GSI_ProductCode` | Text | Manufacturer product code. |
+| `GSI_Quantity` | Number | Calculated amount including the selected allowance. |
+| `GSI_Room` | Text | Room label. |
+| `GSI_RoomName` | Text | Name of the room in the linked architectural model. |
+| `GSI_RoomNumber` | Text | Number of the room containing the element. |
+| `GSI_RoomType` | Text | Room use or classification. |
+| `GSI_SortOrder` | Number | Numeric sort key for schedule groups. |
+| `GSI_SystemName` | Text | Normalized system name. |
+| `GSI_Unit` | Text | Unit used for the scheduled quantity. |
 
 ## Files and project settings
 
@@ -40,7 +42,7 @@ Start with a test copy and check write access. Review completed batches before s
 
 ### Local settings
 
-GSI stores preferences, numbering registers, rules, export lists and logs under %LOCALAPPDATA%\GSI. Logs may include user names, model names, paths, IDs and field values. Review them before sharing. Choose one numbering operator per shared project and back up the local registers.
+GSI keeps preferences, numbering registers, export lists, rules and logs on this computer. Logs can contain project and user details. Review them before sharing. Choose one person to manage numbering on a shared project and back up the local registers.
 
 ### Clash reports
 
@@ -72,6 +74,6 @@ GSI-BIM stores your name, self-reported email, registration time, access status,
 
 ### Removal
 
-While online, choose GSI Model → Start → Account → Remove registration and confirm to delete your active registration and local key before uninstalling. Uninstalling by itself preserves the key and settings.
+While online, choose GSI → Start → Account → Remove registration and confirm to delete your active registration and local key before uninstalling. Uninstalling by itself preserves the key and settings.
 
 [Registration and privacy details](https://gsi-revit-access.gushchinsi07.chatgpt.site/)

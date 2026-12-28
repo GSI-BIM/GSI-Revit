@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/RouteBetween.png) Route Between
 
 Find one path with the fewest connections between two runs.
 
-**GSI Systems → Routes → Route Between**
+**GSI → Systems → Routes → Route Between**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select exactly two runs in the host project. Fittings between them need not be s
 
 ## Example
 
-| Selected runs | Action | Path steps | Group |
+| Selected runs | Action | Path steps | Section |
 | --- | --- | --- | --- |
-| 2 | Route Between | 3 | Networks |
+| 2 | Route Between | 3 | Systems |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Connections count equally, so a path with fewer joins can be longer. Equipment s
 
 ---
 
-[← Lesson index](README.md) · [Follow Branch →](branch-walk.md)
+[← All tools](README.md) · [Follow Branch →](branch-walk.md)

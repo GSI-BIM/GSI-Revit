@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/HideBySelection.png) Hide Across Views
 
 Individually hide selected host model elements in several independent views.
 
-**GSI Detail → Graphics → Hide Across Views**
+**GSI → Detail → Graphics → Hide Across Views**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select ungrouped host elements. Check whether nested components should also disa
 
 ## Example
 
-| Elements | Action | Views | Group |
+| Elements | Action | Views | Section |
 | --- | --- | --- | --- |
-| 3 | Hide Across Views | 2 | Drawing |
+| 3 | Hide Across Views | 2 | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ This is a saved visibility change. Linked models, groups and views with dependen
 
 ---
 
-[← Lesson index](README.md) · [Unhide Across Views →](unhide-picked.md)
+[← All tools](README.md) · [Unhide Across Views →](unhide-picked.md)

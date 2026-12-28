@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Data](README.md#data) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/CopyField.png) Copy Field
 
 Write the displayed value of one instance field into a text field.
 
-**GSI Data → Text → Copy Field**
+**GSI → Data → Text → Copy Field**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select the source elements. Existing destination text can be replaced.
 
 ## Example
 
-| Diameter | Action | Comments | Group |
+| Diameter | Action | Comments | Section |
 | --- | --- | --- | --- |
 | 250 mm | Copy Field | 250 mm | Data |
 
@@ -34,4 +34,4 @@ Blank sources are skipped. Displayed values include project formatting.
 
 ---
 
-[← Lesson index](README.md) · [Join Fields →](join-fields.md)
+[← All tools](README.md) · [Join Fields →](join-fields.md)

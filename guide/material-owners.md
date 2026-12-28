@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/MaterialOwners.png) Find Material Uses
 
 Locate model elements that use a chosen material as geometry or paint.
 
-**GSI Building → Materials → Find Material Uses**
+**GSI → Building → Materials → Find Material Uses**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ The search covers all view-independent model instances in the host project and c
 
 ## Example
 
-| Material | Action | Use | Group |
+| Material | Action | Use | Section |
 | --- | --- | --- | --- |
 | Blue enamel | Find Material Uses | Paint | Building |
 
@@ -34,4 +34,4 @@ No matches means Revit exposed no relevant model instances. Materials can still 
 
 ---
 
-[← Lesson index](README.md) · [Missing Material Class →](unclassified-materials.md)
+[← All tools](README.md) · [Missing Material Class →](unclassified-materials.md)

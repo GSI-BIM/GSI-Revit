@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Model](README.md#model) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/SelectType.png) Match Types
 
 Select all instances of one or more sample types in the view or host project.
 
-**GSI Model → Selection → Match Types**
+**GSI → Model → Selection → Match Types**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select examples of the exact types you want. A family can contain several types.
 
 ## Example
 
-| Sample | Action | Selected | Group |
+| Sample | Action | Selected | Section |
 | --- | --- | --- | --- |
-| 600 mm diffuser | Match Types | Same type | Select |
+| 600 mm diffuser | Match Types | Same type | Model |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Type IDs determine matches. This tool does not look inside linked models. Projec
 
 ---
 
-[← Lesson index](README.md) · [Invert Model Selection →](invert-view.md)
+[← All tools](README.md) · [Invert Model Selection →](invert-view.md)

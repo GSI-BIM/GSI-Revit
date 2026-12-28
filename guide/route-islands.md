@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/RouteIslands.png) Route Islands
 
 Separate the selected network into connected groups.
 
-**GSI Systems → Routes → Route Islands**
+**GSI → Systems → Routes → Route Islands**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select runs with their intermediate fittings and accessories in the host model.
 
 ## Example
 
-| Stacks | Action | Islands | Group |
+| Stacks | Action | Islands | Section |
 | --- | --- | --- | --- |
-| 2 separate | Route Islands | 2 | Networks |
+| 2 separate | Route Islands | 2 | Systems |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Equipment and unselected elements cannot connect groups. An omitted elbow can sp
 
 ---
 
-[← Lesson index](README.md) · [Route Loops →](route-loops.md)
+[← All tools](README.md) · [Route Loops →](route-loops.md)

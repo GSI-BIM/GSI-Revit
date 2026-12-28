@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [QA](README.md#qa) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/CoincidentItems.png) Coincident Items
 
 Flag same-type family insertion points and rigid MEP endpoints that coincide within 1 mm.
 
-**GSI QA → Model checks → Coincident Items**
+**GSI → QA → Model checks → Coincident Items**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ The check scans point-based families and straight rigid ducts, pipes, conduits a
 
 ## Example
 
-| Same type | Action | End gap | Group |
+| Same type | Action | End gap | Section |
 | --- | --- | --- | --- |
-| Two pipes | Coincident Items | 0.5 mm | Audit |
+| Two pipes | Coincident Items | 0.5 mm | QA |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Each candidate lists one matching neighbour. Overlapping reference points can be
 
 ---
 
-[← Lesson index](README.md) · [Dimension Overrides →](dimension-overrides.md)
+[← All tools](README.md) · [Dimension Overrides →](dimension-overrides.md)

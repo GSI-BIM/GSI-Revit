@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Data](README.md#data) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/WriteRoom.png) Write Room
 
 Write room information from an architectural link to point-based host elements.
 
-**GSI Data → Parameters → Write Room**
+**GSI → Data → Parameters → Write Room**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -34,4 +34,4 @@ For an empty result, check the point against the room’s vertical limits and ph
 
 ---
 
-[← Lesson index](README.md) · [Fill Parameters →](fill-parameters.md)
+[← All tools](README.md) · [Fill Parameters →](fill-parameters.md)

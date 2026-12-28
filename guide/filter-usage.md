@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Manage](README.md#manage) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/FilterUsage.png) Filter Usage
 
 Count where project filters are used by views and templates.
 
-**GSI Manage → Filters → Filter Usage**
+**GSI → Manage → Filters → Filter Usage**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Open a project with view filters.
 
 ## Example
 
-| Views | Action | Templates | Group |
+| Views | Action | Templates | Section |
 | --- | --- | --- | --- |
 | 12 | Filter Usage | 2 | Manage |
 
@@ -34,4 +34,4 @@ The visibility flag alone does not determine final appearance.
 
 ---
 
-[← Lesson index](README.md) · [Test Filter Rules →](test-filter.md)
+[← All tools](README.md) · [Test Filter Rules →](test-filter.md)

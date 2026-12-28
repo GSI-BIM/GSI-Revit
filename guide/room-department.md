@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/RoomDepartment.png) Assign Department
 
 Set a department on several rooms in one reviewed batch.
 
-**GSI Building → Rooms → Assign Department**
+**GSI → Building → Rooms → Assign Department**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select enclosed rooms or clear the selection for all host rooms.
 
 ## Example
 
-| Room | Action | Department | Group |
+| Room | Action | Department | Section |
 | --- | --- | --- | --- |
 | A-201 | Assign Department | Research | Building |
 
@@ -34,4 +34,4 @@ Existing department values can be replaced. Pinned and grouped rooms are skipped
 
 ---
 
-[← Lesson index](README.md) · [Door Connections →](door-connections.md)
+[← All tools](README.md) · [Opening Data →](opening-data.md)

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/ResetGraphics.png) Reset Overrides
 
 Clear individual graphic overrides for selected elements in this view.
 
-**GSI Detail → Graphics → Reset Overrides**
+**GSI → Detail → Graphics → Reset Overrides**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select elements in an independent graphical view. Check whether any existing ove
 
 ## Example
 
-| Before | Action | After | Group |
+| Before | Action | After | Section |
 | --- | --- | --- | --- |
-| Individual | Reset Overrides | By view | Drawing |
+| Individual | Reset Overrides | By view | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ The preview shows line colours only. Reset clears all individual overrides, incl
 
 ---
 
-[← Lesson index](README.md) · [Hide Across Views →](hide-by-selection.md)
+[← All tools](README.md) · [Hide Across Views →](hide-by-selection.md)

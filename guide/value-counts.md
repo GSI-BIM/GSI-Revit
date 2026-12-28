@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Data](README.md#data) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/ValueCounts.png) Count by Value
 
 Group selected items by a parameter and inspect each group.
 
-**GSI Data → Number and compare → Count by Value**
+**GSI → Data → Number and compare → Count by Value**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select instances from one or more categories.
 
 ## Example
 
-| System | Action | Members | Group |
+| System | Action | Members | Section |
 | --- | --- | --- | --- |
 | CHW | Count by Value | 12 | Data |
 
@@ -34,4 +34,4 @@ Missing fields and available but blank values appear in separate groups.
 
 ---
 
-[← Lesson index](README.md) · [Export Text →](export-text.md)
+[← All tools](README.md) · [Export Text →](export-text.md)

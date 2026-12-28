@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Sheets](README.md#sheets) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/SheetAudit.png) Sheet Audit
 
 Flag missing or extra title blocks, empty layouts and viewport boxes outside sheet bounds.
 
-**GSI Sheets → Issue → Sheet Audit**
+**GSI → Sheets → Issue → Sheet Audit**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Open the project to review all drawing sheets. Placeholders are excluded.
 
 ## Example
 
-| Title blocks | Action | Finding | Group |
+| Title blocks | Action | Finding | Section |
 | --- | --- | --- | --- |
 | 0 | Sheet Audit | Missing block | Sheets |
 
@@ -34,4 +34,4 @@ Text-only sheets may be intentional. Viewport bounds exclude labels, so check la
 
 ---
 
-[← Lesson index](README.md) · [Sheet Contents →](sheet-index.md)
+[← All tools](README.md) · [Sheet Contents →](sheet-index.md)

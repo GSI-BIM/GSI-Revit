@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Data](README.md#data) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/ReplaceText.png) Find and Replace
 
 Replace literal text in a selected instance field.
 
-**GSI Data → Text → Find and Replace**
+**GSI → Data → Text → Find and Replace**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select the instances first. The search is case sensitive.
 
 ## Example
 
-| Current | Action | Proposed | Group |
+| Current | Action | Proposed | Section |
 | --- | --- | --- | --- |
 | AHU-07 | Find and Replace | EF-07 | Data |
 
@@ -34,4 +34,4 @@ An empty replacement removes the matched text. Review resulting blanks carefully
 
 ---
 
-[← Lesson index](README.md) · [Clean Text →](clean-text.md)
+[← All tools](README.md) · [Clean Text →](clean-text.md)

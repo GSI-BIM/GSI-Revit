@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/ParallelCopies.png) Parallel Lines
 
 Create offset copies of selected straight detail lines in the same view.
 
-**GSI Detail → Linework → Parallel Lines**
+**GSI → Detail → Linework → Parallel Lines**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select unpinned straight detail lines outside groups in this view.
 
 ## Example
 
-| Offset | Action | Copies | Group |
+| Offset | Action | Copies | Section |
 | --- | --- | --- | --- |
-| 100 mm | Parallel Lines | 1 per line | Drawing |
+| 100 mm | Parallel Lines | 1 per line | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ For angled lines the larger movement determines the side. Negative numbers mean 
 
 ---
 
-[← Lesson index](README.md) · [Colour Outlines →](mark-elements.md)
+[← All tools](README.md) · [Colour Outlines →](mark-elements.md)

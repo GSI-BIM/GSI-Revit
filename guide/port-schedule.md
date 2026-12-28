@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/PortSchedule.png) Port Schedule
 
 Read connector locations and dimensions without opening the family editor.
 
-**GSI Systems → Ports → Port Schedule**
+**GSI → Systems → Ports → Port Schedule**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select runs, fittings or equipment with physical MEP ports.
 
 ## Example
 
-| Pipe | Action | Table | Group |
+| Pipe | Action | Table | Section |
 | --- | --- | --- | --- |
-| 2 ports | Port Schedule | 2 rows | Networks |
+| 2 ports | Port Schedule | 2 rows | Systems |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Coordinates are millimetres from the internal origin. Port IDs are local to thei
 
 ---
 
-[← Lesson index](README.md) · [Port Gaps →](port-gaps.md)
+[← All tools](README.md) · [Port Gaps →](port-gaps.md)

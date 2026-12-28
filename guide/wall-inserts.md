@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/WallInserts.png) Wall Inserts
 
 Find the openings, hosted components and embedded walls in selected walls.
 
-**GSI Building → Walls → Wall Inserts**
+**GSI → Building → Walls → Wall Inserts**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select one or more host walls.
 
 ## Example
 
-| Host wall | Action | Inserts | Group |
+| Host wall | Action | Inserts | Section |
 | --- | --- | --- | --- |
 | ID 424 | Wall Inserts | 3 | Building |
 
@@ -34,4 +34,4 @@ A shared insert can refer to more than one wall. The list includes rectangular o
 
 ---
 
-[← Lesson index](README.md) · [Wall Quantities →](wall-quantities.md)
+[← All tools](README.md) · [Wall Quantities →](wall-quantities.md)

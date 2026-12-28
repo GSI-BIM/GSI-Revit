@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [QA](README.md#qa) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/ShortSegments.png) Short MEP Runs
 
 Find rigid duct, pipe, conduit and cable tray segments below a length you specify.
 
-**GSI QA → Systems → Short MEP Runs**
+**GSI → QA → Systems → Short MEP Runs**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Decide which centreline length warrants a check. The starting value is only an e
 
 ## Example
 
-| Minimum | Action | Flagged | Group |
+| Minimum | Action | Flagged | Section |
 | --- | --- | --- | --- |
-| 100 mm | Short MEP Runs | 72 mm | Audit |
+| 100 mm | Short MEP Runs | 72 mm | QA |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ The calculation uses the length of each individual run in the host project. Fitt
 
 ---
 
-[← Lesson index](README.md) · [Unassigned Runs →](missing-systems.md)
+[← All tools](README.md) · [Unassigned Runs →](missing-systems.md)

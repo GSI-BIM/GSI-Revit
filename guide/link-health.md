@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Manage](README.md#manage) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/LinkHealth.png) Link Status
 
 Review Revit link types, loading status and attachment mode.
 
-**GSI Manage → Revit links → Link Status**
+**GSI → Manage → Revit links → Link Status**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Open the host project.
 
 ## Example
 
-| Status | Action | Instances | Group |
+| Status | Action | Instances | Section |
 | --- | --- | --- | --- |
 | Loaded | Link Status | 2 | Manage |
 
@@ -34,4 +34,4 @@ The command does not open or reload linked files.
 
 ---
 
-[← Lesson index](README.md) · [Link Positions →](link-positions.md)
+[← All tools](README.md) · [Link Positions →](link-positions.md)

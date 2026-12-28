@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/RouteLoops.png) Route Loops
 
 Locate the members of closed physical paths in a selection.
 
-**GSI Systems → Routes → Route Loops**
+**GSI → Systems → Routes → Route Loops**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Include all runs, fittings and accessories around each proposed ring.
 
 ## Example
 
-| Network | Action | Result | Group |
+| Network | Action | Result | Section |
 | --- | --- | --- | --- |
-| Ring + spur | Route Loops | Ring only | Networks |
+| Ring + spur | Route Loops | Ring only | Systems |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ This check uses physical owner connections in the selection. Equipment and paral
 
 ---
 
-[← Lesson index](README.md) · [Level Crossings →](riser-crossings.md)
+[← All tools](README.md) · [Level Crossings →](riser-crossings.md)

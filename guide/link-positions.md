@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Manage](README.md#manage) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/LinkPositions.png) Link Positions
 
 Check the position, rotation and pin state of Revit links.
 
-**GSI Manage → Revit links → Link Positions**
+**GSI → Manage → Revit links → Link Positions**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Open the host project containing Revit link instances.
 
 ## Example
 
-| X | Action | Rotation | Group |
+| X | Action | Rotation | Section |
 | --- | --- | --- | --- |
 | 6000 mm | Link Positions | 90° | Manage |
 
@@ -34,4 +34,4 @@ Angles are measured from the internal X axis. These are not survey coordinates.
 
 ---
 
-[← Lesson index](README.md) · [Pin Links →](pin-links.md)
+[← All tools](README.md) · [Pin Links →](pin-links.md)

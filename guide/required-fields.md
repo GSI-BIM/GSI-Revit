@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Manage](README.md#manage) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/RequiredFields.png) Required Fields
 
 Check several required instance fields together.
 
-**GSI Manage → Parameters → Required Fields**
+**GSI → Manage → Parameters → Required Fields**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select elements and prepare the exact field names.
 
 ## Example
 
-| Required | Action | Issue | Group |
+| Required | Action | Issue | Section |
 | --- | --- | --- | --- |
 | Mark, Finish | Required Fields | Finish empty | Manage |
 
@@ -34,4 +34,4 @@ A numeric zero is filled. Type parameters are outside this check.
 
 ---
 
-[← Lesson index](README.md) · [Type to Instance →](type-to-instance.md)
+[← All tools](README.md) · [Type to Instance →](type-to-instance.md)

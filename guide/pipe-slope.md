@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [QA](README.md#qa) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/PipeSlope.png) Pipe Slope
 
 Find straight pipes whose absolute rise divided by horizontal run falls below a chosen percentage.
 
-**GSI QA → Systems → Pipe Slope**
+**GSI → QA → Systems → Pipe Slope**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Choose the minimum slope from your project requirements. This check covers all s
 
 ## Example
 
-| Rise over 1 m | Action | Slope | Group |
+| Rise over 1 m | Action | Slope | Section |
 | --- | --- | --- | --- |
-| 5 mm | Pipe Slope | 0.5% | Audit |
+| 5 mm | Pipe Slope | 0.5% | QA |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Vertical and unsupported runs are skipped. Reversing endpoints does not change t
 
 ---
 
-[← Lesson index](README.md) · [Reassign Level →](reassign-level.md)
+[← All tools](README.md) · [Reassign Level →](reassign-level.md)

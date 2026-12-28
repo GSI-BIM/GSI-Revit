@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/PaintedFaces.png) Paint Area
 
 Check the area of paint applied directly to faces.
 
-**GSI Building → Materials → Paint Area**
+**GSI → Building → Materials → Paint Area**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select host elements with painted faces.
 
 ## Example
 
-| Paint | Action | Area | Group |
+| Paint | Action | Area | Section |
 | --- | --- | --- | --- |
 | Clay white | Paint Area | 56 m² | Building |
 
@@ -34,4 +34,4 @@ A finish assigned as a material layer belongs in Material Takeoff. This tool onl
 
 ---
 
-[← Lesson index](README.md) · [Find Material Uses →](material-owners.md)
+[← All tools](README.md) · [Find Material Uses →](material-owners.md)

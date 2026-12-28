@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/AlignNotes.png) Align Notes
 
 Line up text anchors in a row or column in the active view.
 
-**GSI Detail → Text notes → Align Notes**
+**GSI → Detail → Text notes → Align Notes**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select two or more unpinned, ungrouped text notes owned by this view.
 
 ## Example
 
-| Direction | Action | Anchor | Group |
+| Direction | Action | Anchor | Section |
 | --- | --- | --- | --- |
-| Column | Align Notes | Left | Drawing |
+| Column | Align Notes | Left | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ The anchor depends on text justification. Left, centre and right justified notes
 
 ---
 
-[← Lesson index](README.md) · [Stacked Notes →](note-duplicates.md)
+[← All tools](README.md) · [Stacked Notes →](note-duplicates.md)

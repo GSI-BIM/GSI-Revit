@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/FlexAllowance.png) Flex Allowance
 
 Compare flexible run length with the direct distance between its ends.
 
-**GSI Systems → Geometry → Flex Allowance**
+**GSI → Systems → Geometry → Flex Allowance**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select flexible ducts or flexible pipes with a modelled centreline.
 
 ## Example
 
-| Route | Action | Extra | Group |
+| Route | Action | Extra | Section |
 | --- | --- | --- | --- |
-| 1.2 m | Flex Allowance | 200 mm | Networks |
+| 1.2 m | Flex Allowance | 200 mm | Systems |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ The percentage uses the chord as its base. A zero chord has no percentage. The d
 
 ---
 
-[← Lesson index](README.md) · [Axis Spacing →](parallel-spacing.md)
+[← All tools](README.md) · [Axis Spacing →](parallel-spacing.md)

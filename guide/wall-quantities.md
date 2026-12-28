@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/WallQuantities.png) Wall Quantities
 
 Review length, area and volume totals by basic wall type.
 
-**GSI Building → Walls → Wall Quantities**
+**GSI → Building → Walls → Wall Quantities**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select basic walls for a specific phase or clear the selection to include all ph
 
 ## Example
 
-| Wall length | Action | Net area | Group |
+| Wall length | Action | Net area | Section |
 | --- | --- | --- | --- |
 | 8 m | Wall Quantities | 21 m² | Building |
 
@@ -34,4 +34,4 @@ Missing fields appear as n/a or a count of known values. Curtain and stacked par
 
 ---
 
-[← Lesson index](README.md) · [Wall Constraints →](wall-constraints.md)
+[← All tools](README.md) · [Wall Constraints →](wall-constraints.md)

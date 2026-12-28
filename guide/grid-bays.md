@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/GridBays.png) Grid Spacing
 
 Check the perpendicular spacing of consecutive parallel grids.
 
-**GSI Building → Datums → Grid Spacing**
+**GSI → Building → Datums → Grid Spacing**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ The host project needs at least two parallel straight grids.
 
 ## Example
 
-| Grid pair | Action | Spacing | Group |
+| Grid pair | Action | Spacing | Section |
 | --- | --- | --- | --- |
 | A → B | Grid Spacing | 6000 mm | Building |
 
@@ -34,4 +34,4 @@ Measurements use extended lines. Curved and non-parallel grids are excluded.
 
 ---
 
-[← Lesson index](README.md) · [Pin Grids and Levels →](pin-datums.md)
+[← All tools](README.md) · [Pin Grids and Levels →](pin-datums.md)

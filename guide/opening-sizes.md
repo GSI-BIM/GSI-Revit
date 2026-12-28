@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/OpeningSizes.png) Opening Sizes
 
 Compare nominal width and height for doors and windows.
 
-**GSI Building → Openings → Opening Sizes**
+**GSI → Building → Openings → Opening Sizes**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select doors or windows or clear the selection to check the host project.
 
 ## Example
 
-| Door size | Action | Area | Group |
+| Door size | Action | Area | Section |
 | --- | --- | --- | --- |
 | 900 × 2100 mm | Opening Sizes | 1.89 m² | Building |
 
@@ -34,4 +34,4 @@ A question mark means a dimension was unavailable. Rectangular area excludes unk
 
 ---
 
-[← Lesson index](README.md) · [Opening Orientation →](opening-compass.md)
+[← All tools](README.md) · [Opening Orientation →](opening-compass.md)

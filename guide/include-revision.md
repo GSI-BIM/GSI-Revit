@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Sheets](README.md#sheets) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/IncludeRevision.png) Include Revision
 
 Include an unissued revision on several sheets while keeping existing revisions.
 
-**GSI Sheets → Issue → Include Revision**
+**GSI → Sheets → Issue → Include Revision**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Prepare the revision in Sheet Issues/Revisions. Check the sequence, date and des
 
 ## Example
 
-| Revision | Action | Target sheets | Group |
+| Revision | Action | Target sheets | Section |
 | --- | --- | --- | --- |
 | Sequence 4 | Include Revision | M-101 to M-105 | Sheets |
 
@@ -34,4 +34,4 @@ If a sheet is absent, the revision may already be included or represented by a c
 
 ---
 
-[← Lesson index](README.md) · [Sheet Audit →](sheet-audit.md)
+[← All tools](README.md) · [Sheet Audit →](sheet-audit.md)

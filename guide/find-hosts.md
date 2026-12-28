@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Model](README.md#model) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/FindHosts.png) Find Hosts
 
 Locate the hosts of selected families, openings and insulation.
 
-**GSI Model → Relationships → Find Hosts**
+**GSI → Model → Relationships → Find Hosts**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select one or more hosted items in the current project.
 
 ## Example
 
-| Selected | Action | Host | Group |
+| Selected | Action | Host | Section |
 | --- | --- | --- | --- |
-| 2 windows | Find Hosts | 1 wall | Select |
+| 2 windows | Find Hosts | 1 wall | Model |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ A host in a linked file can appear as the link instance. The report lists up to 
 
 ---
 
-[← Lesson index](README.md) · [Line Length →](line-length.md)
+[← All tools](README.md) · [Line Length →](line-length.md)

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/DimensionAffix.png) Dimension Affix
 
 Set or remove a prefix or suffix on selected linear dimension values.
 
-**GSI Detail → Dimensions → Dimension Affix**
+**GSI → Detail → Dimensions → Dimension Affix**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select editable linear dimensions in the active view. Check existing annotations
 
 ## Example
 
-| Prefix | Action | Label | Group |
+| Prefix | Action | Label | Section |
 | --- | --- | --- | --- |
-| MIN. | Dimension Affix | MIN. 800 | Drawing |
+| MIN. | Dimension Affix | MIN. 800 | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ The command replaces the entire prefix or suffix. A blank input clears that fiel
 
 ---
 
-[← Lesson index](README.md) · [Dimension Locks →](dimension-locks.md)
+[← All tools](README.md) · [Dimension Locks →](dimension-locks.md)

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Manage](README.md#manage) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/FieldBindings.png) Field Bindings
 
 Inspect category bindings and shared parameter identifiers.
 
-**GSI Manage → Parameters → Field Bindings**
+**GSI → Manage → Parameters → Field Bindings**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Open the host project.
 
 ## Example
 
-| Binding | Action | Category | Group |
+| Binding | Action | Category | Section |
 | --- | --- | --- | --- |
 | Instance | Field Bindings | Doors | Manage |
 
@@ -34,4 +34,4 @@ Built-in and family-only fields are outside this list.
 
 ---
 
-[← Lesson index](README.md) · [Name Conflicts →](field-collisions.md)
+[← All tools](README.md) · [Name Conflicts →](field-collisions.md)

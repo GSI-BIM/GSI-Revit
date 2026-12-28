@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/PortMismatch.png) Port Mismatches
 
 Compare profiles at the two sides of a physical joint.
 
-**GSI Systems → Ports → Port Mismatches**
+**GSI → Systems → Ports → Port Mismatches**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select one or both owners of the joints you want to check.
 
 ## Example
 
-| Side A | Action | Side B | Group |
+| Side A | Action | Side B | Section |
 | --- | --- | --- | --- |
-| Ø100 mm | Port Mismatches | Ø110 mm | Networks |
+| Ø100 mm | Port Mismatches | Ø110 mm | Systems |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Oval sizes are unavailable. Each joint is shown once, even if its other owner is
 
 ---
 
-[← Lesson index](README.md) · [Junction Map →](junction-map.md)
+[← All tools](README.md) · [Junction Map →](junction-map.md)

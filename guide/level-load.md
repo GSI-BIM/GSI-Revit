@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/LevelLoad.png) Elements by Level
 
 Find model instances assigned directly to a particular level.
 
-**GSI Building → Datums → Elements by Level**
+**GSI → Building → Datums → Elements by Level**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ The tool scans view-independent model instances in the host project.
 
 ## Example
 
-| Level | Action | Instances | Group |
+| Level | Action | Instances | Section |
 | --- | --- | --- | --- |
 | Level 2 | Elements by Level | 145 | Building |
 
@@ -34,4 +34,4 @@ Hosted items can inherit elevation without a direct level. Review the host befor
 
 ---
 
-[← Lesson index](README.md) · [Material Takeoff →](material-totals.md)
+[← All tools](README.md) · [Material Takeoff →](material-totals.md)

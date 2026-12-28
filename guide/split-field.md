@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Data](README.md#data) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/SplitField.png) Extract Text
 
 Take the part of a value before or after a delimiter.
 
-**GSI Data → Text → Extract Text**
+**GSI → Data → Text → Extract Text**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select items with a common label pattern and a writable text destination.
 
 ## Example
 
-| Source | Action | Last part | Group |
+| Source | Action | Last part | Section |
 | --- | --- | --- | --- |
 | AHU-07 | Extract Text | 07 | Data |
 
@@ -34,4 +34,4 @@ Rows without the delimiter or with a blank result are skipped.
 
 ---
 
-[← Lesson index](README.md) · [Find and Replace →](replace-text.md)
+[← All tools](README.md) · [Find and Replace →](replace-text.md)

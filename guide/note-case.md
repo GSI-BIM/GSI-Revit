@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/NoteCase.png) Note Capitals
 
 Apply or remove all caps formatting without retyping notes.
 
-**GSI Detail → Text notes → Note Capitals**
+**GSI → Detail → Text notes → Note Capitals**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select unpinned text notes outside groups in this view.
 
 ## Example
 
-| Source | Action | All caps | Group |
+| Source | Action | All caps | Section |
 | --- | --- | --- | --- |
-| Intake | Note Capitals | INTAKE | Drawing |
+| Intake | Note Capitals | INTAKE | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Removing the formatting reveals the original case. Characters originally typed i
 
 ---
 
-[← Lesson index](README.md) · [Text Box Width →](note-width.md)
+[← All tools](README.md) · [Text Box Width →](note-width.md)

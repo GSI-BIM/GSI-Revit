@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Data](README.md#data) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/ExportText.png) Export Text
 
 Export one writable instance field for editing in a spreadsheet.
 
-**GSI Data → Exchange → Export Text**
+**GSI → Data → Exchange → Export Text**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select instances and choose a private location for the CSV.
 
 ## Example
 
-| Original | Action | NewValue | Group |
+| Original | Action | NewValue | Section |
 | --- | --- | --- | --- |
 | Lobby | Export Text | Main lobby | Data |
 
@@ -34,4 +34,4 @@ Protect IDs and leading zeros. Keep the file private and do not change the heade
 
 ---
 
-[← Lesson index](README.md) · [Import Text →](import-text.md)
+[← All tools](README.md) · [Import Text →](import-text.md)

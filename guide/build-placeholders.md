@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Sheets](README.md#sheets) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/BuildPlaceholders.png) Convert Placeholders
 
 Turn reserved sheet entries into real drawing sheets with title blocks.
 
-**GSI Sheets → Production → Convert Placeholders**
+**GSI → Sheets → Production → Convert Placeholders**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Check that the placeholders belong to drawings this team should produce. Load a 
 
 ## Example
 
-| Placeholder | Action | Drawing sheet | Group |
+| Placeholder | Action | Drawing sheet | Section |
 | --- | --- | --- | --- |
 | M-105 | Convert Placeholders | M-105 | Sheets |
 
@@ -34,4 +34,4 @@ Only placeholders are offered. Leave sheets reserved for other teams alone.
 
 ---
 
-[← Lesson index](README.md) · [Repeat Legend →](repeat-legends.md)
+[← All tools](README.md) · [Match Layout →](match-layout.md)

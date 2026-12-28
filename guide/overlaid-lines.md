@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/OverlaidLines.png) Coincident Lines
 
 Find straight detail lines with both endpoints in nearly the same positions.
 
-**GSI Detail → Linework → Coincident Lines**
+**GSI → Detail → Linework → Coincident Lines**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Open the view containing the detail lines to check.
 
 ## Example
 
-| End offsets | Action | Result | Group |
+| End offsets | Action | Result | Section |
 | --- | --- | --- | --- |
-| 0.05 mm | Coincident Lines | Review pair | Drawing |
+| 0.05 mm | Coincident Lines | Review pair | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Different line styles can coincide intentionally. Partial overlaps and curved li
 
 ---
 
-[← Lesson index](README.md) · [Endpoint Gaps →](line-gaps.md)
+[← All tools](README.md) · [Endpoint Gaps →](line-gaps.md)

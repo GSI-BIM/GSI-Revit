@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/NoteWidth.png) Text Box Width
 
 Give selected notes the same printed width and wrap their text.
 
-**GSI Detail → Text notes → Text Box Width**
+**GSI → Detail → Text notes → Text Box Width**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select editable notes in this view and allow space below them for extra lines.
 
 ## Example
 
-| Current width | Action | New width | Group |
+| Current width | Action | New width | Section |
 | --- | --- | --- | --- |
-| 82 mm | Text Box Width | 60 mm | Drawing |
+| 82 mm | Text Box Width | 60 mm | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ The border lies outside this width. Notes with an incompatible width, grouped no
 
 ---
 
-[← Lesson index](README.md) · [Align Notes →](align-notes.md)
+[← All tools](README.md) · [Align Notes →](align-notes.md)

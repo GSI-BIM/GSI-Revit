@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Manage](README.md#manage) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/SaveFilter.png) Save Selection Filter
 
 Store a native selection filter in the Revit project.
 
-**GSI Manage → Filters → Save Selection Filter**
+**GSI → Manage → Filters → Save Selection Filter**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select host elements with categories.
 
 ## Example
 
-| Name | Action | Members | Group |
+| Name | Action | Members | Section |
 | --- | --- | --- | --- |
 | Zone A | Save Selection Filter | 18 | Manage |
 
@@ -34,4 +34,4 @@ The filter holds specific elements. It does not apply graphics on its own.
 
 ---
 
-[← Lesson index](README.md) · [Edit Filter Members →](edit-filter-set.md)
+[← All tools](README.md) · [Edit Filter Members →](edit-filter-set.md)

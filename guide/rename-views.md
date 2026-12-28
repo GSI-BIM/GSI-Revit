@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Views](README.md#views) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/RenameViews.png) Rename Views
 
 Apply a prefix, suffix or literal replacement to selected view names.
 
-**GSI Views → Create → Rename Views**
+**GSI → Views → Create → Rename Views**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Check whether any sheets use the view name as the displayed title.
 
 ## Example
 
-| Original | Action | Replace Working | Group |
+| Original | Action | Replace Working | Section |
 | --- | --- | --- | --- |
 | 01 - Working | Rename Views | 01 - Issue | Views |
 
@@ -34,4 +34,4 @@ Existing names are reserved. If a proposed name conflicts, change the rule or se
 
 ---
 
-[← Lesson index](README.md) · [Assign View Template →](assign-template.md)
+[← All tools](README.md) · [Assign View Template →](assign-template.md)

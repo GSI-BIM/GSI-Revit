@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Manage](README.md#manage) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/StampText.png) Stamp Text
 
 Write the same text to a parameter on selected instances.
 
-**GSI Manage → Parameters → Stamp Text**
+**GSI → Manage → Parameters → Stamp Text**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select the items to mark.
 
 ## Example
 
-| Field | Action | Stamp | Group |
+| Field | Action | Stamp | Section |
 | --- | --- | --- | --- |
 | Comments | Stamp Text | For review | Manage |
 
@@ -34,4 +34,4 @@ Aligned group fields are excluded. Enter a non-empty value.
 
 ---
 
-[← Lesson index](README.md) · [Link Status →](link-health.md)
+[← All tools](README.md) · [Link Status →](link-health.md)

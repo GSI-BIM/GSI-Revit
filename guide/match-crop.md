@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Views](README.md#views) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/MatchCrop.png) Match Plan Crop
 
 Apply the active plan’s rectangular crop across parallel plans.
 
-**GSI Views → Standards → Match Plan Crop**
+**GSI → Views → Standards → Match Plan Crop**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Open the source plan and turn on a rectangular model crop. Use matching orientat
 
 ## Example
 
-| Source plan | Action | Same extent | Group |
+| Source plan | Action | Same extent | Section |
 | --- | --- | --- | --- |
 | Level 01 | Match Plan Crop | Level 02 | Views |
 
@@ -34,4 +34,4 @@ Split and sketched crops are excluded. Review annotation crops separately.
 
 ---
 
-[← Lesson index](README.md) · [Focus in 3D →](focus-in3-d.md)
+[← All tools](README.md) · [Focus in 3D →](focus-in3-d.md)

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/FloorQuantities.png) Floor Quantities
 
 Review floor area and volume by assigned level.
 
-**GSI Building → Materials → Floor Quantities**
+**GSI → Building → Materials → Floor Quantities**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select floors or clear the selection for the host project. Check phases, options
 
 ## Example
 
-| Level | Action | Floor area | Group |
+| Level | Action | Floor area | Section |
 | --- | --- | --- | --- |
 | Level 1 | Floor Quantities | 350 m² | Building |
 
@@ -34,4 +34,4 @@ Layered and overlapping floors contribute separately. The result describes slabs
 
 ---
 
-[← Lesson index](README.md) · [Route Between →](route-between.md)
+[← All tools](README.md) · [System Continuity →](system-breaks.md)

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/DoorByRoom.png) Door Marks by Room
 
 Give unmarked doors a mark based on the adjacent room number.
 
-**GSI Building → Openings → Door Marks by Room**
+**GSI → Building → Openings → Door Marks by Room**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select doors or clear the selection to consider all doors. Existing marks stay i
 
 ## Example
 
-| To Room | Action | Door mark | Group |
+| To Room | Action | Door mark | Section |
 | --- | --- | --- | --- |
 | 201 | Door Marks by Room | D-201-01 | Building |
 
@@ -34,4 +34,4 @@ A door without its chosen room is skipped. Existing door marks are reserved acro
 
 ---
 
-[← Lesson index](README.md) · [Check Sill Heights →](window-sills.md)
+[← All tools](README.md) · [Check Sill Heights →](window-sills.md)

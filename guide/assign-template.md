@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Views](README.md#views) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/AssignTemplate.png) Assign View Template
 
 Link multiple compatible views to a shared template.
 
-**GSI Views → Standards → Assign View Template**
+**GSI → Views → Standards → Assign View Template**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Review which parameters the template controls. It will replace any previous assi
 
 ## Example
 
-| Target | Action | Template | Group |
+| Target | Action | Template | Section |
 | --- | --- | --- | --- |
 | Supply plan | Assign View Template | HVAC Issue | Views |
 
@@ -34,4 +34,4 @@ Views with dependencies and views already using the template are excluded. Check
 
 ---
 
-[← Lesson index](README.md) · [Match View Filters →](match-filters.md)
+[← All tools](README.md) · [Match View Filters →](match-filters.md)

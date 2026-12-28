@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/AlignTags.png) Align Tags
 
 Move independent tag heads onto one common row or column.
 
-**GSI Detail → Tags → Align Tags**
+**GSI → Detail → Tags → Align Tags**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select at least two unpinned, ungrouped independent tags owned by this view.
 
 ## Example
 
-| Direction | Action | Anchor | Group |
+| Direction | Action | Anchor | Section |
 | --- | --- | --- | --- |
-| Row | Align Tags | Top | Drawing |
+| Row | Align Tags | Top | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Multi-reference annotations are excluded. The head reference point depends on th
 
 ---
 
-[← Lesson index](README.md) · [Distribute Tags →](space-tags.md)
+[← All tools](README.md) · [Distribute Tags →](space-tags.md)

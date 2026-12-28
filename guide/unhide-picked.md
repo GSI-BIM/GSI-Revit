@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/UnhidePicked.png) Unhide Across Views
 
 Remove individual hides for selected model elements in several views.
 
-**GSI Detail → Graphics → Unhide Across Views**
+**GSI → Detail → Graphics → Unhide Across Views**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select the host elements in a view where they are visible.
 
 ## Example
 
-| Hidden in | Action | Restore in | Group |
+| Hidden in | Action | Restore in | Section |
 | --- | --- | --- | --- |
-| 3 views | Unhide Across Views | 2 views | Drawing |
+| 3 views | Unhide Across Views | 2 views | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Filters, categories, phases, crop and other visibility rules still apply. Links,
 
 ---
 
-[← Lesson index](README.md) · [Drawing Contents →](detail-inventory.md)
+[← All tools](README.md) · [Drawing Contents →](detail-inventory.md)

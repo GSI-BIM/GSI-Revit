@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Views](README.md#views) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/UnplacedViews.png) Unplaced Views
 
 List printable graphical views that have no viewport on any sheet.
 
-**GSI Views → Coordination → Unplaced Views**
+**GSI → Views → Coordination → Unplaced Views**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Check the active project. The report scans the whole project and excludes schedu
 
 ## Example
 
-| Project views | Action | Already placed | Group |
+| Project views | Action | Already placed | Section |
 | --- | --- | --- | --- |
 | 12 printable | Unplaced Views | 9, leaving 3 | Views |
 
@@ -34,4 +34,4 @@ Working views are often intentionally unplaced. Check with the author before cha
 
 ---
 
-[← Lesson index](README.md) · [Template Usage →](template-usage.md)
+[← All tools](README.md) · [Template Usage →](template-usage.md)

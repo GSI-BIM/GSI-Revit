@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [QA](README.md#qa) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/CadInventory.png) CAD Inventory
 
 Compare imported and linked CAD instances and check their placement and pinning.
 
-**GSI QA → Model checks → CAD Inventory**
+**GSI → QA → Model checks → CAD Inventory**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Open the project containing the CAD files. The search covers the host project.
 
 ## Example
 
-| CAD file | Action | Placement | Group |
+| CAD file | Action | Placement | Section |
 | --- | --- | --- | --- |
-| Survey.dwg | CAD Inventory | Link in model | Audit |
+| Survey.dwg | CAD Inventory | Link in model | QA |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ The count refers to placed instances. A CAD file placed twice produces two rows.
 
 ---
 
-[← Lesson index](README.md) · [Repeated Marks →](duplicate-marks.md)
+[← All tools](README.md) · [Repeated Marks →](duplicate-marks.md)

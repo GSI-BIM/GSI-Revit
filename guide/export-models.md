@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Model](README.md#model) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/RvtExport.png) Export Models
 
 Export RVT copies or Navisworks files from a model list.
 
-**GSI Model → Links → Export Models**
+**GSI → Model → Links → Export Models**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -34,4 +34,4 @@ If an Excel list is stale, save and close the workbook and click **Reload Excel*
 
 ---
 
-[← Lesson index](README.md) · [Files and settings →](reference.md)
+[← All tools](README.md) · [Files and settings →](reference.md)

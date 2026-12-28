@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/DimensionLocks.png) Dimension Locks
 
 Review locked values and equality constraints on linear dimensions.
 
-**GSI Detail → Dimensions → Dimension Locks**
+**GSI → Detail → Dimensions → Dimension Locks**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Open the view containing the dimensions you want to check.
 
 ## Example
 
-| Segment | Action | Constraint | Group |
+| Segment | Action | Constraint | Section |
 | --- | --- | --- | --- |
-| 2 | Dimension Locks | Locked | Drawing |
+| 2 | Dimension Locks | Locked | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ This is a read-only review of available linear dimensions owned by this view. No
 
 ---
 
-[← Lesson index](README.md) · [Witness References →](dimension-witnesses.md)
+[← All tools](README.md) · [Witness References →](dimension-witnesses.md)

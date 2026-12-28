@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Sheets](README.md#sheets) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/SheetsFromViews.png) Sheets from Views
 
 Place one unplaced drawing on each new sheet, ordered by view name.
 
-**GSI Sheets → Production → Sheets from Views**
+**GSI → Sheets → Production → Sheets from Views**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Load a title block and check view scales. The command keeps the current scales.
 
 ## Example
 
-| Views selected | Action | Sheets created | Group |
+| Views selected | Action | Sheets created | Section |
 | --- | --- | --- | --- |
 | 3 floor plans | Sheets from Views | 3 | Sheets |
 
@@ -34,4 +34,4 @@ Review margins and labels manually. The sheet centre can differ from the centre 
 
 ---
 
-[← Lesson index](README.md) · [Convert Placeholders →](build-placeholders.md)
+[← All tools](README.md) · [Convert Placeholders →](build-placeholders.md)

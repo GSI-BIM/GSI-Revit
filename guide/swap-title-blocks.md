@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Sheets](README.md#sheets) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/SwapTitleBlocks.png) Change Title Blocks
 
 Replace one title block per sheet on a batch of drawings.
 
-**GSI Sheets → Issue → Change Title Blocks**
+**GSI → Sheets → Issue → Change Title Blocks**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Save a test copy. Changing families can affect family-specific values. Check she
 
 ## Example
 
-| Previous type | Action | New type | Group |
+| Previous type | Action | New type | Section |
 | --- | --- | --- | --- |
 | A1 Draft | Change Title Blocks | A1 Issue | Sheets |
 
@@ -30,8 +30,8 @@ The chosen title block appears on each target. Viewports keep their sheet coordi
 
 ## What to watch for
 
-Sheets with multiple title blocks are excluded. Check labels and margins before printing.
+Sheets with grouped or multiple title blocks are excluded. Check labels and margins before printing.
 
 ---
 
-[← Lesson index](README.md) · [Include Revision →](include-revision.md)
+[← All tools](README.md) · [Include Revision →](include-revision.md)

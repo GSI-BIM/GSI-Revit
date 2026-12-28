@@ -1,12 +1,12 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Getting started](README.md#getting-started) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
-# ![](icons/WorkingMode.png) Account
+# ![](icons/Account.png) Account
 
 Register once, check your connection or remove a registration.
 
-**GSI Model → Start → Account**
+**GSI → Start → Account**
 
-Choose **GSI Model → Start → User Guide** to read this topic in Revit.
+Choose **GSI → Start → User Guide** to read this topic in Revit.
 
 ## Before you start
 
@@ -14,8 +14,8 @@ Registration needs an internet connection. One registration covers all supported
 
 ## Steps
 
-1. Start your first project tool or open **GSI Model → Start → Account**. Starting Revit alone does not open the form. If Account already shows an active registration, you can close the window.
-2. Enter your name and email, then read the data use notice. The registration list is private. You can review the details in the guide’s privacy section.
+1. Start your first project tool or open **GSI → Start → Account**. Starting Revit alone does not open the form. If Account already shows an active registration, you can close the window.
+2. Enter your name and email, then read the data use notice. The registration list is private. Read the [registration and privacy details](https://gsi-revit-access.gushchinsi07.chatgpt.site/) before submitting your information.
 3. Tick the consent box and click **Register**. Wait for confirmation. Each project tool checks access online. Help stays available offline.
 
 ## Example
@@ -26,7 +26,7 @@ Registration needs an internet connection. One registration covers all supported
 
 ## Check your result
 
-Open **Account** to check your registration status. You can then try **GSI Model → Measure → Line Length**.
+Open **Account** to check your registration status. You can then try **GSI → Model → Measure → Line Length**.
 
 ## What to watch for
 
@@ -34,4 +34,4 @@ If verification fails, reconnect and click **Retry**. To erase your registration
 
 ---
 
-[← Lesson index](README.md) · [User Guide →](user-guide.md)
+[← All tools](README.md) · [User Guide →](user-guide.md)

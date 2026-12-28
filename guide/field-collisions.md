@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Manage](README.md#manage) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/FieldCollisions.png) Name Conflicts
 
 Detect different instance parameter IDs that share a name.
 
-**GSI Manage → Parameters → Name Conflicts**
+**GSI → Manage → Parameters → Name Conflicts**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select representative instances across categories.
 
 ## Example
 
-| Field | Action | IDs | Group |
+| Field | Action | IDs | Section |
 | --- | --- | --- | --- |
 | Finish | Name Conflicts | 2 | Manage |
 
@@ -34,4 +34,4 @@ The same label can be intentional. Compare definitions before editing.
 
 ---
 
-[← Lesson index](README.md) · [Required Fields →](required-fields.md)
+[← All tools](README.md) · [Required Fields →](required-fields.md)

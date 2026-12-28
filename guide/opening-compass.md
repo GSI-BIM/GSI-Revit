@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/OpeningCompass.png) Opening Orientation
 
 Check which way door and window families face in plan.
 
-**GSI Building → Openings → Opening Orientation**
+**GSI → Building → Openings → Opening Orientation**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select instances or clear the selection to check the host project.
 
 ## Example
 
-| Angle | Action | Direction | Group |
+| Angle | Action | Direction | Section |
 | --- | --- | --- | --- |
 | 90° | Opening Orientation | E | Building |
 
@@ -34,4 +34,4 @@ Facing orientation can be flipped and may point into the building. Check the mod
 
 ---
 
-[← Lesson index](README.md) · [Wall Layers →](wall-build-up.md)
+[← All tools](README.md) · [Wall Layers →](wall-build-up.md)

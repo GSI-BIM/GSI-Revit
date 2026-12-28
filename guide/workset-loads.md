@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Manage](README.md#manage) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/WorksetLoads.png) Workset Loads
 
 Count loaded model elements on each user workset.
 
-**GSI Manage → Worksharing → Workset Loads**
+**GSI → Manage → Worksharing → Workset Loads**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Open a workshared project.
 
 ## Example
 
-| Workset | Action | Loaded | Group |
+| Workset | Action | Loaded | Section |
 | --- | --- | --- | --- |
 | Envelope | Workset Loads | 248 | Manage |
 
@@ -34,4 +34,4 @@ View-specific items and element types are excluded. Counts do not measure file s
 
 ---
 
-[← Lesson index](README.md) · [Move to Workset →](move-workset.md)
+[← All tools](README.md) · [Move to Workset →](move-workset.md)

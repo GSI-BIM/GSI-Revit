@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/EquipmentServices.png) Equipment Services
 
 Review which services connect to the ports of a device.
 
-**GSI Systems → Ports → Equipment Services**
+**GSI → Systems → Ports → Equipment Services**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select mechanical equipment, plumbing fixtures, sprinklers or air terminals.
 
 ## Example
 
-| Equipment | Action | Services | Group |
+| Equipment | Action | Services | Section |
 | --- | --- | --- | --- |
-| AHU | Equipment Services | Supply, return | Networks |
+| AHU | Equipment Services | Supply, return | Systems |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ The report reads physical port references and assigned systems. A geometric conn
 
 ---
 
-[← Lesson index](README.md) · [Length by System →](system-lengths.md)
+[← All tools](README.md) · [Length by System →](system-lengths.md)

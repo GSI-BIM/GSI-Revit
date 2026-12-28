@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/BareRuns.png) Bare Runs
 
 Locate selected rigid pipes and ducts without external insulation.
 
-**GSI Systems → Insulation → Bare Runs**
+**GSI → Systems → Insulation → Bare Runs**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select rigid pipe and duct runs in the area under review.
 
 ## Example
 
-| Duct | Action | Outside | Group |
+| Duct | Action | Outside | Section |
 | --- | --- | --- | --- |
-| Lining only | Bare Runs | Bare | Networks |
+| Lining only | Bare Runs | Bare | Systems |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ The check ignores fittings and flexible runs. Some services can intentionally re
 
 ---
 
-[← Lesson index](README.md) · [Insulation List →](insulation-list.md)
+[← All tools](README.md) · [Insulation List →](insulation-list.md)

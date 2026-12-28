@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Detail](README.md#detail) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/UntaggedItems.png) Missing Tags
 
 Find host model elements in a category with no independent tag in this view.
 
-**GSI Detail → Tags → Missing Tags**
+**GSI → Detail → Tags → Missing Tags**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Open the graphical view to check. Decide which category requires tags.
 
 ## Example
 
-| Category | Action | Untagged | Group |
+| Category | Action | Untagged | Section |
 | --- | --- | --- | --- |
-| Doors | Missing Tags | 3 | Drawing |
+| Doors | Missing Tags | 3 | Detail |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ This is a review list. Spatial tags, tags in links and tag eligibility rules are
 
 ---
 
-[← Lesson index](README.md) · [Reset Dimension Text →](reset-dim-text.md)
+[← All tools](README.md) · [Reset Dimension Text →](reset-dim-text.md)

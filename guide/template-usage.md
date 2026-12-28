@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Views](README.md#views) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/TemplateUsage.png) Template Usage
 
 Count direct view assignments for every template and show sample view names.
 
-**GSI Views → Coordination → Template Usage**
+**GSI → Views → Coordination → Template Usage**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Open a project with view templates. The report makes no changes.
 
 ## Example
 
-| Template | Action | Assigned views | Group |
+| Template | Action | Assigned views | Section |
 | --- | --- | --- | --- |
 | MEP Review | Template Usage | 6 | Views |
 
@@ -34,4 +34,4 @@ An unassigned template may still be a default or a resource for future views. No
 
 ---
 
-[← Lesson index](README.md) · [Renumber Sheets →](renumber-sheets.md)
+[← All tools](README.md) · [Renumber Sheets →](renumber-sheets.md)

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/CutList.png) Cut List
 
 Count straight pieces by Revit type, size and rounded length.
 
-**GSI Systems → Quantities → Cut List**
+**GSI → Systems → Quantities → Cut List**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select straight rigid runs, conduits or cable trays.
 
 ## Example
 
-| Pieces | Action | Total | Group |
+| Pieces | Action | Total | Section |
 | --- | --- | --- | --- |
-| 3 × 2 m | Cut List | 6 m | Networks |
+| 3 × 2 m | Cut List | 6 m | Systems |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Group lengths are rounded to the nearest millimetre. The total uses actual centr
 
 ---
 
-[← Lesson index](README.md) · [Pipe Capacity →](water-capacity.md)
+[← All tools](README.md) · [Pipe Capacity →](water-capacity.md)

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [QA](README.md#qa) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/DimensionOverrides.png) Dimension Overrides
 
 Find dimension values replaced with custom text, including edits in individual segments.
 
-**GSI QA → Model checks → Dimension Overrides**
+**GSI → QA → Model checks → Dimension Overrides**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Open the host project and identify a view containing dimensions you want to chec
 
 ## Example
 
-| Segment | Action | Replacement | Group |
+| Segment | Action | Replacement | Section |
 | --- | --- | --- | --- |
-| 2 | Dimension Overrides | Varies | Audit |
+| 2 | Dimension Overrides | Varies | QA |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Prefix and suffix text alone do not replace the value. Spot dimensions are exclu
 
 ---
 
-[← Lesson index](README.md) · [Room and Space Issues →](spatial-issues.md)
+[← All tools](README.md) · [Room and Space Issues →](spatial-issues.md)

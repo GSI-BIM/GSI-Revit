@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Systems](README.md#systems) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/AddJacket.png) Add Insulation
 
 Create external insulation on the selected bare rigid runs.
 
-**GSI Systems → Insulation → Add Insulation**
+**GSI → Systems → Insulation → Add Insulation**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Select only one host category, either rigid pipes or rigid ducts. Load a suitabl
 
 ## Example
 
-| Bare runs | Action | Apply | Group |
+| Bare runs | Action | Apply | Section |
 | --- | --- | --- | --- |
-| 4 | Add Insulation | 2 layers | Networks |
+| 4 | Add Insulation | 2 layers | Systems |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ Already insulated runs, pinned hosts, group members and design options are skipp
 
 ---
 
-[← Lesson index](README.md) · [Match Insulation →](match-jacket.md)
+[← All tools](README.md) · [Match Insulation →](match-jacket.md)

@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Sheets](README.md#sheets) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/NewSheets.png) Create Sheets
 
 Create a sequence of blank sheets with one title block type and a shared name.
 
-**GSI Sheets → Production → Create Sheets**
+**GSI → Sheets → Production → Create Sheets**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Load a title block and check the numbering range, including placeholders.
 
 ## Example
 
-| Start at | Action | Three sheets | Group |
+| Start at | Action | Three sheets | Section |
 | --- | --- | --- | --- |
 | M-009 | Create Sheets | M-009 to M-011 | Sheets |
 
@@ -34,4 +34,4 @@ A selected number already in use stops creation. Deselect that row or use a diff
 
 ---
 
-[← Lesson index](README.md) · [Sheets from Views →](sheets-from-views.md)
+[← All tools](README.md) · [Sheets from Views →](sheets-from-views.md)

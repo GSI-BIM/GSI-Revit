@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [MEP](README.md#mep) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/DuctWallThickness.png) Duct Wall Thickness
 
 Calculate GSI_DuctWallThickness for rigid ducts and fittings.
 
-**GSI MEP → Ductwork → Duct Wall Thickness**
+**GSI → MEP → Ductwork → Duct Wall Thickness**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -14,7 +14,7 @@ Use an editable copy. Review the built-in estimating rules against your specific
 
 ## Steps
 
-1. Check the material in the duct type name. Use **Galvanized**, **Galvanised**, **Stainless** or **Black Steel** as appropriate. Inspect any system value in GSI_DuctWallOverride. A positive override takes priority.
+1. Check the material in the duct type name. Use **Galvanized**, **Galvanised**, **Stainless** or **Black Steel** as appropriate. Russian material names for galvanised, stainless and black steel are also recognised. Inspect any system value in GSI_DuctWallOverride. A positive override takes priority.
 2. Click **Duct Wall Thickness** and read the completion message. The first run may prepare the required parameters only. In that case review any overrides and run the calculation again.
 3. Inspect **GSI_DuctWallThickness** and the skip report. Use **Thickness Issues in 3D** in the same project for unresolved elements. Check the displayed length units.
 
@@ -34,4 +34,4 @@ Use your project specification to choose an override. For skipped rows, check ma
 
 ---
 
-[← Lesson index](README.md) · [Thickness Issues in 3D →](thickness-issues.md)
+[← All tools](README.md) · [Thickness Issues in 3D →](thickness-issues.md)

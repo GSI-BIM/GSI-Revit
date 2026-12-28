@@ -1,37 +1,35 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Getting started](README.md#getting-started) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
-# ![](icons/WorkingMode.png) The ten GSI tabs
+# ![](icons/RibbonMode.png) One GSI tab
 
-Find a tool by the task you want to complete.
+Change sections without leaving the GSI tab.
 
-**GSI Model → Start → User Guide**
-
-Choose **GSI Model → Start → User Guide** to read this topic in Revit.
+Choose **GSI → Start → User Guide** to read this topic in Revit.
 
 ## Before you start
 
-Open a project and look for the ten GSI tabs on the Revit ribbon. You can read the guide offline.
+Open the **GSI** tab. The **Start** panel stays visible while you switch sections.
 
 ## Steps
 
-1. Start on **GSI Model** for links, selection and measurements. The **Start** panel contains **User Guide** and **Account**. Use **GSI Building** for rooms and materials and **GSI Manage** for families, worksets, links and filters.
-2. Use **GSI Data** for fields, text and schedules. For engineering work, **GSI MEP** contains the HVAC and Plumbing / Fire panels. **GSI Systems** covers routes, ports, takeoffs and insulation.
-3. Prepare drawings in **GSI Views**, **GSI Detail** and **GSI Sheets**. Open **GSI QA** to review clashes, warnings, model data and engineering checks. Look for **Find by ID** on the **Coordination** panel.
+1. Choose a section in the drop-down on the left. Select **Model** for links and selection, **Space** for room data, or **Envelope** for walls, windows and roofs. The menu also includes **Building** and **Structure**.
+2. Choose **Mechanical** or **Piping** to inspect services. Use **MEP** to edit discipline fields, **Systems** to trace runs and **Power** for circuits. Switching sections does not change your current model or selection.
+3. Switch to **Documentation** to check drawings. Use **Sheets**, **Schedules** or **Issue** to prepare a set. Use **Coordination**, **Health** and **QA** to review the project.
 
 ## Example
 
-| Task | Tab | Panel | Tool |
+| Tab | Section | Panel | Tool |
 | --- | --- | --- | --- |
-| Locate an ID | GSI QA | Coordination | Find by ID |
+| GSI | Model | Measure | Line Length |
 
 ## Check your result
 
-You can reach **Find by ID** from **GSI QA → Coordination** without changing any project data.
+Only the chosen section and the permanent Start panel are visible. GSI remembers your last section on this computer.
 
 ## What to watch for
 
-If you know the tool name but not its tab, open **GSI Model → Start → User Guide**. Search by name and look at the path above the instructions.
+Use **Ask GSI** or **User Guide** to search across every section. If Revit has no free ribbon tab, find the GSI selector on **Add-Ins**.
 
 ---
 
-[← Lesson index](README.md) · [GSI Model →](general.md)
+[← All tools](README.md) · [The Model section →](general.md)

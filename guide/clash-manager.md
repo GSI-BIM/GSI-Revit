@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [QA](README.md#qa) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/ClashManager.png) Clash Manager
 
 Locate reported clashes in 3D and track review decisions.
 
-**GSI QA → Coordination → Clash Manager**
+**GSI → QA → Coordination → Clash Manager**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -34,4 +34,4 @@ If one side is missing, verify model names and numeric IDs. Journals are persona
 
 ---
 
-[← Lesson index](README.md) · [Files and settings →](reference.md)
+[← All tools](README.md) · [Files and settings →](reference.md)

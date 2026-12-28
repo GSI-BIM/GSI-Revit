@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [QA](README.md#qa) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/DuplicateMarks.png) Repeated Marks
 
 Find repeated nonempty Mark values within each model category.
 
-**GSI QA → Model checks → Repeated Marks**
+**GSI → QA → Model checks → Repeated Marks**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,9 +20,9 @@ Review the project’s naming rules. Repeated marks can be intentional across ph
 
 ## Example
 
-| Air terminals | Action | Matches | Group |
+| Air terminals | Action | Matches | Section |
 | --- | --- | --- | --- |
-| AH-06 and ah-06 | Repeated Marks | 2 | Audit |
+| AH-06 and ah-06 | Repeated Marks | 2 | QA |
 
 ## Check your result
 
@@ -34,4 +34,4 @@ The check ignores leading and trailing spaces and does not distinguish upper and
 
 ---
 
-[← Lesson index](README.md) · [Coincident Items →](coincident-items.md)
+[← All tools](README.md) · [Coincident Items →](coincident-items.md)

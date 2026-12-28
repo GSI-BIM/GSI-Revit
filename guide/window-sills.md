@@ -1,10 +1,10 @@
-[All lessons](README.md) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.0-preview.1/Guide.html)
+[All tools](README.md) · [Building](README.md#building) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
 
 # ![](icons/WindowSills.png) Check Sill Heights
 
 Find windows outside the intended sill height range.
 
-**GSI Building → Openings → Check Sill Heights**
+**GSI → Building → Openings → Check Sill Heights**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
 
@@ -20,7 +20,7 @@ Select windows or clear the selection to inspect all host windows.
 
 ## Example
 
-| Target | Action | Flagged | Group |
+| Target | Action | Flagged | Section |
 | --- | --- | --- | --- |
 | 900 ± 5 mm | Check Sill Heights | 915 mm | Building |
 
@@ -34,4 +34,4 @@ This uses the built-in Sill Height field. A custom family may control the actual
 
 ---
 
-[← Lesson index](README.md) · [Opening Sizes →](opening-sizes.md)
+[← All tools](README.md) · [Opening Sizes →](opening-sizes.md)
