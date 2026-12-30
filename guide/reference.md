@@ -2,7 +2,7 @@
 
 # Shared parameters and settings
 
-[Download the 25 shared parameters](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/GSI_SharedParameters.txt) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
+[Download the 25 shared parameters](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/GSI_SharedParameters.txt) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/Guide.html)
 
 GSI reads its bundled GSI_SharedParameters.txt file and restores the previous Revit shared parameter path. Keep the names and GUIDs together. Commands bind the fields they need. GSI_Room, GSI_Level and GSI_AirTerminalType are reserved for templates or future workflows.
 
@@ -58,7 +58,14 @@ Journals are personal by default. For team access, set the Windows environment v
 
 In Export Models, choose Create Excel. Keep the worksheet name Models and the first three columns Export, Source RVT and Save to. Use Yes or No in Export. Save and close the workbook before reloading it in GSI.
 
-### Setup and repair
+### Updates and repair
+
+If you use a preview earlier than 0.4.8, [install 0.4.8 manually](../README.md#install-or-upgrade) to get the built-in updater.
+
+GSI checks for new releases in the background at startup. Open **GSI → Start → Updates** to review the version and changes. Choose **Download update** to start the download in the background. Keep Revit open until the button reads **On exit**. Save your work and close all Revit windows. The update installs automatically and keeps your registration and settings.
+
+If a download or verification fails, the previous version stays installed or is restored. Check your connection and try again. If the button reads **Update required**, install the update before running project tools.
+
 
 Run Install / Update with Revit closed to restore a missing shared parameter file or guide. Use the same installer to remove the add-in for selected years. Settings and registration are kept unless you remove them separately.
 

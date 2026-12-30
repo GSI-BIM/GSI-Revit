@@ -1,4 +1,4 @@
-[All tools](README.md) · [Data](README.md#data) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
+[All tools](README.md) · [Data](README.md#data) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/Guide.html)
 
 # ![](icons/WriteLevel.png) Write Floor
 
@@ -7,6 +7,8 @@ Label an element’s floor from the lowest point of its geometry.
 **GSI → Data → Parameters → Write Floor**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
+
+[Watch the short video](video/write-floor.mp4) · Recorded with an earlier English interface.
 
 ## Before you start
 

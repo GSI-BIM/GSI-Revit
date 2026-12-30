@@ -1,4 +1,4 @@
-[All tools](README.md) · [MEP](README.md#mep) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
+[All tools](README.md) · [MEP](README.md#mep) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/Guide.html)
 
 # ![](icons/QuantityFillMissing.png) Quantity → Fill Blanks
 
@@ -9,6 +9,8 @@ Complete missing quantities and units independently.
 **GSI → MEP → Plumbing / Fire → Quantity → Fill Blanks**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
+
+[Watch the short video](video/fill-blanks.mp4) · Recorded with an earlier English interface.
 
 ## Before you start
 

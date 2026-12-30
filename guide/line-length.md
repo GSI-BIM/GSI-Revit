@@ -1,4 +1,4 @@
-[All tools](README.md) · [Model](README.md#model) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
+[All tools](README.md) · [Model](README.md#model) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/Guide.html)
 
 # ![](icons/LineLength.png) Line Length
 
@@ -7,6 +7,8 @@ Add up the lengths of selected detail or model curves. GSI copies the total in m
 **GSI → Model → Measure → Line Length**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
+
+[Watch the short video](video/line-length.mp4) · Recorded with an earlier English interface.
 
 ## Before you start
 

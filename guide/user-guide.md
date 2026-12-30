@@ -1,4 +1,4 @@
-[All tools](README.md) · [Getting started](README.md#getting-started) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
+[All tools](README.md) · [Getting started](README.md#getting-started) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/Guide.html)
 
 # ![](icons/Guide.png) User Guide
 
@@ -8,9 +8,11 @@ Keep a tool’s instructions beside your model while you work.
 
 Choose **GSI → Start → User Guide** to read this topic in Revit.
 
+[Watch the short video](video/user-guide.mp4) · Recorded with an earlier English interface.
+
 ## Before you start
 
-Open **GSI** and find the **Start** panel. You can read the guide offline without registering.
+Open **GSI** and find the **Start** panel. You can read the guide offline without registering. Detailed instructions and parameter names are in English. Use the [button index](button-index.md) to match a translated name to an English lesson.
 
 ## Steps
 

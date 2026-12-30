@@ -1,15 +1,18 @@
-# GSI for Revit · User guide
+# GSI for Revit · User guide and command reference
 
-**Preview 0.4.7 Lab 4** · Revit 2021–2026 on Windows · 494 free tools
+**Preview 0.4.8** · Revit 2021–2026 on Windows · 494 free tools
 
-[Download the Windows installer](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/GSI-Revit-Setup.exe) · [Release notes](https://github.com/GSI-BIM/GSI-Revit/releases/tag/v0.4.7-lab.4) · [Verify the download](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/SHA256SUMS.txt) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
+[Download the Windows installer](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/GSI-Revit-Setup.exe) · [Release notes](https://github.com/GSI-BIM/GSI-Revit/releases/tag/v0.4.8) · [Verify the download](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/SHA256SUMS.txt) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/Guide.html)
 
 ## Getting started
 
-1. Close Revit, run **GSI-Revit-Setup.exe**, select your Revit versions and choose **Install / Update**. Open a copy of a project for your first run.
+**Coming from an earlier release?** [Install 0.4.8 manually once](../README.md#install-or-upgrade). For future releases, open **Start → Updates** to review the changes and choose **Download update**. GSI checks for updates at startup without opening a window. [How updates work](reference.md#updates-and-repair)
+
+1. Check the unsigned installer's SHA-256 hash against the linked checksum file. Close Revit, run **GSI-Revit-Setup.exe**, select your Revit versions and choose **Install / Update**. Open a copy of a project for your first run.
 2. Open the **GSI** tab. Use the selector on the left to change sections. If Revit has reached its tab limit, look on **Add-Ins**. The **Start** panel stays visible in every section.
-3. Hold **Shift** and click a tool to read its instructions without running it. To find a tool by task, open [Ask GSI](ask-gsi.md) and try “Which sheets contain my legend?”
-4. Run a project tool or open [Account](account.md) to register with your name and email. Registration is free. Each project tool needs an internet connection to verify access. You can read the [User Guide](user-guide.md) offline.
+3. Look for the flag and 🙂 next to the section selector. Open [Language](languages.md) to choose English, Russian, German or Arabic (UAE). The guide uses English names. [Look up any translated button](button-index.md).
+4. Hold **Shift** and click a tool to read its instructions without running it. Use [Ask GSI](ask-gsi.md) to search by the button name in your selected language or describe your task in English or Russian. Try “Which sheets contain my legend?”
+5. Run a project tool or open [Account](account.md) to register with your name and email. Registration is free. Each project tool needs an internet connection to verify access. You can read the [User Guide](user-guide.md) offline.
 
 [Tour the GSI tab](mode.md) · [Shared parameters and files](reference.md) · [Registration and privacy](reference.md#access-and-privacy)
 
@@ -41,7 +44,7 @@ Choose a link below to jump to the tools in that section. In Revit, select the s
 | Publishing | [Sheets](#sheets) · [Schedules](#schedules) · [Issue](#issue) |
 | Review | [Health](#health) · [QA](#qa) · [Coordination](#coordination) |
 
-Each tool page gives the ribbon location, required inputs, three steps, an example and a check on the result. Tools shared across panels have a single page with both paths.
+Each tool page gives the ribbon location, required inputs, three steps, an example and a check on the result. Tools shared across panels have a single page with both paths. Some lessons include a short video recorded with an earlier English interface.
 
 ## Model
 

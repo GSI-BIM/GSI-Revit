@@ -1,10 +1,12 @@
-[All tools](README.md) · [Getting started](README.md#getting-started) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
+[All tools](README.md) · [Getting started](README.md#getting-started) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/Guide.html)
 
 # ![](icons/RibbonModeTest.png) Drawings and checks
 
 Find schedules, check the drawing set and trace an issue back to its model element.
 
 Choose **GSI → Start → User Guide** to read this topic in Revit.
+
+[Watch the short video](video/schedules-qa.mp4) · Recorded with an earlier English interface.
 
 ## Before you start
 

@@ -1,4 +1,4 @@
-[All tools](README.md) · [MEP](README.md#mep) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
+[All tools](README.md) · [MEP](README.md#mep) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/Guide.html)
 
 # ![](icons/SystemName.png) System Name
 
@@ -9,6 +9,8 @@ Normalise system names for grouping in a schedule.
 **GSI → MEP → Plumbing / Fire → System Name**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
+
+[Watch the short video](video/system-name.mp4) · Recorded with an earlier English interface.
 
 ## Before you start
 

@@ -1,4 +1,4 @@
-[All tools](README.md) · [Getting started](README.md#getting-started) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
+[All tools](README.md) · [Getting started](README.md#getting-started) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/Guide.html)
 
 # ![](icons/RibbonMode.png) One GSI tab
 
@@ -6,9 +6,11 @@ Change sections without leaving the GSI tab.
 
 Choose **GSI → Start → User Guide** to read this topic in Revit.
 
+[Watch the short video](video/mode.mp4) · Recorded with an earlier English interface.
+
 ## Before you start
 
-Open the **GSI** tab. The **Start** panel stays visible while you switch sections.
+Open the **GSI** tab. The **Start** panel stays visible while you switch sections. Choose [Language](languages.md) beside the section selector to change the ribbon labels and short tooltips. Open [Updates](reference.md#updates-and-repair) to review new releases.
 
 ## Steps
 

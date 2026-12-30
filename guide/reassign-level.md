@@ -1,4 +1,4 @@
-[All tools](README.md) · [QA](README.md#qa) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
+[All tools](README.md) · [QA](README.md#qa) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/Guide.html)
 
 # ![](icons/RebindLevel.png) Reassign Level
 
@@ -7,6 +7,8 @@ Change the reference level of rigid ducts, pipes and cable trays using their bot
 **GSI → QA → Engineering → Reassign Level**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
+
+[Watch the short video](video/reassign-level.mp4) · Recorded with an earlier English interface.
 
 ## Before you start
 

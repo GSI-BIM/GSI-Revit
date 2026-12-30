@@ -1,4 +1,4 @@
-[All tools](README.md) · [Model](README.md#model) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
+[All tools](README.md) · [Model](README.md#model) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/Guide.html)
 
 # ![](icons/LinkedElementId.png) Linked Element ID
 
@@ -7,6 +7,8 @@ Copy the ID of an element inside a loaded Revit link.
 **GSI → Model → Links → Linked Element ID**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
+
+[Watch the short video](video/linked-element-id.mp4) · Recorded with an earlier English interface.
 
 ## Before you start
 

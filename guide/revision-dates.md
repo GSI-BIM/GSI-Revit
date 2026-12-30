@@ -1,4 +1,4 @@
-[All tools](README.md) · [Documentation](README.md#documentation) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
+[All tools](README.md) · [Documentation](README.md#documentation) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/Guide.html)
 
 # ![](icons/RevisionDates.png) Revision Blanks
 

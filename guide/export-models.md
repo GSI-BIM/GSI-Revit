@@ -1,4 +1,4 @@
-[All tools](README.md) · [Model](README.md#model) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
+[All tools](README.md) · [Model](README.md#model) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/Guide.html)
 
 # ![](icons/RvtExport.png) Export Models
 
@@ -7,6 +7,8 @@ Export RVT copies or Navisworks files from a model list.
 **GSI → Model → Links → Export Models**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
+
+[Watch the short video](video/export-models.mp4) · Recorded with an earlier English interface.
 
 ## Before you start
 

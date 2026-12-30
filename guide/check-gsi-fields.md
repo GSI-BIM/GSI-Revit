@@ -1,4 +1,4 @@
-[All tools](README.md) · [QA](README.md#qa) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
+[All tools](README.md) · [QA](README.md#qa) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/Guide.html)
 
 # ![](icons/GsiAudit.png) Check GSI Fields
 
@@ -7,6 +7,8 @@ Check selected GSI fields on mechanical and plumbing elements.
 **GSI → QA → Coordination → Check GSI Fields**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
+
+[Watch the short video](video/check-gsi-fields.mp4) · Recorded with an earlier English interface.
 
 ## Before you start
 

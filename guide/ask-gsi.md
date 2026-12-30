@@ -1,8 +1,8 @@
-[All tools](README.md) · [Getting started](README.md#getting-started) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
+[All tools](README.md) · [Getting started](README.md#getting-started) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/Guide.html)
 
 # ![](icons/AskGsi.png) Ask GSI
 
-Describe your task in English or Russian to find the right GSI tool.
+Search by the button name in your [selected language](languages.md) or describe your task in English or Russian.
 
 **GSI → Start → Ask GSI**
 
@@ -14,7 +14,7 @@ The local classifier compares your request with examples of common Revit tasks. 
 
 ## Steps
 
-1. In **GSI → Start**, choose **Ask GSI**. Type one task, such as “What sheets contain my legend?” Use a short phrase with the object and the action. For instance, mention pipes or ducts if your task could apply to either.
+1. In **GSI → Start**, choose **Ask GSI**. Enter a [translated button name](button-index.md) or type one task, such as “What sheets contain my legend?” Use a short phrase with the object and the action. For instance, mention pipes or ducts if your task could apply to either.
 2. Use the arrow keys to compare the suggestions and read the selected tool’s steps. The tool icon and ribbon path help you find the same action later. Similar tools can have different scopes.
 3. Choose **Open guide** for details or **Run tool** to launch the selected command. The assistant never changes your project as you type. Project tools keep their normal access check, prompts and transaction rules.
 

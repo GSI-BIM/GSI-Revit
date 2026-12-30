@@ -1,4 +1,4 @@
-[All tools](README.md) · [Sheets](README.md#sheets) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.7-lab.4/Guide.html)
+[All tools](README.md) · [Sheets](README.md#sheets) · [Field reference](reference.md) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/Guide.html)
 
 # ![](icons/SheetRenumber.png) Renumber Sheets
 
@@ -7,6 +7,8 @@ Change sheet numbers as a sequence with a shared prefix and suffix.
 **GSI → Sheets → Production → Renumber Sheets**
 
 Hold **Shift** and click the command to read these steps in Revit without starting it.
+
+[Watch the short video](video/renumber-sheets.mp4) · Recorded with an earlier English interface.
 
 ## Before you start
 
