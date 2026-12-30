@@ -1,14 +1,16 @@
 # GSI for Revit
 
-**Preview 0.4.8** · 494 free tools · Revit 2021–2026 · Windows
+**Preview 0.4.9** · 494 free tools · Revit 2021–2026 · Windows
 
-[Download the Windows installer](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/GSI-Revit-Setup.exe) · [SHA-256 checksums](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/SHA256SUMS.txt) · [Release notes](https://github.com/GSI-BIM/GSI-Revit/releases/tag/v0.4.8) · [User guide](guide/README.md)
+[Download the Windows installer](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.9/GSI-Revit-Setup.exe) · [SHA-256 checksums](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.9/SHA256SUMS.txt) · [Release notes](https://github.com/GSI-BIM/GSI-Revit/releases/tag/v0.4.9) · [User guide](guide/README.md)
 
 GSI brings model checks, data editing, engineering calculations and drawing tools together on one Revit tab. Switch between 22 sections or use **Ask GSI** to find a command. Hold **Shift** and click a tool to read the instructions without running it.
 
 ## Install or upgrade
 
-**Already using an earlier preview?** Install 0.4.8 manually once. For future releases, use **GSI → Start → Updates**.
+**Already on 0.4.8?** Open **GSI → Start → Updates** and select **Download update**. Wait for **On exit**, save your work and close all Revit windows. [How updates work](guide/reference.md#updates-and-repair)
+
+**New to GSI or using 0.4.7 or earlier?** Install 0.4.9 manually. Future updates will be available in Revit.
 
 1. Download **GSI-Revit-Setup.exe** and **SHA256SUMS.txt** above. The Windows installer is unsigned. In the download folder, run the following command in PowerShell. Compare the full hash with the entry for the installer. If they differ, stop.
 
@@ -22,9 +24,9 @@ GSI brings model checks, data editing, engineering calculations and drawing tool
 
 ## Pick a language
 
-On **GSI → Start**, open **Language** next to the section selector. Look for the flag and the 🙂 smiley.
+On **GSI → Start**, open **Language** next to the section selector. Each language appears with its country flag.
 
-🇬🇧 English · 🇷🇺 Русский · 🇩🇪 Deutsch · 🇦🇪 العربية (UAE)
+🇬🇧 English · 🇷🇺 Русский · 🇩🇪 Deutsch · 🇦🇪 العربية
 
 Ribbon labels and short tooltips change immediately. Parameter names, detailed descriptions and the full guide remain in English. **Ask GSI** accepts command names in the selected language and free-form questions in English or Russian.
 
@@ -42,7 +44,7 @@ Ribbon labels and short tooltips change immediately. Parameter names, detailed d
 
 For a quick check, draw two detail lines measuring 2 m and 3 m. Select both and run **GSI → Model → Measure → Line Length**. The total should be 5 m. Calculations use metric units. Review edits before saving. NWC export requires the corresponding exporter.
 
-[Browse all 494 tools](guide/README.md#find-a-section) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/Guide.html) · [Shared parameters](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/GSI_SharedParameters.txt)
+[Browse all 494 tools](guide/README.md#find-a-section) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.9/Guide.html) · [Shared parameters](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.9/GSI_SharedParameters.txt)
 
 ## Get future updates
 

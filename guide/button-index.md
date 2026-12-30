@@ -10,7 +10,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## Start
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Language](languages.md) | Язык | Sprache | اللغة |
 | [Updates](reference.md#updates-and-repair) | Обновления | Updates | التحديثات |
@@ -22,7 +22,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## Model
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Export Models](export-models.md) | Экспорт моделей | Modelle exportieren | تصدير النماذج |
 | [Family Hierarchy](family-tree.md) | Вложенные семейства | Familienhierarchie | تسلسل العائلات |
@@ -43,7 +43,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## Data
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Clean Text](clean-text.md) | Регистр и пробелы | Text bereinigen | تنقية النص |
 | [Compare Fields](compare-fields.md) | Сравнить поля | Felder vergleichen | مقارنة الحقول |
@@ -73,7 +73,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## Manage
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Change Family Type](swap-symbols.md) | Заменить тип | Familientyp wechseln | تغيير نوع العائلة |
 | [Compare Link Levels](link-levels.md) | Сверить уровни | Ebenen vergleichen | مقارنة مناسيب الروابط |
@@ -108,7 +108,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## Building
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Assign Department](room-department.md) | Назначить отдел | Abteilung zuweisen | تعيين القسم |
 | [Check Sill Heights](window-sills.md) | Подоконники | Brüstungshöhen | ارتفاعات جلسات النوافذ |
@@ -142,7 +142,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## Envelope
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Ceiling Offsets](ceiling-heights.md) | Высота потолков | Deckenhöhen | إزاحات الأسقف |
 | [Ceiling Takeoff](ceiling-areas.md) | Площади потолков | Deckenflächen | حصر الأسقف |
@@ -174,7 +174,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## Space
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Area Boundary Lengths](area-boundary-runs.md) | Границы зон | Flächengrenzen | أطوال حدود المساحات |
 | [Area Placement Issues](area-gaps.md) | Без границ | Flächenplatzierung | مشكلات وضع المساحات |
@@ -207,7 +207,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## Structure
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Bar Inventory](rebar-inventory.md) | Ведомость стержней | Stabübersicht | حصر حديد التسليح |
 | [Bar Layout](rebar-spacing.md) | Шаг арматуры | Stabanordnung | توزيع الأسياخ |
@@ -234,7 +234,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## MEP
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Asset Marks](room-asset-marks.md) | Марки оборудования | Gerätekennzeichen | رموز الأصول |
 | [Create Schedule](create-schedule.md) | Создать ведомость | Bauteilliste erstellen | إنشاء جدول |
@@ -259,7 +259,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## Systems
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Add Insulation](add-jacket.md) | Изолировать | Dämmung anbringen | إضافة عزل |
 | [Axis Spacing](parallel-spacing.md) | Между осями | Achsabstand | تباعد محاور المسارات |
@@ -295,7 +295,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## Power
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Circuit Extents](panel-exceptions.md) | Проверка цепей | Stromkreisbereiche | نطاق الدوائر |
 | [Circuit Members](circuit-members.md) | Состав цепи | Verbraucher auswählen | عناصر الدائرة |
@@ -325,7 +325,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## Mechanical
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Air Budget](space-air-check.md) | Сверка расходов | Luftmengen prüfen | موازنة الهواء |
 | [Air per Area](air-intensity.md) | Приток на м² | Zuluft je Fläche | الهواء لوحدة المساحة |
@@ -359,7 +359,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## Piping
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Accessory Register](pipe-accessories.md) | Арматура | Rohrzubehör | سجل الملحقات |
 | [Area per Sprinkler](head-density.md) | На ороситель | Fläche je Sprinkler | المساحة لكل رشاش |
@@ -394,7 +394,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## Views
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Assign View Template](assign-template.md) | Назначить шаблон | Vorlage zuweisen | تعيين قالب مشهد |
 | [Duplicate Views](duplicate-views.md) | Копировать виды | Ansichten duplizieren | نسخ المشاهد |
@@ -413,7 +413,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## View Control
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Annotation Crop](annotation-crops.md) | Аннотации | Beschriftungszuschnitt | قص التعليقات التوضيحية |
 | [Assign Scope Box](assign-scope.md) | Задать область | Bildausschnitt zuweisen | تعيين صندوق نطاق |
@@ -443,7 +443,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## Detail
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Align Notes](align-notes.md) | Выровнять текст | Texte ausrichten | محاذاة الملاحظات |
 | [Align Tags](align-tags.md) | Выровнять марки | Köpfe ausrichten | محاذاة الوسوم |
@@ -477,7 +477,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## Documentation
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Above and Below](dimension-extras.md) | Верх и низ | Maßzusatztexte | نص أعلى البعد وأسفله |
 | [Blank Tags](empty-tags.md) | Пустые марки | Leere Beschriftungen | وسوم فارغة |
@@ -510,7 +510,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## Sheets
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Align Viewport Centres](align-viewports.md) | Выровнять виды | Fenster ausrichten | محاذاة مراكز النوافذ |
 | [Change Title Blocks](swap-title-blocks.md) | Заменить штамп | Planköpfe tauschen | تغيير خانات العناوين |
@@ -533,7 +533,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## Schedules
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Align Columns](align-columns.md) | Текст в столбцах | Spalten ausrichten | محاذاة الأعمدة |
 | [Align Tables](line-up-schedules.md) | Выровнять на листах | Listen ausrichten | محاذاة الجداول |
@@ -558,7 +558,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## Issue
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Cloud Register](cloud-register.md) | Облака изменений | Änderungswolken | سجل سحب المراجعة |
 | [Detail Numbers](detail-sequence.md) | Номера по рядам | Detailnummern | أرقام التفاصيل |
@@ -589,7 +589,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## Health
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [DirectShape Sources](direct-shapes.md) | Объекты DirectShape | DirectShape-Quellen | مصادر DirectShape |
 | [Distant Geometry](far-geometry.md) | Дальние объекты | Entfernte Geometrie | هندسة بعيدة |
@@ -611,7 +611,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## QA
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Approved Values](allowed-values.md) | Сверить со списком | Zulässige Werte | القيم المعتمدة |
 | [CAD Inventory](cad-inventory.md) | Файлы САПР | CAD-Bestand | حصر ملفات CAD |
@@ -639,7 +639,7 @@ Use **Ctrl+F** to search for a name in any column. Select an English name to ope
 
 ## Coordination
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Building Storeys](storey-flags.md) | Этаж здания | Gebäudegeschosse | طوابق المبنى |
 | [CAD Layers](cad-layers.md) | Слои САПР | CAD-Layer | طبقات CAD |

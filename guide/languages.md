@@ -2,9 +2,9 @@
 
 # Change the GSI ribbon language
 
-Open **GSI → Start → Language** next to the section selector. Look for the flag and 🙂. Choose **🇬🇧 English**, **🇷🇺 Русский**, **🇩🇪 Deutsch** or **🇦🇪 العربية (UAE)**. The ribbon changes immediately and GSI saves your choice.
+Open **GSI → Start → Language** next to the section selector. Choose **🇬🇧 English**, **🇷🇺 Русский**, **🇩🇪 Deutsch** or **🇦🇪 العربية**. The Arabic option uses the United Arab Emirates locale. GSI saves your choice.
 
-Section names, panels, buttons and short tooltips follow your selection. The six group headings in the section menu switch languages the next time you start Revit.
+Section names, panels, buttons and short tooltips change immediately. The six group headings in the section menu switch languages the next time you start Revit.
 
 Shared parameter names, detailed descriptions and the full guide remain in English. Hold **Shift** and click a button for its English instructions.
 
@@ -12,7 +12,7 @@ Shared parameter names, detailed descriptions and the full guide remain in Engli
 
 Type the translated button name into **Ask GSI**. For example, with German selected, enter **Linienlänge** to find **Line Length**. For a free-form question, use English or Russian.
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Ask GSI](ask-gsi.md) | Спросить GSI | GSI fragen | اسأل GSI |
 | [Account](account.md) | Учётная запись | Konto | الحساب |
@@ -29,7 +29,7 @@ Type the translated button name into **Ask GSI**. For example, with German selec
 
 Select an English section name below to see its tools.
 
-| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية (UAE) |
+| 🇬🇧 English | 🇷🇺 Русский | 🇩🇪 Deutsch | 🇦🇪 العربية |
 | --- | --- | --- | --- |
 | [Start](button-index.md#start) | Начало | Start | البدء |
 | [Model](button-index.md#model) | Модель | Modell | النموذج |

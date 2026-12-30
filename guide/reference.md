@@ -2,7 +2,7 @@
 
 # Shared parameters and settings
 
-[Download the 25 shared parameters](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/GSI_SharedParameters.txt) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/Guide.html)
+[Download the 25 shared parameters](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.9/GSI_SharedParameters.txt) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.9/Guide.html)
 
 GSI reads its bundled GSI_SharedParameters.txt file and restores the previous Revit shared parameter path. Keep the names and GUIDs together. Commands bind the fields they need. GSI_Room, GSI_Level and GSI_AirTerminalType are reserved for templates or future workflows.
 
@@ -60,7 +60,7 @@ In Export Models, choose Create Excel. Keep the worksheet name Models and the fi
 
 ### Updates and repair
 
-If you use a preview earlier than 0.4.8, [install 0.4.8 manually](../README.md#install-or-upgrade) to get the built-in updater.
+If you use 0.4.8, follow the steps below to get 0.4.9 from Revit. If you use 0.4.7 or earlier, [install 0.4.9 manually](../README.md#install-or-upgrade) to get the built-in updater.
 
 GSI checks for new releases in the background at startup. Open **GSI → Start → Updates** to review the version and changes. Choose **Download update** to start the download in the background. Keep Revit open until the button reads **On exit**. Save your work and close all Revit windows. The update installs automatically and keeps your registration and settings.
 

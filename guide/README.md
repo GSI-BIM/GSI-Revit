@@ -1,16 +1,18 @@
 # GSI for Revit · User guide and command reference
 
-**Preview 0.4.8** · Revit 2021–2026 on Windows · 494 free tools
+**Preview 0.4.9** · Revit 2021–2026 on Windows · 494 free tools
 
-[Download the Windows installer](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/GSI-Revit-Setup.exe) · [Release notes](https://github.com/GSI-BIM/GSI-Revit/releases/tag/v0.4.8) · [Verify the download](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/SHA256SUMS.txt) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.8/Guide.html)
+[Download the Windows installer](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.9/GSI-Revit-Setup.exe) · [Release notes](https://github.com/GSI-BIM/GSI-Revit/releases/tag/v0.4.9) · [Verify the download](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.9/SHA256SUMS.txt) · [Offline guide](https://github.com/GSI-BIM/GSI-Revit/releases/download/v0.4.9/Guide.html)
 
 ## Getting started
 
-**Coming from an earlier release?** [Install 0.4.8 manually once](../README.md#install-or-upgrade). For future releases, open **Start → Updates** to review the changes and choose **Download update**. GSI checks for updates at startup without opening a window. [How updates work](reference.md#updates-and-repair)
+**Updating from 0.4.8?** Open **GSI → Start → Updates**, choose **Download update** and wait for **On exit**. Save your work and close all Revit windows. [How updates work](reference.md#updates-and-repair)
+
+For a first installation or an upgrade from 0.4.7 or earlier, [download the 0.4.9 installer](../README.md#install-or-upgrade) and follow the steps below.
 
 1. Check the unsigned installer's SHA-256 hash against the linked checksum file. Close Revit, run **GSI-Revit-Setup.exe**, select your Revit versions and choose **Install / Update**. Open a copy of a project for your first run.
 2. Open the **GSI** tab. Use the selector on the left to change sections. If Revit has reached its tab limit, look on **Add-Ins**. The **Start** panel stays visible in every section.
-3. Look for the flag and 🙂 next to the section selector. Open [Language](languages.md) to choose English, Russian, German or Arabic (UAE). The guide uses English names. [Look up any translated button](button-index.md).
+3. Open [Language](languages.md) next to the section selector. Use the flags and names to choose English, Russian, German or Arabic (UAE). The guide uses English names. [Look up any translated button](button-index.md).
 4. Hold **Shift** and click a tool to read its instructions without running it. Use [Ask GSI](ask-gsi.md) to search by the button name in your selected language or describe your task in English or Russian. Try “Which sheets contain my legend?”
 5. Run a project tool or open [Account](account.md) to register with your name and email. Registration is free. Each project tool needs an internet connection to verify access. You can read the [User Guide](user-guide.md) offline.
 
